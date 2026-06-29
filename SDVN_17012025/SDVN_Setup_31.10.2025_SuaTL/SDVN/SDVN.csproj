@@ -1,0 +1,1102 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="packages\EntityFramework.6.5.1\build\EntityFramework.props" Condition="Exists('packages\EntityFramework.6.5.1\build\EntityFramework.props')" />
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{A3046A9B-3166-4C71-8845-A664105D1D5E}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>SDVN</RootNamespace>
+    <AssemblyName>SDVN</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <ProjectTypeGuids>{60dc8134-eba5-43b8-bcc9-bb4bc16c2548};{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}</ProjectTypeGuids>
+    <WarningLevel>4</WarningLevel>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>images.ico</ApplicationIcon>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x64'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>bin\x64\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <DebugType>full</DebugType>
+    <PlatformTarget>x64</PlatformTarget>
+    <LangVersion>7.3</LangVersion>
+    <ErrorReport>prompt</ErrorReport>
+    <Prefer32Bit>true</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x64'">
+    <OutputPath>bin\x64\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <Optimize>true</Optimize>
+    <DebugType>pdbonly</DebugType>
+    <PlatformTarget>x64</PlatformTarget>
+    <LangVersion>7.3</LangVersion>
+    <ErrorReport>prompt</ErrorReport>
+    <Prefer32Bit>true</Prefer32Bit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="BouncyCastle.Cryptography, Version=2.0.0.0, Culture=neutral, PublicKeyToken=072edcf4a5328938, processorArchitecture=MSIL">
+      <HintPath>packages\BouncyCastle.Cryptography.2.5.1\lib\net461\BouncyCastle.Cryptography.dll</HintPath>
+    </Reference>
+    <Reference Include="ClosedXML, Version=0.104.2.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>packages\ClosedXML.0.104.2\lib\netstandard2.0\ClosedXML.dll</HintPath>
+    </Reference>
+    <Reference Include="ClosedXML.Parser, Version=1.0.0.0, Culture=neutral, PublicKeyToken=1d5f7376574c51ec, processorArchitecture=MSIL">
+      <HintPath>packages\ClosedXML.Parser.1.2.0\lib\netstandard2.0\ClosedXML.Parser.dll</HintPath>
+    </Reference>
+    <Reference Include="CommunityToolkit.Mvvm, Version=8.4.0.0, Culture=neutral, PublicKeyToken=4aff67a105548ee2, processorArchitecture=MSIL">
+      <HintPath>packages\CommunityToolkit.Mvvm.8.4.0\lib\netstandard2.0\CommunityToolkit.Mvvm.dll</HintPath>
+    </Reference>
+    <Reference Include="DocumentFormat.OpenXml, Version=3.1.1.0, Culture=neutral, PublicKeyToken=8fb06cb64d019a17, processorArchitecture=MSIL">
+      <HintPath>packages\DocumentFormat.OpenXml.3.1.1\lib\net46\DocumentFormat.OpenXml.dll</HintPath>
+    </Reference>
+    <Reference Include="DocumentFormat.OpenXml.Framework, Version=3.1.1.0, Culture=neutral, PublicKeyToken=8fb06cb64d019a17, processorArchitecture=MSIL">
+      <HintPath>packages\DocumentFormat.OpenXml.Framework.3.1.1\lib\net46\DocumentFormat.OpenXml.Framework.dll</HintPath>
+    </Reference>
+    <Reference Include="EntityFramework, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089, processorArchitecture=MSIL">
+      <HintPath>packages\EntityFramework.6.5.1\lib\net45\EntityFramework.dll</HintPath>
+    </Reference>
+    <Reference Include="EntityFramework.SqlServer, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089, processorArchitecture=MSIL">
+      <HintPath>packages\EntityFramework.6.5.1\lib\net45\EntityFramework.SqlServer.dll</HintPath>
+    </Reference>
+    <Reference Include="ExcelNumberFormat, Version=1.1.0.0, Culture=neutral, PublicKeyToken=23c6f5d73be07eca, processorArchitecture=MSIL">
+      <HintPath>packages\ExcelNumberFormat.1.1.0\lib\net20\ExcelNumberFormat.dll</HintPath>
+    </Reference>
+    <Reference Include="Google.Protobuf, Version=3.30.0.0, Culture=neutral, PublicKeyToken=a7d26565bac4d604, processorArchitecture=MSIL">
+      <HintPath>packages\Google.Protobuf.3.30.0\lib\net45\Google.Protobuf.dll</HintPath>
+    </Reference>
+    <Reference Include="K4os.Compression.LZ4, Version=1.3.8.0, Culture=neutral, PublicKeyToken=2186fa9121ef231d, processorArchitecture=MSIL">
+      <HintPath>packages\K4os.Compression.LZ4.1.3.8\lib\net462\K4os.Compression.LZ4.dll</HintPath>
+    </Reference>
+    <Reference Include="K4os.Compression.LZ4.Streams, Version=1.3.8.0, Culture=neutral, PublicKeyToken=2186fa9121ef231d, processorArchitecture=MSIL">
+      <HintPath>packages\K4os.Compression.LZ4.Streams.1.3.8\lib\net462\K4os.Compression.LZ4.Streams.dll</HintPath>
+    </Reference>
+    <Reference Include="K4os.Hash.xxHash, Version=1.0.8.0, Culture=neutral, PublicKeyToken=32cd54395057cec3, processorArchitecture=MSIL">
+      <HintPath>packages\K4os.Hash.xxHash.1.0.8\lib\net462\K4os.Hash.xxHash.dll</HintPath>
+    </Reference>
+    <Reference Include="LiveCharts, Version=0.9.7.0, Culture=neutral, PublicKeyToken=0bc1f845d1ebb8df, processorArchitecture=MSIL">
+      <HintPath>packages\LiveCharts.0.9.7\lib\net45\LiveCharts.dll</HintPath>
+    </Reference>
+    <Reference Include="LiveCharts.Wpf, Version=0.9.7.0, Culture=neutral, PublicKeyToken=0bc1f845d1ebb8df, processorArchitecture=MSIL">
+      <HintPath>packages\LiveCharts.Wpf.0.9.7\lib\net45\LiveCharts.Wpf.dll</HintPath>
+    </Reference>
+    <Reference Include="MaterialDesignColors, Version=2.0.5.0, Culture=neutral, PublicKeyToken=df2a72020bd7962a, processorArchitecture=MSIL">
+      <HintPath>packages\MaterialDesignColors.2.0.5\lib\net452\MaterialDesignColors.dll</HintPath>
+    </Reference>
+    <Reference Include="MaterialDesignThemes.Wpf, Version=4.0.0.2422, Culture=neutral, PublicKeyToken=df2a72020bd7962a, processorArchitecture=MSIL">
+      <HintPath>packages\MaterialDesignThemes.4.0.0\lib\net452\MaterialDesignThemes.Wpf.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Bcl.AsyncInterfaces, Version=9.0.0.4, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.Bcl.AsyncInterfaces.9.0.4\lib\net462\Microsoft.Bcl.AsyncInterfaces.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Bcl.HashCode, Version=1.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.Bcl.HashCode.1.1.1\lib\net461\Microsoft.Bcl.HashCode.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Expression.Interactions, Version=4.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>packages\System.Windows.Interactivity.WPF.2.0.20525\lib\net40\Microsoft.Expression.Interactions.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Xaml.Behaviors, Version=1.1.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.Xaml.Behaviors.Wpf.1.1.39\lib\net45\Microsoft.Xaml.Behaviors.dll</HintPath>
+    </Reference>
+    <Reference Include="MySql.Data, Version=9.4.0.0, Culture=neutral, PublicKeyToken=c5687fc88969c44d, processorArchitecture=MSIL">
+      <HintPath>packages\MySql.Data.9.4.0\lib\net48\MySql.Data.dll</HintPath>
+    </Reference>
+    <Reference Include="MySql.Data.Entity.EF6, Version=6.10.9.0, Culture=neutral, PublicKeyToken=c5687fc88969c44d, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\Template_PM\TestScaffoldMySql\packages\MySql.Data.Entity.6.10.9\lib\net452\MySql.Data.Entity.EF6.dll</HintPath>
+    </Reference>
+    <Reference Include="RBush, Version=4.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>packages\RBush.4.0.0\lib\net47\RBush.dll</HintPath>
+    </Reference>
+    <Reference Include="SimpleTCP, Version=1.0.24.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>packages\SimpleTCP.1.0.24\lib\net45\SimpleTCP.dll</HintPath>
+    </Reference>
+    <Reference Include="SixLabors.Fonts, Version=1.0.0.0, Culture=neutral, PublicKeyToken=d998eea7b14cab13, processorArchitecture=MSIL">
+      <HintPath>packages\SixLabors.Fonts.1.0.0\lib\netstandard2.0\SixLabors.Fonts.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Buffers, Version=4.0.4.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>packages\System.Buffers.4.6.0\lib\net462\System.Buffers.dll</HintPath>
+    </Reference>
+    <Reference Include="System.ComponentModel" />
+    <Reference Include="System.ComponentModel.Annotations, Version=4.2.1.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>packages\System.ComponentModel.Annotations.5.0.0\lib\net461\System.ComponentModel.Annotations.dll</HintPath>
+    </Reference>
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Configuration.ConfigurationManager, Version=8.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>packages\System.Configuration.ConfigurationManager.8.0.0\lib\net462\System.Configuration.ConfigurationManager.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Configuration.Install" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Diagnostics.DiagnosticSource, Version=8.0.0.1, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>packages\System.Diagnostics.DiagnosticSource.8.0.1\lib\net462\System.Diagnostics.DiagnosticSource.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Drawing.Design" />
+    <Reference Include="System.IO.Pipelines, Version=9.0.0.4, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>packages\System.IO.Pipelines.9.0.4\lib\net462\System.IO.Pipelines.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Management" />
+    <Reference Include="System.Memory, Version=4.0.2.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>packages\System.Memory.4.6.0\lib\net462\System.Memory.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Numerics" />
+    <Reference Include="System.Numerics.Vectors, Version=4.1.5.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>packages\System.Numerics.Vectors.4.6.0\lib\net462\System.Numerics.Vectors.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Runtime.CompilerServices.Unsafe, Version=6.0.1.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>packages\System.Runtime.CompilerServices.Unsafe.6.1.0\lib\net462\System.Runtime.CompilerServices.Unsafe.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Security" />
+    <Reference Include="System.Text.Encodings.Web, Version=9.0.0.4, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>packages\System.Text.Encodings.Web.9.0.4\lib\net462\System.Text.Encodings.Web.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Text.Json, Version=9.0.0.4, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>packages\System.Text.Json.9.0.4\lib\net462\System.Text.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Threading.Tasks.Extensions, Version=4.2.0.1, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>packages\System.Threading.Tasks.Extensions.4.5.4\lib\net461\System.Threading.Tasks.Extensions.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Transactions" />
+    <Reference Include="System.ValueTuple, Version=4.0.3.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>packages\System.ValueTuple.4.5.0\lib\net47\System.ValueTuple.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Windows.Interactivity, Version=4.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>packages\System.Windows.Interactivity.WPF.2.0.20525\lib\net40\System.Windows.Interactivity.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Xml" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Xaml">
+      <RequiredTargetFramework>4.0</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="WindowsBase" />
+    <Reference Include="PresentationCore" />
+    <Reference Include="PresentationFramework" />
+    <Reference Include="ZstdSharp, Version=0.8.5.0, Culture=neutral, PublicKeyToken=8d151af33a4ad5cf, processorArchitecture=MSIL">
+      <HintPath>packages\ZstdSharp.Port.0.8.5\lib\net462\ZstdSharp.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <ApplicationDefinition Include="App.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </ApplicationDefinition>
+    <Compile Include="Controls\ButtonDefault.xaml.cs">
+      <DependentUpon>ButtonDefault.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\EventArgsCommandAction.cs" />
+    <Compile Include="Controls\LoadingControl.xaml.cs">
+      <DependentUpon>LoadingControl.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Converter\ChartPointToStringConverter.cs" />
+    <Compile Include="Converter\HourToPixelsConverter.cs" />
+    <Compile Include="Converter\IndexConverter.cs" />
+    <Compile Include="Converter\ParetoTitleConverter.cs" />
+    <Compile Include="Converter\ParetoYAxisTitleConverter.cs" />
+    <Compile Include="Converter\PieChartConverter.cs" />
+    <Compile Include="Converter\PieChartPercentageConverter.cs" />
+    <Compile Include="Model\Alarm.cs" />
+    <Compile Include="Model\AlarmList.cs" />
+    <Compile Include="Model\DayPlanModel.cs" />
+    <Compile Include="Model\Machine.cs" />
+    <Compile Include="Model\MachineStatus.cs" />
+    <Compile Include="Model\PieData.cs" />
+    <Compile Include="Model\Plan.cs" />
+    <Compile Include="Model\ProductionLine.cs" />
+    <Compile Include="Model\ProductOutput.cs" />
+    <Compile Include="Model\TimeSegment.cs" />
+    <Compile Include="ViewModel\BaseViewModel.cs" />
+    <Compile Include="ViewModel\Calculate_Class.cs" />
+    <Compile Include="ViewModel\ErrorEventCoordinator.cs" />
+    <Compile Include="ViewModel\ICleanup.cs" />
+    <Compile Include="ViewModel\KeyenceCommand.cs" />
+    <Compile Include="ViewModel\Line400B\MayBaoEpINV_1ViewModel.cs" />
+    <Compile Include="ViewModel\Line400B\MayBaoEpINV_2ViewModel.cs" />
+    <Compile Include="ViewModel\Line400B\MayBaoEpMG_1ViewModel.cs" />
+    <Compile Include="ViewModel\Line400B\MayBaoEpMG_2ViewModel.cs" />
+    <Compile Include="ViewModel\Line400B\MayBoiKeo_1ViewModel.cs" />
+    <Compile Include="ViewModel\Line400B\MayBoiKeo_2ViewModel.cs" />
+    <Compile Include="ViewModel\Line400B\MayCatDayViewModel.cs" />
+    <Compile Include="ViewModel\Line400B\MayCatLuoi_ViewModel.cs" />
+    <Compile Include="ViewModel\Line400B\MayChonTuyp_1ViewModel.cs" />
+    <Compile Include="ViewModel\Line400B\MayChonTuyp_2ViewModel.cs" />
+    <Compile Include="ViewModel\Line400B\MayCoOng_1ViewModel.cs" />
+    <Compile Include="ViewModel\Line400B\MayCoOng_2ViewModel.cs" />
+    <Compile Include="ViewModel\Line400B\MayDapBRK_ViewModel.cs" />
+    <Compile Include="ViewModel\Line400B\MayGanGioang_ViewModel.cs" />
+    <Compile Include="ViewModel\Line400B\MayKTAuto_ViewModel.cs" />
+    <Compile Include="ViewModel\Line400B\MayKTDoKhi_1ViewModel.cs" />
+    <Compile Include="ViewModel\Line400B\MayLuonOng2_ViewModel.cs" />
+    <Compile Include="ViewModel\Line400B\MayLuonOng1_ViewModel.cs" />
+    <Compile Include="ViewModel\Line400B\MaySietOc_ViewModel.cs" />
+    <Compile Include="ViewModel\Line400B\TotalLine400BViewModel.cs" />
+    <Compile Include="ViewModel\Line550B\MayBaoEpINV_1ViewModel.cs" />
+    <Compile Include="ViewModel\Line550B\MayBaoEpINV_2ViewModel.cs" />
+    <Compile Include="ViewModel\Line550B\MayBaoEpMG_1ViewModel.cs" />
+    <Compile Include="ViewModel\Line550B\MayBaoEpMG_2ViewModel.cs" />
+    <Compile Include="ViewModel\Line550B\MayBoiKeo_1ViewModel.cs" />
+    <Compile Include="ViewModel\Line550B\MayBoiKeo_2ViewModel.cs" />
+    <Compile Include="ViewModel\Line550B\MayCatDayViewModel.cs" />
+    <Compile Include="ViewModel\Line550B\MayCatLuoi_ViewModel.cs" />
+    <Compile Include="ViewModel\Line550B\MayChonTuyp_1ViewModel.cs" />
+    <Compile Include="ViewModel\Line550B\MayChonTuyp_2ViewModel.cs" />
+    <Compile Include="ViewModel\Line550B\MayCoOng_1ViewModel.cs" />
+    <Compile Include="ViewModel\Line550B\MayCoOng_2ViewModel.cs" />
+    <Compile Include="ViewModel\Line550B\MayDapBRK_ViewModel.cs" />
+    <Compile Include="ViewModel\Line550B\MayGanGioang_ViewModel.cs" />
+    <Compile Include="ViewModel\Line550B\MayKTAuto_ViewModel.cs" />
+    <Compile Include="ViewModel\Line550B\MayLuonOng_1ViewModel.cs" />
+    <Compile Include="ViewModel\Line550B\MayLuonOng_2ViewModel.cs" />
+    <Compile Include="ViewModel\Line550B\MaySietOc_ViewModel.cs" />
+    <Compile Include="ViewModel\Line550B\TotalLine550BViewModel.cs" />
+    <Compile Include="ViewModel\Line960B\MayBaoEpINV_1ViewModel.cs" />
+    <Compile Include="ViewModel\Line960B\MayBaoEpINV_2ViewModel.cs" />
+    <Compile Include="ViewModel\Line960B\MayBaoEpMG_1ViewModel.cs" />
+    <Compile Include="ViewModel\Line960B\MayBaoEpMG_2ViewModel.cs" />
+    <Compile Include="ViewModel\Line960B\MayBoiKeo_1ViewModel.cs" />
+    <Compile Include="ViewModel\Line960B\MayBoiKeo_2ViewModel.cs" />
+    <Compile Include="ViewModel\Line960B\MayCatDayViewModel.cs" />
+    <Compile Include="ViewModel\Line960B\MayCatLuoi_ViewModel.cs" />
+    <Compile Include="ViewModel\Line960B\MayChonTuyp_1ViewModel.cs" />
+    <Compile Include="ViewModel\Line960B\MayKiemTraDoKhi_1ViewModel.cs" />
+    <Compile Include="ViewModel\Line960B\MayCoOng_1ViewModel.cs" />
+    <Compile Include="ViewModel\Line960B\MayCoOng_2ViewModel.cs" />
+    <Compile Include="ViewModel\Line960B\MayDapBRK_ViewModel.cs" />
+    <Compile Include="ViewModel\Line960B\MayGanGioang_ViewModel.cs" />
+    <Compile Include="ViewModel\Line960B\MayKTAuto_ViewModel.cs" />
+    <Compile Include="ViewModel\Line960B\MayLamSach_ViewModel.cs" />
+    <Compile Include="ViewModel\Line960B\MayLotVo_ViewModel.cs" />
+    <Compile Include="ViewModel\Line960B\MaySietOc_ViewModel.cs" />
+    <Compile Include="ViewModel\Line960B\TotalLine960BViewModel.cs" />
+    <Compile Include="ViewModel\LineSTL\MayInLazer_ViewModel.cs" />
+    <Compile Include="ViewModel\LineSTL\MayBaoEpINV_2ViewModel.cs" />
+    <Compile Include="ViewModel\LineSTL\MayBaoEpMG_1ViewModel.cs" />
+    <Compile Include="ViewModel\LineSTL\MayBaoEpMG_2ViewModel.cs" />
+    <Compile Include="ViewModel\LineSTL\MayBoiKeo_1ViewModel.cs" />
+    <Compile Include="ViewModel\LineSTL\MayBoiKeo_2ViewModel.cs" />
+    <Compile Include="ViewModel\LineSTL\MayCatDayViewModel.cs" />
+    <Compile Include="ViewModel\LineSTL\MayCatLuoi_ViewModel.cs" />
+    <Compile Include="ViewModel\LineSTL\MayChonTuyp_1ViewModel.cs" />
+    <Compile Include="ViewModel\LineSTL\MayChonTuyp_2ViewModel.cs" />
+    <Compile Include="ViewModel\LineSTL\MayCoOng_1ViewModel.cs" />
+    <Compile Include="ViewModel\LineSTL\MayCoOng_2ViewModel.cs" />
+    <Compile Include="ViewModel\LineSTL\MayDapBRK_ViewModel.cs" />
+    <Compile Include="ViewModel\LineSTL\MayGanGioang_ViewModel.cs" />
+    <Compile Include="ViewModel\LineSTL\MayKTAuto_ViewModel.cs" />
+    <Compile Include="ViewModel\LineSTL\MayKTDien_ViewModel.cs" />
+    <Compile Include="ViewModel\LineSTL\MayKTDoKhi_1ViewModel.cs" />
+    <Compile Include="ViewModel\LineSTL\MayKTDoKhi_2ViewModel.cs" />
+    <Compile Include="ViewModel\LineSTL\MayLuonOng_1ViewModel.cs" />
+    <Compile Include="ViewModel\LineSTL\MayLuonOng_2ViewModel.cs" />
+    <Compile Include="ViewModel\LineSTL\MaySietOc_ViewModel.cs" />
+    <Compile Include="ViewModel\LineSTL\TotalLineSTLViewModel.cs" />
+    <Compile Include="ViewModel\LoginDbViewModel.cs" />
+    <Compile Include="ViewModel\MysqlHelper.cs" />
+    <Compile Include="ViewModel\ControlBarViewModel.cs" />
+    <Compile Include="ViewModel\HomeViewModel.cs" />
+    <Compile Include="ViewModel\MainViewModel.cs" />
+    <Compile Include="ViewModel\Plan_ViewModel.cs" />
+    <Compile Include="ViewModel\Setting_ViewModel.cs" />
+    <Compile Include="ViewModel\TCPServerManager.cs" />
+    <Compile Include="ViewModel\Trouble\MainTrouble_ViewModel.cs" />
+    <Compile Include="ViewModel\Trouble\TroubleList_ViewModel.cs" />
+    <Compile Include="ViewModel\ViewCache.cs" />
+    <Compile Include="View\ControlBarDesign.xaml.cs">
+      <DependentUpon>ControlBarDesign.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="View\Home.xaml.cs">
+      <DependentUpon>Home.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="View\Line550B\MayLuonOng1.xaml.cs">
+      <DependentUpon>MayLuonOng1.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="View\Line550B\MayLuonOng2.xaml.cs">
+      <DependentUpon>MayLuonOng2.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="View\Line960B\MayKiemTraDoKhi_1.xaml.cs">
+      <DependentUpon>MayKiemTraDoKhi_1.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="View\LineSTL\MayInLazer.xaml.cs">
+      <DependentUpon>MayInLazer.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="View\LineSTL\MayBaoEpINV_2.xaml.cs">
+      <DependentUpon>MayBaoEpINV_2.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="View\LineSTL\MayBaoEpMG_1.xaml.cs">
+      <DependentUpon>MayBaoEpMG_1.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="View\LineSTL\MayBaoEpMG_2.xaml.cs">
+      <DependentUpon>MayBaoEpMG_2.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="View\LineSTL\MayBoiKeo_1.xaml.cs">
+      <DependentUpon>MayBoiKeo_1.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="View\LineSTL\MayBoiKeo_2.xaml.cs">
+      <DependentUpon>MayBoiKeo_2.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="View\LineSTL\MayCatDay.xaml.cs">
+      <DependentUpon>MayCatDay.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="View\LineSTL\MayCatLuoi.xaml.cs">
+      <DependentUpon>MayCatLuoi.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="View\LineSTL\MayChonTuyp_1.xaml.cs">
+      <DependentUpon>MayChonTuyp_1.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="View\LineSTL\MayChonTuyp_2.xaml.cs">
+      <DependentUpon>MayChonTuyp_2.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="View\LineSTL\MayCoOng_1.xaml.cs">
+      <DependentUpon>MayCoOng_1.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="View\LineSTL\MayCoOng_2.xaml.cs">
+      <DependentUpon>MayCoOng_2.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="View\LineSTL\MayDapBRK.xaml.cs">
+      <DependentUpon>MayDapBRK.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="View\LineSTL\MayGanGioang.xaml.cs">
+      <DependentUpon>MayGanGioang.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="View\LineSTL\MayKTAuto.xaml.cs">
+      <DependentUpon>MayKTAuto.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="View\LineSTL\MayKTDien.xaml.cs">
+      <DependentUpon>MayKTDien.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="View\LineSTL\MayKTDoKhi_1.xaml.cs">
+      <DependentUpon>MayKTDoKhi_1.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="View\LineSTL\MayKTDoKhi_2.xaml.cs">
+      <DependentUpon>MayKTDoKhi_2.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="View\LineSTL\MayLuonOng_1.xaml.cs">
+      <DependentUpon>MayLuonOng_1.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="View\LineSTL\MayLuonOng_2.xaml.cs">
+      <DependentUpon>MayLuonOng_2.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="View\LineSTL\MaySietOc.xaml.cs">
+      <DependentUpon>MaySietOc.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="View\LineSTL\TotalLineSTL.xaml.cs">
+      <DependentUpon>TotalLineSTL.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="View\Line400B\MayBaoEpINV_1.xaml.cs">
+      <DependentUpon>MayBaoEpINV_1.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="View\Line400B\MayBaoEpINV_2.xaml.cs">
+      <DependentUpon>MayBaoEpINV_2.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="View\Line400B\MayBaoEpMG_1.xaml.cs">
+      <DependentUpon>MayBaoEpMG_1.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="View\Line400B\MayBaoEpMG_2.xaml.cs">
+      <DependentUpon>MayBaoEpMG_2.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="View\Line400B\MayBoiKeo_1.xaml.cs">
+      <DependentUpon>MayBoiKeo_1.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="View\Line400B\MayBoiKeo_2.xaml.cs">
+      <DependentUpon>MayBoiKeo_2.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="View\Line400B\MayCatDay.xaml.cs">
+      <DependentUpon>MayCatDay.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="View\Line400B\MayCatLuoi.xaml.cs">
+      <DependentUpon>MayCatLuoi.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="View\Line400B\MayChonTuyp_1.xaml.cs">
+      <DependentUpon>MayChonTuyp_1.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="View\Line400B\MayChonTuyp_2.xaml.cs">
+      <DependentUpon>MayChonTuyp_2.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="View\Line400B\MayCoOng_1.xaml.cs">
+      <DependentUpon>MayCoOng_1.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="View\Line400B\MayCoOng_2.xaml.cs">
+      <DependentUpon>MayCoOng_2.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="View\Line400B\MayDapBRK.xaml.cs">
+      <DependentUpon>MayDapBRK.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="View\Line400B\MayGanGioang.xaml.cs">
+      <DependentUpon>MayGanGioang.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="View\Line400B\MayKTAuto.xaml.cs">
+      <DependentUpon>MayKTAuto.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="View\Line400B\MayKTDoKhi_1.xaml.cs">
+      <DependentUpon>MayKTDoKhi_1.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="View\Line400B\MayLuonOng2.xaml.cs">
+      <DependentUpon>MayLuonOng2.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="View\Line400B\MayLuonOng1.xaml.cs">
+      <DependentUpon>MayLuonOng1.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="View\Line400B\MaySietOc.xaml.cs">
+      <DependentUpon>MaySietOc.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="View\Line400B\TotalLine400B.xaml.cs">
+      <DependentUpon>TotalLine400B.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="View\Line550B\MayBaoEpINV_1.xaml.cs">
+      <DependentUpon>MayBaoEpINV_1.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="View\Line550B\MayBaoEpINV_2.xaml.cs">
+      <DependentUpon>MayBaoEpINV_2.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="View\Line550B\MayBaoEpMG_1.xaml.cs">
+      <DependentUpon>MayBaoEpMG_1.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="View\Line550B\MayBaoEpMG_2.xaml.cs">
+      <DependentUpon>MayBaoEpMG_2.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="View\Line550B\MayBoiKeo_1.xaml.cs">
+      <DependentUpon>MayBoiKeo_1.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="View\Line550B\MayBoiKeo_2.xaml.cs">
+      <DependentUpon>MayBoiKeo_2.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="View\Line550B\MayCatDay.xaml.cs">
+      <DependentUpon>MayCatDay.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="View\Line550B\MayCatLuoi.xaml.cs">
+      <DependentUpon>MayCatLuoi.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="View\Line550B\MayChonTuyp_1.xaml.cs">
+      <DependentUpon>MayChonTuyp_1.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="View\Line550B\MayChonTuyp_2.xaml.cs">
+      <DependentUpon>MayChonTuyp_2.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="View\Line550B\MayCoOng_1.xaml.cs">
+      <DependentUpon>MayCoOng_1.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="View\Line550B\MayCoOng_2.xaml.cs">
+      <DependentUpon>MayCoOng_2.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="View\Line550B\MayDapBRK.xaml.cs">
+      <DependentUpon>MayDapBRK.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="View\Line550B\MayGanGioang.xaml.cs">
+      <DependentUpon>MayGanGioang.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="View\Line550B\MayKTAuto.xaml.cs">
+      <DependentUpon>MayKTAuto.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="View\Line550B\MaySietOc.xaml.cs">
+      <DependentUpon>MaySietOc.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="View\Line550B\TotalLine550B.xaml.cs">
+      <DependentUpon>TotalLine550B.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="View\Line960B\MayBaoEpINV_1.xaml.cs">
+      <DependentUpon>MayBaoEpINV_1.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="View\Line960B\MayBaoEpINV_2.xaml.cs">
+      <DependentUpon>MayBaoEpINV_2.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="View\Line960B\MayBaoEpMG_1.xaml.cs">
+      <DependentUpon>MayBaoEpMG_1.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="View\Line960B\MayBaoEpMG_2.xaml.cs">
+      <DependentUpon>MayBaoEpMG_2.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="View\Line960B\MayBoiKeo_1.xaml.cs">
+      <DependentUpon>MayBoiKeo_1.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="View\Line960B\MayBoiKeo_2.xaml.cs">
+      <DependentUpon>MayBoiKeo_2.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="View\Line960B\MayCatDay.xaml.cs">
+      <DependentUpon>MayCatDay.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="View\Line960B\MayCatLuoi.xaml.cs">
+      <DependentUpon>MayCatLuoi.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="View\Line960B\MayChonTuyp_1.xaml.cs">
+      <DependentUpon>MayChonTuyp_1.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="View\Line960B\MayCoOng_1.xaml.cs">
+      <DependentUpon>MayCoOng_1.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="View\Line960B\MayCoOng_2.xaml.cs">
+      <DependentUpon>MayCoOng_2.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="View\Line960B\MayDapBRK.xaml.cs">
+      <DependentUpon>MayDapBRK.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="View\Line960B\MayGanGioang.xaml.cs">
+      <DependentUpon>MayGanGioang.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="View\Line960B\MayKTAuto.xaml.cs">
+      <DependentUpon>MayKTAuto.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="View\Line960B\MayLamSach.xaml.cs">
+      <DependentUpon>MayLamSach.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="View\Line960B\MayLotVo.xaml.cs">
+      <DependentUpon>MayLotVo.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="View\Line960B\MaySietOc.xaml.cs">
+      <DependentUpon>MaySietOc.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="View\Line960B\TotalLine960B.xaml.cs">
+      <DependentUpon>TotalLine960B.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="View\LoadingView.xaml.cs">
+      <DependentUpon>LoadingView.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="View\LoginDbWindow.xaml.cs">
+      <DependentUpon>LoginDbWindow.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="View\Plan_Window.xaml.cs">
+      <DependentUpon>Plan_Window.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="View\SettingWindow.xaml.cs">
+      <DependentUpon>SettingWindow.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="View\Setting_Window.xaml.cs">
+      <DependentUpon>Setting_Window.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="View\Trouble\MainTrouble.xaml.cs">
+      <DependentUpon>MainTrouble.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="View\Trouble\Trouble_List.xaml.cs">
+      <DependentUpon>Trouble_List.xaml</DependentUpon>
+    </Compile>
+    <Page Include="Assets\Icons.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Controls\ButtonDefault.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Controls\CardWithIcon.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Controls\LoadingControl.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Controls\MenuItem.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Controls\SubMenuItem.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Controls\UserPopup.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="MainWindow.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Compile Include="App.xaml.cs">
+      <DependentUpon>App.xaml</DependentUpon>
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Controls\CardWithIcon.xaml.cs">
+      <DependentUpon>CardWithIcon.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\MenuItem.xaml.cs">
+      <DependentUpon>MenuItem.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\SubMenuItem.xaml.cs">
+      <DependentUpon>SubMenuItem.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\UserPopup.xaml.cs">
+      <DependentUpon>UserPopup.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="MainWindow.xaml.cs">
+      <DependentUpon>MainWindow.xaml</DependentUpon>
+      <SubType>Code</SubType>
+    </Compile>
+    <Page Include="Resources\ButtonResource.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Resources\MainResource.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Styles\MainStyle.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Themes\DarkTheme.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="View\ControlBarDesign.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="View\Home.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="View\Line550B\MayLuonOng1.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="View\Line550B\MayLuonOng2.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="View\Line960B\MayKiemTraDoKhi_1.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="View\LineSTL\MayInLazer.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="View\LineSTL\MayBaoEpINV_2.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="View\LineSTL\MayBaoEpMG_1.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="View\LineSTL\MayBaoEpMG_2.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="View\LineSTL\MayBoiKeo_1.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="View\LineSTL\MayBoiKeo_2.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="View\LineSTL\MayCatDay.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="View\LineSTL\MayCatLuoi.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="View\LineSTL\MayChonTuyp_1.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="View\LineSTL\MayChonTuyp_2.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="View\LineSTL\MayCoOng_1.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="View\LineSTL\MayCoOng_2.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="View\LineSTL\MayDapBRK.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="View\LineSTL\MayGanGioang.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="View\LineSTL\MayKTAuto.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="View\LineSTL\MayKTDien.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="View\LineSTL\MayKTDoKhi_1.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="View\LineSTL\MayKTDoKhi_2.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="View\LineSTL\MayLuonOng_1.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="View\LineSTL\MayLuonOng_2.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="View\LineSTL\MaySietOc.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="View\LineSTL\TotalLineSTL.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="View\Line400B\MayBaoEpINV_1.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="View\Line400B\MayBaoEpINV_2.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="View\Line400B\MayBaoEpMG_1.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="View\Line400B\MayBaoEpMG_2.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="View\Line400B\MayBoiKeo_1.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="View\Line400B\MayBoiKeo_2.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="View\Line400B\MayCatDay.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="View\Line400B\MayCatLuoi.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="View\Line400B\MayChonTuyp_1.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="View\Line400B\MayChonTuyp_2.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="View\Line400B\MayCoOng_1.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="View\Line400B\MayCoOng_2.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="View\Line400B\MayDapBRK.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="View\Line400B\MayGanGioang.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="View\Line400B\MayKTAuto.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="View\Line400B\MayKTDoKhi_1.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="View\Line400B\MayLuonOng2.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="View\Line400B\MayLuonOng1.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="View\Line400B\MaySietOc.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="View\Line400B\TotalLine400B.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="View\Line550B\MayBaoEpINV_1.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="View\Line550B\MayBaoEpINV_2.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="View\Line550B\MayBaoEpMG_1.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="View\Line550B\MayBaoEpMG_2.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="View\Line550B\MayBoiKeo_1.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="View\Line550B\MayBoiKeo_2.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="View\Line550B\MayCatDay.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="View\Line550B\MayCatLuoi.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="View\Line550B\MayChonTuyp_1.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="View\Line550B\MayChonTuyp_2.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="View\Line550B\MayCoOng_1.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="View\Line550B\MayCoOng_2.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="View\Line550B\MayDapBRK.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="View\Line550B\MayGanGioang.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="View\Line550B\MayKTAuto.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="View\Line550B\MaySietOc.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="View\Line550B\TotalLine550B.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="View\Line960B\MayBaoEpINV_1.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="View\Line960B\MayBaoEpINV_2.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="View\Line960B\MayBaoEpMG_1.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="View\Line960B\MayBaoEpMG_2.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="View\Line960B\MayBoiKeo_1.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="View\Line960B\MayBoiKeo_2.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="View\Line960B\MayCatDay.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="View\Line960B\MayCatLuoi.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="View\Line960B\MayChonTuyp_1.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="View\Line960B\MayCoOng_1.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="View\Line960B\MayCoOng_2.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="View\Line960B\MayDapBRK.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="View\Line960B\MayGanGioang.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="View\Line960B\MayKTAuto.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="View\Line960B\MayLamSach.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="View\Line960B\MayLotVo.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="View\Line960B\MaySietOc.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="View\Line960B\TotalLine960B.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="View\LoadingView.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="View\LoginDbWindow.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="View\Plan_Window.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="View\SettingWindow.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="View\Setting_Window.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="View\Trouble\MainTrouble.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="View\Trouble\Trouble_List.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Properties\AssemblyInfo.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <None Include="packages.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Resources\logo.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Resources\logochuaxoa-removebg-preview.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Resources\Logo + Slogan- RGB.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Resources\Logo + Slogan.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Resources\842da72567f199afc0e0.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Resources\890bde8c1e58e006b949.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Resources\VCC GROUP %28RGB%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Resources\VCC_NoSlogan.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="images.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Image\images.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Image\images.ico" />
+  </ItemGroup>
+  <ItemGroup />
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>This project references NuGet package(s) that are missing on this computer. Use NuGet Package Restore to download them.  For more information, see http://go.microsoft.com/fwlink/?LinkID=322105. The missing file is {0}.</ErrorText>
+    </PropertyGroup>
+    <Error Condition="!Exists('packages\EntityFramework.6.5.1\build\EntityFramework.props')" Text="$([System.String]::Format('$(ErrorText)', 'packages\EntityFramework.6.5.1\build\EntityFramework.props'))" />
+    <Error Condition="!Exists('packages\EntityFramework.6.5.1\build\EntityFramework.targets')" Text="$([System.String]::Format('$(ErrorText)', 'packages\EntityFramework.6.5.1\build\EntityFramework.targets'))" />
+    <Error Condition="!Exists('packages\MaterialDesignThemes.4.0.0\build\MaterialDesignThemes.targets')" Text="$([System.String]::Format('$(ErrorText)', 'packages\MaterialDesignThemes.4.0.0\build\MaterialDesignThemes.targets'))" />
+    <Error Condition="!Exists('packages\CommunityToolkit.Mvvm.8.4.0\build\CommunityToolkit.Mvvm.targets')" Text="$([System.String]::Format('$(ErrorText)', 'packages\CommunityToolkit.Mvvm.8.4.0\build\CommunityToolkit.Mvvm.targets'))" />
+  </Target>
+  <Import Project="packages\EntityFramework.6.5.1\build\EntityFramework.targets" Condition="Exists('packages\EntityFramework.6.5.1\build\EntityFramework.targets')" />
+  <Import Project="packages\MaterialDesignThemes.4.0.0\build\MaterialDesignThemes.targets" Condition="Exists('packages\MaterialDesignThemes.4.0.0\build\MaterialDesignThemes.targets')" />
+  <Import Project="packages\CommunityToolkit.Mvvm.8.4.0\build\CommunityToolkit.Mvvm.targets" Condition="Exists('packages\CommunityToolkit.Mvvm.8.4.0\build\CommunityToolkit.Mvvm.targets')" />
+</Project>

@@ -1,0 +1,14 @@
+ UPDATE sdvn.plan_production pp
+ JOIN sdvn.machine m ON pp.MachineID = m.MachineID
+ SET 
+   pp.StartTime_1 = CONCAT(DATE(pp.Days), ' 06:00:00'),
+   pp.EndTime_1 = CONCAT(DATE(pp.Days), ' 18:00:00'),
+   pp.StartTime_2 = CONCAT(DATE(pp.Days), ' 18:00:00'),
+   pp.EndTime_2 = DATE_ADD(CONCAT(DATE(pp.Days), ' 06:00:00'), INTERVAL 1 DAY),
+   pp.DayPlan = 24,
+   pp.Target_Product = FLOOR(24 * 3600 / IFNULL(m.cycleTime, 1))
+ WHERE m.LineID = 3
+ AND m.MachineName <> 'Spare'
+  AND MONTH(pp.Days) = 8
+  AND YEAR(pp.Days) = 2025;
+SELECT * FROM sdvn.plan_production;

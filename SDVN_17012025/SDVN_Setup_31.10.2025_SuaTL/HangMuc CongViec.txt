@@ -1,0 +1,3 @@
+Ghi chú công tác:
+1. Thêm nút sửa máy (vì đếm ở bit lỗi không phản ánh đúng hiện trạng)
+2. THêm trang tổng quan của cả Line của Line 960B

@@ -1,0 +1,577 @@
+C:\Users\hoang\OneDrive\Máy tính\SDVN\bin\x64\Debug\SDVN.exe.config
+C:\Users\hoang\OneDrive\Máy tính\SDVN\bin\x64\Debug\SDVN.exe
+C:\Users\hoang\OneDrive\Máy tính\SDVN\bin\x64\Debug\SDVN.pdb
+C:\Users\hoang\OneDrive\Máy tính\SDVN\bin\x64\Debug\BouncyCastle.Cryptography.dll
+C:\Users\hoang\OneDrive\Máy tính\SDVN\bin\x64\Debug\ClosedXML.dll
+C:\Users\hoang\OneDrive\Máy tính\SDVN\bin\x64\Debug\ClosedXML.Parser.dll
+C:\Users\hoang\OneDrive\Máy tính\SDVN\bin\x64\Debug\DocumentFormat.OpenXml.dll
+C:\Users\hoang\OneDrive\Máy tính\SDVN\bin\x64\Debug\DocumentFormat.OpenXml.Framework.dll
+C:\Users\hoang\OneDrive\Máy tính\SDVN\bin\x64\Debug\EntityFramework.dll
+C:\Users\hoang\OneDrive\Máy tính\SDVN\bin\x64\Debug\EntityFramework.SqlServer.dll
+C:\Users\hoang\OneDrive\Máy tính\SDVN\bin\x64\Debug\ExcelNumberFormat.dll
+C:\Users\hoang\OneDrive\Máy tính\SDVN\bin\x64\Debug\Google.Protobuf.dll
+C:\Users\hoang\OneDrive\Máy tính\SDVN\bin\x64\Debug\K4os.Compression.LZ4.dll
+C:\Users\hoang\OneDrive\Máy tính\SDVN\bin\x64\Debug\K4os.Compression.LZ4.Streams.dll
+C:\Users\hoang\OneDrive\Máy tính\SDVN\bin\x64\Debug\K4os.Hash.xxHash.dll
+C:\Users\hoang\OneDrive\Máy tính\SDVN\bin\x64\Debug\LiveCharts.dll
+C:\Users\hoang\OneDrive\Máy tính\SDVN\bin\x64\Debug\LiveCharts.Wpf.dll
+C:\Users\hoang\OneDrive\Máy tính\SDVN\bin\x64\Debug\MaterialDesignColors.dll
+C:\Users\hoang\OneDrive\Máy tính\SDVN\bin\x64\Debug\MaterialDesignThemes.Wpf.dll
+C:\Users\hoang\OneDrive\Máy tính\SDVN\bin\x64\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\hoang\OneDrive\Máy tính\SDVN\bin\x64\Debug\Microsoft.Bcl.HashCode.dll
+C:\Users\hoang\OneDrive\Máy tính\SDVN\bin\x64\Debug\Microsoft.Expression.Interactions.dll
+C:\Users\hoang\OneDrive\Máy tính\SDVN\bin\x64\Debug\Microsoft.Xaml.Behaviors.dll
+C:\Users\hoang\OneDrive\Máy tính\SDVN\bin\x64\Debug\MySql.Data.dll
+C:\Users\hoang\OneDrive\Máy tính\SDVN\bin\x64\Debug\MySql.Data.EntityFramework.dll
+C:\Users\hoang\OneDrive\Máy tính\SDVN\bin\x64\Debug\RBush.dll
+C:\Users\hoang\OneDrive\Máy tính\SDVN\bin\x64\Debug\SimpleTCP.dll
+C:\Users\hoang\OneDrive\Máy tính\SDVN\bin\x64\Debug\SixLabors.Fonts.dll
+C:\Users\hoang\OneDrive\Máy tính\SDVN\bin\x64\Debug\System.Buffers.dll
+C:\Users\hoang\OneDrive\Máy tính\SDVN\bin\x64\Debug\System.Configuration.ConfigurationManager.dll
+C:\Users\hoang\OneDrive\Máy tính\SDVN\bin\x64\Debug\System.Diagnostics.DiagnosticSource.dll
+C:\Users\hoang\OneDrive\Máy tính\SDVN\bin\x64\Debug\System.IO.Pipelines.dll
+C:\Users\hoang\OneDrive\Máy tính\SDVN\bin\x64\Debug\System.Memory.dll
+C:\Users\hoang\OneDrive\Máy tính\SDVN\bin\x64\Debug\System.Numerics.Vectors.dll
+C:\Users\hoang\OneDrive\Máy tính\SDVN\bin\x64\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\hoang\OneDrive\Máy tính\SDVN\bin\x64\Debug\System.Text.Encodings.Web.dll
+C:\Users\hoang\OneDrive\Máy tính\SDVN\bin\x64\Debug\System.Text.Json.dll
+C:\Users\hoang\OneDrive\Máy tính\SDVN\bin\x64\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\hoang\OneDrive\Máy tính\SDVN\bin\x64\Debug\System.ValueTuple.dll
+C:\Users\hoang\OneDrive\Máy tính\SDVN\bin\x64\Debug\System.Windows.Interactivity.dll
+C:\Users\hoang\OneDrive\Máy tính\SDVN\bin\x64\Debug\ZstdSharp.dll
+C:\Users\hoang\OneDrive\Máy tính\SDVN\bin\x64\Debug\BouncyCastle.Cryptography.xml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\bin\x64\Debug\ClosedXML.pdb
+C:\Users\hoang\OneDrive\Máy tính\SDVN\bin\x64\Debug\ClosedXML.xml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\bin\x64\Debug\ClosedXML.Parser.xml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\bin\x64\Debug\DocumentFormat.OpenXml.xml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\bin\x64\Debug\DocumentFormat.OpenXml.Framework.xml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\bin\x64\Debug\EntityFramework.xml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\bin\x64\Debug\EntityFramework.SqlServer.xml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\bin\x64\Debug\ExcelNumberFormat.xml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\bin\x64\Debug\Google.Protobuf.pdb
+C:\Users\hoang\OneDrive\Máy tính\SDVN\bin\x64\Debug\Google.Protobuf.xml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\bin\x64\Debug\K4os.Compression.LZ4.xml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\bin\x64\Debug\K4os.Compression.LZ4.Streams.xml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\bin\x64\Debug\K4os.Hash.xxHash.xml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\bin\x64\Debug\LiveCharts.pdb
+C:\Users\hoang\OneDrive\Máy tính\SDVN\bin\x64\Debug\LiveCharts.xml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\bin\x64\Debug\LiveCharts.Wpf.pdb
+C:\Users\hoang\OneDrive\Máy tính\SDVN\bin\x64\Debug\LiveCharts.Wpf.xml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\bin\x64\Debug\MaterialDesignColors.pdb
+C:\Users\hoang\OneDrive\Máy tính\SDVN\bin\x64\Debug\MaterialDesignThemes.Wpf.pdb
+C:\Users\hoang\OneDrive\Máy tính\SDVN\bin\x64\Debug\MaterialDesignThemes.Wpf.xml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\bin\x64\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\bin\x64\Debug\Microsoft.Bcl.HashCode.xml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\bin\x64\Debug\Microsoft.Expression.Interactions.xml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\bin\x64\Debug\Microsoft.Xaml.Behaviors.pdb
+C:\Users\hoang\OneDrive\Máy tính\SDVN\bin\x64\Debug\Microsoft.Xaml.Behaviors.xml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\bin\x64\Debug\MySql.Data.xml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\bin\x64\Debug\MySql.Data.EntityFramework.xml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\bin\x64\Debug\RBush.xml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\bin\x64\Debug\SixLabors.Fonts.xml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\bin\x64\Debug\System.Buffers.xml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\bin\x64\Debug\System.Configuration.ConfigurationManager.xml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\bin\x64\Debug\System.Diagnostics.DiagnosticSource.xml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\bin\x64\Debug\System.IO.Pipelines.xml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\bin\x64\Debug\System.Memory.xml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\bin\x64\Debug\System.Numerics.Vectors.xml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\bin\x64\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\bin\x64\Debug\System.Text.Encodings.Web.xml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\bin\x64\Debug\System.Text.Json.xml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\bin\x64\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\bin\x64\Debug\System.ValueTuple.xml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\bin\x64\Debug\System.Windows.Interactivity.xml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\SDVN.csproj.AssemblyReference.cache
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\Resources\ButtonResource.baml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\Styles\MainStyle.baml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\Themes\DarkTheme.baml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\Controls\ButtonDefault.g.cs
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\Controls\CardWithIcon.g.cs
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\Controls\LoadingControl.g.cs
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\Controls\MenuItem.g.cs
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\Controls\SubMenuItem.g.cs
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\Controls\UserPopup.g.cs
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\MainWindow.g.cs
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\ControlBarDesign.g.cs
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Home.g.cs
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\LineSTL\MayBaoEpINV_1.g.cs
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\LineSTL\MayBaoEpINV_2.g.cs
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\LineSTL\MayBaoEpMG_1.g.cs
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\LineSTL\MayBaoEpMG_2.g.cs
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\LineSTL\MayBoiKeo_1.g.cs
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\LineSTL\MayBoiKeo_2.g.cs
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\LineSTL\MayCatDay.g.cs
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\LineSTL\MayCatLuoi.g.cs
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\LineSTL\MayChonTuyp_1.g.cs
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\LineSTL\MayChonTuyp_2.g.cs
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\LineSTL\MayCoOng_1.g.cs
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\LineSTL\MayCoOng_2.g.cs
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\LineSTL\MayDapBRK.g.cs
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\LineSTL\MayGanGioang.g.cs
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\LineSTL\MayKTAuto.g.cs
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\LineSTL\MayKTDien.g.cs
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\LineSTL\MayKTDoKhi_1.g.cs
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\LineSTL\MayKTDoKhi_2.g.cs
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\LineSTL\MayLuonOng_1.g.cs
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\LineSTL\MayLuonOng_2.g.cs
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\LineSTL\MaySietOc.g.cs
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\LineSTL\TotalLineSTL.g.cs
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Line400B\MayBaoEpINV_1.g.cs
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Line400B\MayBaoEpINV_2.g.cs
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Line400B\MayBaoEpMG_1.g.cs
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Line400B\MayBaoEpMG_2.g.cs
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Line400B\MayBoiKeo_1.g.cs
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Line400B\MayBoiKeo_2.g.cs
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Line400B\MayCatDay.g.cs
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Line400B\MayCatLuoi.g.cs
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Line400B\MayChonTuyp_1.g.cs
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Line400B\MayChonTuyp_2.g.cs
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Line400B\MayCoOng_1.g.cs
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Line400B\MayCoOng_2.g.cs
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Line400B\MayDapBRK.g.cs
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Line400B\MayGanGioang.g.cs
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Line400B\MayKTAuto.g.cs
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Line400B\MayKTDoKhi_1.g.cs
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Line400B\MayLamSach.g.cs
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Line400B\MayLotVo.g.cs
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Line400B\MaySietOc.g.cs
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Line400B\TotalLine400B.g.cs
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Line550B\MayBaoEpINV_1.g.cs
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Line550B\MayBaoEpINV_2.g.cs
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Line550B\MayBaoEpMG_1.g.cs
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Line550B\MayBaoEpMG_2.g.cs
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Line550B\MayBoiKeo_1.g.cs
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Line550B\MayBoiKeo_2.g.cs
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Line550B\MayCatDay.g.cs
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Line550B\MayCatLuoi.g.cs
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Line550B\MayChonTuyp_1.g.cs
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Line550B\MayChonTuyp_2.g.cs
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Line550B\MayCoOng_1.g.cs
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Line550B\MayCoOng_2.g.cs
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Line550B\MayDapBRK.g.cs
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Line550B\MayGanGioang.g.cs
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Line550B\MayKTAuto.g.cs
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Line550B\MaySietOc.g.cs
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Line550B\TotalLine550B.g.cs
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Line960B\MayBaoEpINV_1.g.cs
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Line960B\MayBaoEpINV_2.g.cs
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Line960B\MayBaoEpMG_1.g.cs
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Line960B\MayBaoEpMG_2.g.cs
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Line960B\MayBoiKeo_1.g.cs
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Line960B\MayBoiKeo_2.g.cs
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Line960B\MayCatDay.g.cs
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Line960B\MayCatLuoi.g.cs
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Line960B\MayChonTuyp_1.g.cs
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Line960B\MayChonTuyp_2.g.cs
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Line960B\MayCoOng_1.g.cs
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Line960B\MayCoOng_2.g.cs
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Line960B\MayDapBRK.g.cs
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Line960B\MayGanGioang.g.cs
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Line960B\MayKTAuto.g.cs
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Line960B\MayLamSach.g.cs
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Line960B\MayLotVo.g.cs
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Line960B\MaySietOc.g.cs
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Line960B\TotalLine960B.g.cs
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\LoginDbWindow.g.cs
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Plan_Window.g.cs
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\SettingWindow.g.cs
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Setting_Window.g.cs
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Trouble\MainTrouble.g.cs
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Trouble\Trouble_List.g.cs
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\App.g.cs
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\GeneratedInternalTypeHelper.g.cs
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\SDVN_MarkupCompile.cache
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\SDVN_MarkupCompile.lref
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\App.baml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\Assets\Icons.baml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\Controls\ButtonDefault.baml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\Controls\CardWithIcon.baml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\Controls\LoadingControl.baml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\Controls\MenuItem.baml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\Controls\SubMenuItem.baml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\Controls\UserPopup.baml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\MainWindow.baml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\Resources\MainResource.baml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\ControlBarDesign.baml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Home.baml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\LineSTL\MayBaoEpINV_1.baml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\LineSTL\MayBaoEpINV_2.baml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\LineSTL\MayBaoEpMG_1.baml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\LineSTL\MayBaoEpMG_2.baml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\LineSTL\MayBoiKeo_1.baml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\LineSTL\MayBoiKeo_2.baml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\LineSTL\MayCatDay.baml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\LineSTL\MayCatLuoi.baml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\LineSTL\MayChonTuyp_1.baml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\LineSTL\MayChonTuyp_2.baml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\LineSTL\MayCoOng_1.baml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\LineSTL\MayCoOng_2.baml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\LineSTL\MayDapBRK.baml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\LineSTL\MayGanGioang.baml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\LineSTL\MayKTAuto.baml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\LineSTL\MayKTDien.baml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\LineSTL\MayKTDoKhi_1.baml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\LineSTL\MayKTDoKhi_2.baml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\LineSTL\MayLuonOng_1.baml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\LineSTL\MayLuonOng_2.baml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\LineSTL\MaySietOc.baml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\LineSTL\TotalLineSTL.baml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Line400B\MayBaoEpINV_1.baml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Line400B\MayBaoEpINV_2.baml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Line400B\MayBaoEpMG_1.baml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Line400B\MayBaoEpMG_2.baml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Line400B\MayBoiKeo_1.baml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Line400B\MayBoiKeo_2.baml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Line400B\MayCatDay.baml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Line400B\MayCatLuoi.baml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Line400B\MayChonTuyp_1.baml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Line400B\MayChonTuyp_2.baml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Line400B\MayCoOng_1.baml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Line400B\MayCoOng_2.baml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Line400B\MayDapBRK.baml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Line400B\MayGanGioang.baml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Line400B\MayKTAuto.baml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Line400B\MayKTDoKhi_1.baml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Line400B\MayLamSach.baml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Line400B\MayLotVo.baml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Line400B\MaySietOc.baml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Line400B\TotalLine400B.baml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Line550B\MayBaoEpINV_1.baml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Line550B\MayBaoEpINV_2.baml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Line550B\MayBaoEpMG_1.baml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Line550B\MayBaoEpMG_2.baml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Line550B\MayBoiKeo_1.baml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Line550B\MayBoiKeo_2.baml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Line550B\MayCatDay.baml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Line550B\MayCatLuoi.baml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Line550B\MayChonTuyp_1.baml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Line550B\MayChonTuyp_2.baml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Line550B\MayCoOng_1.baml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Line550B\MayCoOng_2.baml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Line550B\MayDapBRK.baml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Line550B\MayGanGioang.baml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Line550B\MayKTAuto.baml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Line550B\MaySietOc.baml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Line550B\TotalLine550B.baml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Line960B\MayBaoEpINV_1.baml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Line960B\MayBaoEpINV_2.baml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Line960B\MayBaoEpMG_1.baml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Line960B\MayBaoEpMG_2.baml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Line960B\MayBoiKeo_1.baml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Line960B\MayBoiKeo_2.baml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Line960B\MayCatDay.baml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Line960B\MayCatLuoi.baml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Line960B\MayChonTuyp_1.baml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Line960B\MayChonTuyp_2.baml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Line960B\MayCoOng_1.baml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Line960B\MayCoOng_2.baml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Line960B\MayDapBRK.baml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Line960B\MayGanGioang.baml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Line960B\MayKTAuto.baml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Line960B\MayLamSach.baml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Line960B\MayLotVo.baml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Line960B\MaySietOc.baml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Line960B\TotalLine960B.baml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\LoginDbWindow.baml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Plan_Window.baml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\SettingWindow.baml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Setting_Window.baml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Trouble\MainTrouble.baml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\View\Trouble\Trouble_List.baml
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\SDVN.g.resources
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\SDVN.Properties.Resources.resources
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\SDVN.csproj.GenerateResource.cache
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\SDVN.csproj.CoreCompileInputs.cache
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\SDVN.csproj.Up2Date
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\SDVN.exe
+C:\Users\hoang\OneDrive\Máy tính\SDVN\obj\x64\Debug\SDVN.pdb
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\bin\x64\Debug\SDVN.exe.config
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\bin\x64\Debug\SDVN.exe
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\bin\x64\Debug\SDVN.pdb
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\bin\x64\Debug\BouncyCastle.Cryptography.dll
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\bin\x64\Debug\ClosedXML.dll
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\bin\x64\Debug\ClosedXML.Parser.dll
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\bin\x64\Debug\DocumentFormat.OpenXml.dll
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\bin\x64\Debug\DocumentFormat.OpenXml.Framework.dll
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\bin\x64\Debug\EntityFramework.dll
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\bin\x64\Debug\EntityFramework.SqlServer.dll
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\bin\x64\Debug\ExcelNumberFormat.dll
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\bin\x64\Debug\Google.Protobuf.dll
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\bin\x64\Debug\K4os.Compression.LZ4.dll
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\bin\x64\Debug\K4os.Compression.LZ4.Streams.dll
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\bin\x64\Debug\K4os.Hash.xxHash.dll
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\bin\x64\Debug\LiveCharts.dll
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\bin\x64\Debug\LiveCharts.Wpf.dll
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\bin\x64\Debug\MaterialDesignColors.dll
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\bin\x64\Debug\MaterialDesignThemes.Wpf.dll
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\bin\x64\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\bin\x64\Debug\Microsoft.Bcl.HashCode.dll
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\bin\x64\Debug\Microsoft.Expression.Interactions.dll
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\bin\x64\Debug\Microsoft.Xaml.Behaviors.dll
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\bin\x64\Debug\MySql.Data.dll
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\bin\x64\Debug\MySql.Data.Entity.EF6.dll
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\bin\x64\Debug\MySql.Data.EntityFramework.dll
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\bin\x64\Debug\RBush.dll
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\bin\x64\Debug\SimpleTCP.dll
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\bin\x64\Debug\SixLabors.Fonts.dll
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\bin\x64\Debug\System.Buffers.dll
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\bin\x64\Debug\System.Configuration.ConfigurationManager.dll
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\bin\x64\Debug\System.Diagnostics.DiagnosticSource.dll
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\bin\x64\Debug\System.IO.Pipelines.dll
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\bin\x64\Debug\System.Memory.dll
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\bin\x64\Debug\System.Numerics.Vectors.dll
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\bin\x64\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\bin\x64\Debug\System.Text.Encodings.Web.dll
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\bin\x64\Debug\System.Text.Json.dll
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\bin\x64\Debug\System.Threading.Tasks.Extensions.dll
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\bin\x64\Debug\System.ValueTuple.dll
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\bin\x64\Debug\System.Windows.Interactivity.dll
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\bin\x64\Debug\ZstdSharp.dll
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\bin\x64\Debug\BouncyCastle.Cryptography.xml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\bin\x64\Debug\ClosedXML.pdb
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\bin\x64\Debug\ClosedXML.xml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\bin\x64\Debug\ClosedXML.Parser.xml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\bin\x64\Debug\DocumentFormat.OpenXml.xml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\bin\x64\Debug\DocumentFormat.OpenXml.Framework.xml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\bin\x64\Debug\EntityFramework.xml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\bin\x64\Debug\EntityFramework.SqlServer.xml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\bin\x64\Debug\ExcelNumberFormat.xml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\bin\x64\Debug\Google.Protobuf.pdb
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\bin\x64\Debug\Google.Protobuf.xml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\bin\x64\Debug\K4os.Compression.LZ4.xml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\bin\x64\Debug\K4os.Compression.LZ4.Streams.xml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\bin\x64\Debug\K4os.Hash.xxHash.xml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\bin\x64\Debug\LiveCharts.pdb
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\bin\x64\Debug\LiveCharts.xml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\bin\x64\Debug\LiveCharts.Wpf.pdb
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\bin\x64\Debug\LiveCharts.Wpf.xml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\bin\x64\Debug\MaterialDesignColors.pdb
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\bin\x64\Debug\MaterialDesignThemes.Wpf.pdb
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\bin\x64\Debug\MaterialDesignThemes.Wpf.xml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\bin\x64\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\bin\x64\Debug\Microsoft.Bcl.HashCode.xml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\bin\x64\Debug\Microsoft.Expression.Interactions.xml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\bin\x64\Debug\Microsoft.Xaml.Behaviors.pdb
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\bin\x64\Debug\Microsoft.Xaml.Behaviors.xml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\bin\x64\Debug\MySql.Data.xml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\bin\x64\Debug\MySql.Data.Entity.EF6.xml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\bin\x64\Debug\MySql.Data.EntityFramework.xml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\bin\x64\Debug\RBush.xml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\bin\x64\Debug\SixLabors.Fonts.xml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\bin\x64\Debug\System.Buffers.xml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\bin\x64\Debug\System.Configuration.ConfigurationManager.xml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\bin\x64\Debug\System.Diagnostics.DiagnosticSource.xml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\bin\x64\Debug\System.IO.Pipelines.xml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\bin\x64\Debug\System.Memory.xml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\bin\x64\Debug\System.Numerics.Vectors.xml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\bin\x64\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\bin\x64\Debug\System.Text.Encodings.Web.xml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\bin\x64\Debug\System.Text.Json.xml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\bin\x64\Debug\System.Threading.Tasks.Extensions.xml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\bin\x64\Debug\System.ValueTuple.xml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\bin\x64\Debug\System.Windows.Interactivity.xml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\SDVN.csproj.AssemblyReference.cache
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\SDVN.exe.config
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\Resources\ButtonResource.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\Styles\MainStyle.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\Themes\DarkTheme.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\Controls\ButtonDefault.g.cs
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\Controls\CardWithIcon.g.cs
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\Controls\LoadingControl.g.cs
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\Controls\MenuItem.g.cs
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\Controls\SubMenuItem.g.cs
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\Controls\UserPopup.g.cs
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\MainWindow.g.cs
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\ControlBarDesign.g.cs
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Home.g.cs
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\LineSTL\MayBaoEpINV_1.g.cs
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\LineSTL\MayBaoEpINV_2.g.cs
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\LineSTL\MayBaoEpMG_1.g.cs
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\LineSTL\MayBaoEpMG_2.g.cs
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\LineSTL\MayBoiKeo_1.g.cs
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\LineSTL\MayBoiKeo_2.g.cs
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\LineSTL\MayCatDay.g.cs
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\LineSTL\MayCatLuoi.g.cs
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\LineSTL\MayChonTuyp_1.g.cs
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\LineSTL\MayChonTuyp_2.g.cs
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\LineSTL\MayCoOng_1.g.cs
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\LineSTL\MayCoOng_2.g.cs
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\LineSTL\MayDapBRK.g.cs
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\LineSTL\MayGanGioang.g.cs
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\LineSTL\MayKTAuto.g.cs
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\LineSTL\MayKTDien.g.cs
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\LineSTL\MayKTDoKhi_1.g.cs
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\LineSTL\MayKTDoKhi_2.g.cs
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\LineSTL\MayLuonOng_1.g.cs
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\LineSTL\MayLuonOng_2.g.cs
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\LineSTL\MaySietOc.g.cs
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\LineSTL\TotalLineSTL.g.cs
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Line400B\MayBaoEpINV_1.g.cs
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Line400B\MayBaoEpINV_2.g.cs
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Line400B\MayBaoEpMG_1.g.cs
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Line400B\MayBaoEpMG_2.g.cs
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Line400B\MayBoiKeo_1.g.cs
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Line400B\MayBoiKeo_2.g.cs
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Line400B\MayCatDay.g.cs
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Line400B\MayCatLuoi.g.cs
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Line400B\MayChonTuyp_1.g.cs
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Line400B\MayChonTuyp_2.g.cs
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Line400B\MayCoOng_1.g.cs
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Line400B\MayCoOng_2.g.cs
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Line400B\MayDapBRK.g.cs
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Line400B\MayGanGioang.g.cs
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Line400B\MayKTAuto.g.cs
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Line400B\MayKTDoKhi_1.g.cs
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Line400B\MayLamSach.g.cs
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Line400B\MayLotVo.g.cs
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Line400B\MaySietOc.g.cs
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Line400B\TotalLine400B.g.cs
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Line550B\MayBaoEpINV_1.g.cs
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Line550B\MayBaoEpINV_2.g.cs
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Line550B\MayBaoEpMG_1.g.cs
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Line550B\MayBaoEpMG_2.g.cs
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Line550B\MayBoiKeo_1.g.cs
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Line550B\MayBoiKeo_2.g.cs
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Line550B\MayCatDay.g.cs
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Line550B\MayCatLuoi.g.cs
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Line550B\MayChonTuyp_1.g.cs
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Line550B\MayChonTuyp_2.g.cs
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Line550B\MayCoOng_1.g.cs
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Line550B\MayCoOng_2.g.cs
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Line550B\MayDapBRK.g.cs
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Line550B\MayGanGioang.g.cs
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Line550B\MayKTAuto.g.cs
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Line550B\MaySietOc.g.cs
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Line550B\TotalLine550B.g.cs
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Line960B\MayBaoEpINV_1.g.cs
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Line960B\MayBaoEpINV_2.g.cs
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Line960B\MayBaoEpMG_1.g.cs
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Line960B\MayBaoEpMG_2.g.cs
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Line960B\MayBoiKeo_1.g.cs
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Line960B\MayBoiKeo_2.g.cs
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Line960B\MayCatDay.g.cs
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Line960B\MayCatLuoi.g.cs
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Line960B\MayChonTuyp_1.g.cs
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Line960B\MayChonTuyp_2.g.cs
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Line960B\MayCoOng_1.g.cs
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Line960B\MayCoOng_2.g.cs
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Line960B\MayDapBRK.g.cs
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Line960B\MayGanGioang.g.cs
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Line960B\MayKTAuto.g.cs
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Line960B\MayLamSach.g.cs
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Line960B\MayLotVo.g.cs
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Line960B\MaySietOc.g.cs
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Line960B\TotalLine960B.g.cs
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\LoginDbWindow.g.cs
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Plan_Window.g.cs
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\SettingWindow.g.cs
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Setting_Window.g.cs
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Trouble\MainTrouble.g.cs
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Trouble\Trouble_List.g.cs
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\App.g.cs
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\GeneratedInternalTypeHelper.g.cs
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\SDVN_MarkupCompile.cache
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\SDVN_MarkupCompile.lref
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\App.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\Assets\Icons.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\Controls\ButtonDefault.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\Controls\CardWithIcon.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\Controls\LoadingControl.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\Controls\MenuItem.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\Controls\SubMenuItem.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\Controls\UserPopup.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\MainWindow.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\Resources\MainResource.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\ControlBarDesign.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Home.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\LineSTL\MayBaoEpINV_1.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\LineSTL\MayBaoEpINV_2.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\LineSTL\MayBaoEpMG_1.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\LineSTL\MayBaoEpMG_2.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\LineSTL\MayBoiKeo_1.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\LineSTL\MayBoiKeo_2.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\LineSTL\MayCatDay.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\LineSTL\MayCatLuoi.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\LineSTL\MayChonTuyp_1.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\LineSTL\MayChonTuyp_2.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\LineSTL\MayCoOng_1.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\LineSTL\MayCoOng_2.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\LineSTL\MayDapBRK.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\LineSTL\MayGanGioang.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\LineSTL\MayKTAuto.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\LineSTL\MayKTDien.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\LineSTL\MayKTDoKhi_1.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\LineSTL\MayKTDoKhi_2.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\LineSTL\MayLuonOng_1.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\LineSTL\MayLuonOng_2.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\LineSTL\MaySietOc.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\LineSTL\TotalLineSTL.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Line400B\MayBaoEpINV_1.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Line400B\MayBaoEpINV_2.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Line400B\MayBaoEpMG_1.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Line400B\MayBaoEpMG_2.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Line400B\MayBoiKeo_1.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Line400B\MayBoiKeo_2.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Line400B\MayCatDay.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Line400B\MayCatLuoi.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Line400B\MayChonTuyp_1.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Line400B\MayChonTuyp_2.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Line400B\MayCoOng_1.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Line400B\MayCoOng_2.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Line400B\MayDapBRK.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Line400B\MayGanGioang.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Line400B\MayKTAuto.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Line400B\MayKTDoKhi_1.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Line400B\MayLamSach.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Line400B\MayLotVo.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Line400B\MaySietOc.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Line400B\TotalLine400B.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Line550B\MayBaoEpINV_1.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Line550B\MayBaoEpINV_2.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Line550B\MayBaoEpMG_1.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Line550B\MayBaoEpMG_2.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Line550B\MayBoiKeo_1.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Line550B\MayBoiKeo_2.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Line550B\MayCatDay.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Line550B\MayCatLuoi.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Line550B\MayChonTuyp_1.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Line550B\MayChonTuyp_2.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Line550B\MayCoOng_1.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Line550B\MayCoOng_2.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Line550B\MayDapBRK.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Line550B\MayGanGioang.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Line550B\MayKTAuto.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Line550B\MaySietOc.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Line550B\TotalLine550B.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Line960B\MayBaoEpINV_1.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Line960B\MayBaoEpINV_2.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Line960B\MayBaoEpMG_1.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Line960B\MayBaoEpMG_2.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Line960B\MayBoiKeo_1.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Line960B\MayBoiKeo_2.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Line960B\MayCatDay.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Line960B\MayCatLuoi.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Line960B\MayChonTuyp_1.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Line960B\MayChonTuyp_2.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Line960B\MayCoOng_1.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Line960B\MayCoOng_2.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Line960B\MayDapBRK.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Line960B\MayGanGioang.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Line960B\MayKTAuto.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Line960B\MayLamSach.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Line960B\MayLotVo.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Line960B\MaySietOc.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Line960B\TotalLine960B.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\LoginDbWindow.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Plan_Window.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\SettingWindow.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Setting_Window.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Trouble\MainTrouble.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\View\Trouble\Trouble_List.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\SDVN.g.resources
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\SDVN.Properties.Resources.resources
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\SDVN.csproj.GenerateResource.cache
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\SDVN.csproj.CoreCompileInputs.cache
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\SDVN.csproj.Up2Date
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\SDVN.exe
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\SDVN\obj\x64\Debug\SDVN.pdb

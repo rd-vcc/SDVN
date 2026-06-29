@@ -1,0 +1,113 @@
+C:\Users\JEYDERHT\Desktop\UI Controls\WPFModernVerticalMenu\bin\Debug\WPFModernVerticalMenu.exe.config
+C:\Users\JEYDERHT\Desktop\UI Controls\WPFModernVerticalMenu\bin\Debug\WPFModernVerticalMenu.exe
+C:\Users\JEYDERHT\Desktop\UI Controls\WPFModernVerticalMenu\bin\Debug\WPFModernVerticalMenu.pdb
+C:\Users\JEYDERHT\Desktop\UI Controls\WPFModernVerticalMenu\obj\Debug\WPFModernVerticalMenu.csprojAssemblyReference.cache
+C:\Users\JEYDERHT\Desktop\UI Controls\WPFModernVerticalMenu\obj\Debug\Controls\MenuItem.g.cs
+C:\Users\JEYDERHT\Desktop\UI Controls\WPFModernVerticalMenu\obj\Debug\Controls\UserPopup.g.cs
+C:\Users\JEYDERHT\Desktop\UI Controls\WPFModernVerticalMenu\obj\Debug\MainWindow.g.cs
+C:\Users\JEYDERHT\Desktop\UI Controls\WPFModernVerticalMenu\obj\Debug\App.g.cs
+C:\Users\JEYDERHT\Desktop\UI Controls\WPFModernVerticalMenu\obj\Debug\WPFModernVerticalMenu_MarkupCompile.cache
+C:\Users\JEYDERHT\Desktop\UI Controls\WPFModernVerticalMenu\obj\Debug\WPFModernVerticalMenu_MarkupCompile.lref
+C:\Users\JEYDERHT\Desktop\UI Controls\WPFModernVerticalMenu\obj\Debug\App.baml
+C:\Users\JEYDERHT\Desktop\UI Controls\WPFModernVerticalMenu\obj\Debug\Assets\Icons.baml
+C:\Users\JEYDERHT\Desktop\UI Controls\WPFModernVerticalMenu\obj\Debug\Controls\MenuItem.baml
+C:\Users\JEYDERHT\Desktop\UI Controls\WPFModernVerticalMenu\obj\Debug\Controls\UserPopup.baml
+C:\Users\JEYDERHT\Desktop\UI Controls\WPFModernVerticalMenu\obj\Debug\MainWindow.baml
+C:\Users\JEYDERHT\Desktop\UI Controls\WPFModernVerticalMenu\obj\Debug\Themes\DarkTheme.baml
+C:\Users\JEYDERHT\Desktop\UI Controls\WPFModernVerticalMenu\obj\Debug\WPFModernVerticalMenu.g.resources
+C:\Users\JEYDERHT\Desktop\UI Controls\WPFModernVerticalMenu\obj\Debug\WPFModernVerticalMenu.Properties.Resources.resources
+C:\Users\JEYDERHT\Desktop\UI Controls\WPFModernVerticalMenu\obj\Debug\WPFModernVerticalMenu.csproj.GenerateResource.cache
+C:\Users\JEYDERHT\Desktop\UI Controls\WPFModernVerticalMenu\obj\Debug\WPFModernVerticalMenu.csproj.CoreCompileInputs.cache
+C:\Users\JEYDERHT\Desktop\UI Controls\WPFModernVerticalMenu\obj\Debug\WPFModernVerticalMenu.exe
+C:\Users\JEYDERHT\Desktop\UI Controls\WPFModernVerticalMenu\obj\Debug\WPFModernVerticalMenu.pdb
+C:\Users\JEYDERHT\Desktop\UI Controls\WPFModernVerticalMenu\obj\Debug\GeneratedInternalTypeHelper.g.cs
+C:\Users\JEYDERHT\Desktop\UI Controls\WPFModernVerticalMenu\obj\Debug\Styles\MainStyle.baml
+C:\Users\JEYDERHT\Desktop\UI Controls\WPFModernVerticalMenu\obj\Debug\Pages\Home.g.cs
+C:\Users\JEYDERHT\Desktop\UI Controls\WPFModernVerticalMenu\obj\Debug\Pages\Home.baml
+C:\Users\JEYDERHT\Desktop\UI Controls\WPFModernVerticalMenu\obj\Debug\Pages\Dashboard.g.cs
+C:\Users\JEYDERHT\Desktop\UI Controls\WPFModernVerticalMenu\obj\Debug\Pages\Dashboard.baml
+E:\2.C#\3.WPF\1.SideBar\WPFModernVerticalMenu-main\bin\Debug\WPFModernVerticalMenu.exe.config
+E:\2.C#\3.WPF\1.SideBar\WPFModernVerticalMenu-main\bin\Debug\WPFModernVerticalMenu.exe
+E:\2.C#\3.WPF\1.SideBar\WPFModernVerticalMenu-main\bin\Debug\WPFModernVerticalMenu.pdb
+E:\2.C#\3.WPF\1.SideBar\WPFModernVerticalMenu-main\obj\Debug\WPFModernVerticalMenu.csproj.AssemblyReference.cache
+E:\2.C#\3.WPF\1.SideBar\WPFModernVerticalMenu-main\obj\Debug\WPFModernVerticalMenu.csproj.SuggestedBindingRedirects.cache
+E:\2.C#\3.WPF\1.SideBar\WPFModernVerticalMenu-main\obj\Debug\Controls\MenuItem.g.cs
+E:\2.C#\3.WPF\1.SideBar\WPFModernVerticalMenu-main\obj\Debug\Controls\UserPopup.g.cs
+E:\2.C#\3.WPF\1.SideBar\WPFModernVerticalMenu-main\obj\Debug\MainWindow.g.cs
+E:\2.C#\3.WPF\1.SideBar\WPFModernVerticalMenu-main\obj\Debug\Pages\Dashboard.g.cs
+E:\2.C#\3.WPF\1.SideBar\WPFModernVerticalMenu-main\obj\Debug\Pages\Home.g.cs
+E:\2.C#\3.WPF\1.SideBar\WPFModernVerticalMenu-main\obj\Debug\App.g.cs
+E:\2.C#\3.WPF\1.SideBar\WPFModernVerticalMenu-main\obj\Debug\GeneratedInternalTypeHelper.g.cs
+E:\2.C#\3.WPF\1.SideBar\WPFModernVerticalMenu-main\obj\Debug\WPFModernVerticalMenu_MarkupCompile.cache
+E:\2.C#\3.WPF\1.SideBar\WPFModernVerticalMenu-main\obj\Debug\WPFModernVerticalMenu_MarkupCompile.lref
+E:\2.C#\3.WPF\1.SideBar\WPFModernVerticalMenu-main\obj\Debug\App.baml
+E:\2.C#\3.WPF\1.SideBar\WPFModernVerticalMenu-main\obj\Debug\Assets\Icons.baml
+E:\2.C#\3.WPF\1.SideBar\WPFModernVerticalMenu-main\obj\Debug\Controls\MenuItem.baml
+E:\2.C#\3.WPF\1.SideBar\WPFModernVerticalMenu-main\obj\Debug\Controls\UserPopup.baml
+E:\2.C#\3.WPF\1.SideBar\WPFModernVerticalMenu-main\obj\Debug\MainWindow.baml
+E:\2.C#\3.WPF\1.SideBar\WPFModernVerticalMenu-main\obj\Debug\Pages\Dashboard.baml
+E:\2.C#\3.WPF\1.SideBar\WPFModernVerticalMenu-main\obj\Debug\Pages\Home.baml
+E:\2.C#\3.WPF\1.SideBar\WPFModernVerticalMenu-main\obj\Debug\Styles\MainStyle.baml
+E:\2.C#\3.WPF\1.SideBar\WPFModernVerticalMenu-main\obj\Debug\Themes\DarkTheme.baml
+E:\2.C#\3.WPF\1.SideBar\WPFModernVerticalMenu-main\obj\Debug\WPFModernVerticalMenu.g.resources
+E:\2.C#\3.WPF\1.SideBar\WPFModernVerticalMenu-main\obj\Debug\WPFModernVerticalMenu.Properties.Resources.resources
+E:\2.C#\3.WPF\1.SideBar\WPFModernVerticalMenu-main\obj\Debug\WPFModernVerticalMenu.csproj.GenerateResource.cache
+E:\2.C#\3.WPF\1.SideBar\WPFModernVerticalMenu-main\obj\Debug\WPFModernVerticalMenu.csproj.CoreCompileInputs.cache
+E:\2.C#\3.WPF\1.SideBar\WPFModernVerticalMenu-main\obj\Debug\WPFModernVerticalMenu.exe
+E:\2.C#\3.WPF\1.SideBar\WPFModernVerticalMenu-main\obj\Debug\WPFModernVerticalMenu.pdb
+Z:\8. Public\4. EGN\3. RD\Template\WPFModernVerticalMenu-main\bin\Debug\WPFModernVerticalMenu.exe.config
+Z:\8. Public\4. EGN\3. RD\Template\WPFModernVerticalMenu-main\bin\Debug\WPFModernVerticalMenu.exe
+Z:\8. Public\4. EGN\3. RD\Template\WPFModernVerticalMenu-main\bin\Debug\WPFModernVerticalMenu.pdb
+Z:\8. Public\4. EGN\3. RD\Template\WPFModernVerticalMenu-main\obj\Debug\WPFModernVerticalMenu.csproj.AssemblyReference.cache
+Z:\8. Public\4. EGN\3. RD\Template\WPFModernVerticalMenu-main\obj\Debug\Controls\MenuItem.g.cs
+Z:\8. Public\4. EGN\3. RD\Template\WPFModernVerticalMenu-main\obj\Debug\Controls\UserPopup.g.cs
+Z:\8. Public\4. EGN\3. RD\Template\WPFModernVerticalMenu-main\obj\Debug\MainWindow.g.cs
+Z:\8. Public\4. EGN\3. RD\Template\WPFModernVerticalMenu-main\obj\Debug\Pages\Dashboard.g.cs
+Z:\8. Public\4. EGN\3. RD\Template\WPFModernVerticalMenu-main\obj\Debug\Pages\Home.g.cs
+Z:\8. Public\4. EGN\3. RD\Template\WPFModernVerticalMenu-main\obj\Debug\App.g.cs
+Z:\8. Public\4. EGN\3. RD\Template\WPFModernVerticalMenu-main\obj\Debug\GeneratedInternalTypeHelper.g.cs
+Z:\8. Public\4. EGN\3. RD\Template\WPFModernVerticalMenu-main\obj\Debug\WPFModernVerticalMenu_MarkupCompile.cache
+Z:\8. Public\4. EGN\3. RD\Template\WPFModernVerticalMenu-main\obj\Debug\WPFModernVerticalMenu_MarkupCompile.lref
+Z:\8. Public\4. EGN\3. RD\Template\WPFModernVerticalMenu-main\obj\Debug\App.baml
+Z:\8. Public\4. EGN\3. RD\Template\WPFModernVerticalMenu-main\obj\Debug\Assets\Icons.baml
+Z:\8. Public\4. EGN\3. RD\Template\WPFModernVerticalMenu-main\obj\Debug\Controls\MenuItem.baml
+Z:\8. Public\4. EGN\3. RD\Template\WPFModernVerticalMenu-main\obj\Debug\Controls\UserPopup.baml
+Z:\8. Public\4. EGN\3. RD\Template\WPFModernVerticalMenu-main\obj\Debug\MainWindow.baml
+Z:\8. Public\4. EGN\3. RD\Template\WPFModernVerticalMenu-main\obj\Debug\Pages\Dashboard.baml
+Z:\8. Public\4. EGN\3. RD\Template\WPFModernVerticalMenu-main\obj\Debug\Pages\Home.baml
+Z:\8. Public\4. EGN\3. RD\Template\WPFModernVerticalMenu-main\obj\Debug\Styles\MainStyle.baml
+Z:\8. Public\4. EGN\3. RD\Template\WPFModernVerticalMenu-main\obj\Debug\Themes\DarkTheme.baml
+Z:\8. Public\4. EGN\3. RD\Template\WPFModernVerticalMenu-main\obj\Debug\WPFModernVerticalMenu.g.resources
+Z:\8. Public\4. EGN\3. RD\Template\WPFModernVerticalMenu-main\obj\Debug\WPFModernVerticalMenu.Properties.Resources.resources
+Z:\8. Public\4. EGN\3. RD\Template\WPFModernVerticalMenu-main\obj\Debug\WPFModernVerticalMenu.csproj.GenerateResource.cache
+Z:\8. Public\4. EGN\3. RD\Template\WPFModernVerticalMenu-main\obj\Debug\WPFModernVerticalMenu.csproj.CoreCompileInputs.cache
+Z:\8. Public\4. EGN\3. RD\Template\WPFModernVerticalMenu-main\obj\Debug\WPFModernVerticalMenu.exe
+Z:\8. Public\4. EGN\3. RD\Template\WPFModernVerticalMenu-main\obj\Debug\WPFModernVerticalMenu.pdb
+D:\3.Dự án\Template_PM\WPFModernVerticalMenu-main\bin\Debug\WPFModernVerticalMenu.exe.config
+D:\3.Dự án\Template_PM\WPFModernVerticalMenu-main\bin\Debug\WPFModernVerticalMenu.exe
+D:\3.Dự án\Template_PM\WPFModernVerticalMenu-main\bin\Debug\WPFModernVerticalMenu.pdb
+D:\3.Dự án\Template_PM\WPFModernVerticalMenu-main\obj\Debug\WPFModernVerticalMenu.csproj.AssemblyReference.cache
+D:\3.Dự án\Template_PM\WPFModernVerticalMenu-main\obj\Debug\Controls\MenuItem.g.cs
+D:\3.Dự án\Template_PM\WPFModernVerticalMenu-main\obj\Debug\Controls\UserPopup.g.cs
+D:\3.Dự án\Template_PM\WPFModernVerticalMenu-main\obj\Debug\MainWindow.g.cs
+D:\3.Dự án\Template_PM\WPFModernVerticalMenu-main\obj\Debug\Pages\Dashboard.g.cs
+D:\3.Dự án\Template_PM\WPFModernVerticalMenu-main\obj\Debug\Pages\Home.g.cs
+D:\3.Dự án\Template_PM\WPFModernVerticalMenu-main\obj\Debug\App.g.cs
+D:\3.Dự án\Template_PM\WPFModernVerticalMenu-main\obj\Debug\GeneratedInternalTypeHelper.g.cs
+D:\3.Dự án\Template_PM\WPFModernVerticalMenu-main\obj\Debug\WPFModernVerticalMenu_MarkupCompile.cache
+D:\3.Dự án\Template_PM\WPFModernVerticalMenu-main\obj\Debug\WPFModernVerticalMenu_MarkupCompile.lref
+D:\3.Dự án\Template_PM\WPFModernVerticalMenu-main\obj\Debug\App.baml
+D:\3.Dự án\Template_PM\WPFModernVerticalMenu-main\obj\Debug\Assets\Icons.baml
+D:\3.Dự án\Template_PM\WPFModernVerticalMenu-main\obj\Debug\Controls\MenuItem.baml
+D:\3.Dự án\Template_PM\WPFModernVerticalMenu-main\obj\Debug\Controls\UserPopup.baml
+D:\3.Dự án\Template_PM\WPFModernVerticalMenu-main\obj\Debug\MainWindow.baml
+D:\3.Dự án\Template_PM\WPFModernVerticalMenu-main\obj\Debug\Pages\Dashboard.baml
+D:\3.Dự án\Template_PM\WPFModernVerticalMenu-main\obj\Debug\Pages\Home.baml
+D:\3.Dự án\Template_PM\WPFModernVerticalMenu-main\obj\Debug\Styles\MainStyle.baml
+D:\3.Dự án\Template_PM\WPFModernVerticalMenu-main\obj\Debug\Themes\DarkTheme.baml
+D:\3.Dự án\Template_PM\WPFModernVerticalMenu-main\obj\Debug\WPFModernVerticalMenu.g.resources
+D:\3.Dự án\Template_PM\WPFModernVerticalMenu-main\obj\Debug\WPFModernVerticalMenu.Properties.Resources.resources
+D:\3.Dự án\Template_PM\WPFModernVerticalMenu-main\obj\Debug\WPFModernVerticalMenu.csproj.GenerateResource.cache
+D:\3.Dự án\Template_PM\WPFModernVerticalMenu-main\obj\Debug\WPFModernVerticalMenu.csproj.CoreCompileInputs.cache
+D:\3.Dự án\Template_PM\WPFModernVerticalMenu-main\obj\Debug\WPFModernVerticalMenu.exe
+D:\3.Dự án\Template_PM\WPFModernVerticalMenu-main\obj\Debug\WPFModernVerticalMenu.pdb

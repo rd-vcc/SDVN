@@ -1,0 +1,283 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\SDVN_070326\\ver2\\SDVN_17012025\\SDVN_Setup_31.10.2025_SuaTL\\SDVN\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A3046A9B-3166-4C71-8845-A664105D1D5E}|SDVN.csproj|D:\\SDVN_070326\\ver2\\SDVN_17012025\\SDVN_Setup_31.10.2025_SuaTL\\SDVN\\viewmodel\\mysqlhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3046A9B-3166-4C71-8845-A664105D1D5E}|SDVN.csproj|solutionrelative:viewmodel\\mysqlhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3046A9B-3166-4C71-8845-A664105D1D5E}|SDVN.csproj|D:\\SDVN_070326\\ver2\\SDVN_17012025\\SDVN_Setup_31.10.2025_SuaTL\\SDVN\\viewmodel\\tcpservermanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3046A9B-3166-4C71-8845-A664105D1D5E}|SDVN.csproj|solutionrelative:viewmodel\\tcpservermanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3046A9B-3166-4C71-8845-A664105D1D5E}|SDVN.csproj|d:\\sdvn_070326\\ver2\\sdvn_17012025\\sdvn_setup_31.10.2025_suatl\\sdvn\\viewmodel\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3046A9B-3166-4C71-8845-A664105D1D5E}|SDVN.csproj|solutionrelative:viewmodel\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3046A9B-3166-4C71-8845-A664105D1D5E}|SDVN.csproj|D:\\SDVN_070326\\ver2\\SDVN_17012025\\SDVN_Setup_31.10.2025_SuaTL\\SDVN\\viewmodel\\homeviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3046A9B-3166-4C71-8845-A664105D1D5E}|SDVN.csproj|solutionrelative:viewmodel\\homeviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3046A9B-3166-4C71-8845-A664105D1D5E}|SDVN.csproj|D:\\SDVN_070326\\ver2\\SDVN_17012025\\SDVN_Setup_31.10.2025_SuaTL\\SDVN\\viewmodel\\setting_viewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3046A9B-3166-4C71-8845-A664105D1D5E}|SDVN.csproj|solutionrelative:viewmodel\\setting_viewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3046A9B-3166-4C71-8845-A664105D1D5E}|SDVN.csproj|D:\\SDVN_070326\\ver2\\SDVN_17012025\\SDVN_Setup_31.10.2025_SuaTL\\SDVN\\viewmodel\\calculate_class.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3046A9B-3166-4C71-8845-A664105D1D5E}|SDVN.csproj|solutionrelative:viewmodel\\calculate_class.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3046A9B-3166-4C71-8845-A664105D1D5E}|SDVN.csproj|D:\\SDVN_070326\\ver2\\SDVN_17012025\\SDVN_Setup_31.10.2025_SuaTL\\SDVN\\viewmodel\\line550b\\mayluonong_1viewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3046A9B-3166-4C71-8845-A664105D1D5E}|SDVN.csproj|solutionrelative:viewmodel\\line550b\\mayluonong_1viewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3046A9B-3166-4C71-8845-A664105D1D5E}|SDVN.csproj|D:\\SDVN_070326\\ver2\\SDVN_17012025\\SDVN_Setup_31.10.2025_SuaTL\\SDVN\\viewmodel\\line550b\\maybaoepinv_1viewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3046A9B-3166-4C71-8845-A664105D1D5E}|SDVN.csproj|solutionrelative:viewmodel\\line550b\\maybaoepinv_1viewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3046A9B-3166-4C71-8845-A664105D1D5E}|SDVN.csproj|D:\\SDVN_070326\\ver2\\SDVN_17012025\\SDVN_Setup_31.10.2025_SuaTL\\SDVN\\viewmodel\\line550b\\totalline550bviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3046A9B-3166-4C71-8845-A664105D1D5E}|SDVN.csproj|solutionrelative:viewmodel\\line550b\\totalline550bviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3046A9B-3166-4C71-8845-A664105D1D5E}|SDVN.csproj|D:\\SDVN_070326\\ver2\\SDVN_17012025\\SDVN_Setup_31.10.2025_SuaTL\\SDVN\\view\\setting_window.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A3046A9B-3166-4C71-8845-A664105D1D5E}|SDVN.csproj|solutionrelative:view\\setting_window.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3046A9B-3166-4C71-8845-A664105D1D5E}|SDVN.csproj|D:\\SDVN_070326\\ver2\\SDVN_17012025\\SDVN_Setup_31.10.2025_SuaTL\\SDVN\\view\\settingwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A3046A9B-3166-4C71-8845-A664105D1D5E}|SDVN.csproj|solutionrelative:view\\settingwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3046A9B-3166-4C71-8845-A664105D1D5E}|SDVN.csproj|D:\\SDVN_070326\\ver2\\SDVN_17012025\\SDVN_Setup_31.10.2025_SuaTL\\SDVN\\viewmodel\\line400b\\totalline400bviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3046A9B-3166-4C71-8845-A664105D1D5E}|SDVN.csproj|solutionrelative:viewmodel\\line400b\\totalline400bviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3046A9B-3166-4C71-8845-A664105D1D5E}|SDVN.csproj|D:\\SDVN_070326\\ver2\\SDVN_17012025\\SDVN_Setup_31.10.2025_SuaTL\\SDVN\\viewmodel\\linestl\\totallinestlviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3046A9B-3166-4C71-8845-A664105D1D5E}|SDVN.csproj|solutionrelative:viewmodel\\linestl\\totallinestlviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3046A9B-3166-4C71-8845-A664105D1D5E}|SDVN.csproj|D:\\SDVN_070326\\ver2\\SDVN_17012025\\SDVN_Setup_31.10.2025_SuaTL\\SDVN\\view\\line960b\\maybaoepinv_1.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A3046A9B-3166-4C71-8845-A664105D1D5E}|SDVN.csproj|solutionrelative:view\\line960b\\maybaoepinv_1.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3046A9B-3166-4C71-8845-A664105D1D5E}|SDVN.csproj|D:\\SDVN_070326\\ver2\\SDVN_17012025\\SDVN_Setup_31.10.2025_SuaTL\\SDVN\\viewmodel\\line960b\\maybaoepinv_1viewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3046A9B-3166-4C71-8845-A664105D1D5E}|SDVN.csproj|solutionrelative:viewmodel\\line960b\\maybaoepinv_1viewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3046A9B-3166-4C71-8845-A664105D1D5E}|SDVN.csproj|D:\\SDVN_070326\\ver2\\SDVN_17012025\\SDVN_Setup_31.10.2025_SuaTL\\SDVN\\view\\plan_window.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A3046A9B-3166-4C71-8845-A664105D1D5E}|SDVN.csproj|solutionrelative:view\\plan_window.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "TotalLine550BViewModel.cs",
+              "DocumentMoniker": "D:\\SDVN_070326\\ver2\\SDVN_17012025\\SDVN_Setup_31.10.2025_SuaTL\\SDVN\\ViewModel\\Line550B\\TotalLine550BViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModel\\Line550B\\TotalLine550BViewModel.cs",
+              "ToolTip": "D:\\SDVN_070326\\ver2\\SDVN_17012025\\SDVN_Setup_31.10.2025_SuaTL\\SDVN\\ViewModel\\Line550B\\TotalLine550BViewModel.cs",
+              "RelativeToolTip": "ViewModel\\Line550B\\TotalLine550BViewModel.cs",
+              "ViewState": "AgIAAM8HAAAAAAAAAAA9wP4HAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T07:06:51.522Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainViewModel.cs",
+              "DocumentMoniker": "D:\\SDVN_070326\\ver2\\SDVN_17012025\\SDVN_Setup_31.10.2025_SuaTL\\SDVN\\ViewModel\\MainViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModel\\MainViewModel.cs",
+              "ToolTip": "D:\\SDVN_070326\\ver2\\SDVN_17012025\\SDVN_Setup_31.10.2025_SuaTL\\SDVN\\ViewModel\\MainViewModel.cs",
+              "RelativeToolTip": "ViewModel\\MainViewModel.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAiwIwHAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T06:30:26.303Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "HomeViewModel.cs",
+              "DocumentMoniker": "D:\\SDVN_070326\\ver2\\SDVN_17012025\\SDVN_Setup_31.10.2025_SuaTL\\SDVN\\ViewModel\\HomeViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModel\\HomeViewModel.cs",
+              "ToolTip": "D:\\SDVN_070326\\ver2\\SDVN_17012025\\SDVN_Setup_31.10.2025_SuaTL\\SDVN\\ViewModel\\HomeViewModel.cs",
+              "RelativeToolTip": "ViewModel\\HomeViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAN0AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T06:29:14.405Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Setting_ViewModel.cs",
+              "DocumentMoniker": "D:\\SDVN_070326\\ver2\\SDVN_17012025\\SDVN_Setup_31.10.2025_SuaTL\\SDVN\\ViewModel\\Setting_ViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModel\\Setting_ViewModel.cs",
+              "ToolTip": "D:\\SDVN_070326\\ver2\\SDVN_17012025\\SDVN_Setup_31.10.2025_SuaTL\\SDVN\\ViewModel\\Setting_ViewModel.cs",
+              "RelativeToolTip": "ViewModel\\Setting_ViewModel.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAgwCwAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T06:29:12.09Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TCPServerManager.cs",
+              "DocumentMoniker": "D:\\SDVN_070326\\ver2\\SDVN_17012025\\SDVN_Setup_31.10.2025_SuaTL\\SDVN\\ViewModel\\TCPServerManager.cs",
+              "RelativeDocumentMoniker": "ViewModel\\TCPServerManager.cs",
+              "ToolTip": "D:\\SDVN_070326\\ver2\\SDVN_17012025\\SDVN_Setup_31.10.2025_SuaTL\\SDVN\\ViewModel\\TCPServerManager.cs",
+              "RelativeToolTip": "ViewModel\\TCPServerManager.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAKEAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T06:29:06.479Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MysqlHelper.cs",
+              "DocumentMoniker": "D:\\SDVN_070326\\ver2\\SDVN_17012025\\SDVN_Setup_31.10.2025_SuaTL\\SDVN\\ViewModel\\MysqlHelper.cs",
+              "RelativeDocumentMoniker": "ViewModel\\MysqlHelper.cs",
+              "ToolTip": "D:\\SDVN_070326\\ver2\\SDVN_17012025\\SDVN_Setup_31.10.2025_SuaTL\\SDVN\\ViewModel\\MysqlHelper.cs",
+              "RelativeToolTip": "ViewModel\\MysqlHelper.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAwwBgAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T06:28:59.168Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Calculate_Class.cs",
+              "DocumentMoniker": "D:\\SDVN_070326\\ver2\\SDVN_17012025\\SDVN_Setup_31.10.2025_SuaTL\\SDVN\\ViewModel\\Calculate_Class.cs",
+              "RelativeDocumentMoniker": "ViewModel\\Calculate_Class.cs",
+              "ToolTip": "D:\\SDVN_070326\\ver2\\SDVN_17012025\\SDVN_Setup_31.10.2025_SuaTL\\SDVN\\ViewModel\\Calculate_Class.cs",
+              "RelativeToolTip": "ViewModel\\Calculate_Class.cs",
+              "ViewState": "AgIAAA4GAAAAAAAAAAAzwCgHAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T06:47:04.511Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MayLuonOng_1ViewModel.cs",
+              "DocumentMoniker": "D:\\SDVN_070326\\ver2\\SDVN_17012025\\SDVN_Setup_31.10.2025_SuaTL\\SDVN\\ViewModel\\Line550B\\MayLuonOng_1ViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModel\\Line550B\\MayLuonOng_1ViewModel.cs",
+              "ToolTip": "D:\\SDVN_070326\\ver2\\SDVN_17012025\\SDVN_Setup_31.10.2025_SuaTL\\SDVN\\ViewModel\\Line550B\\MayLuonOng_1ViewModel.cs",
+              "RelativeToolTip": "ViewModel\\Line550B\\MayLuonOng_1ViewModel.cs",
+              "ViewState": "AgIAAIUFAAAAAAAAAAAhwKAFAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T08:46:19.676Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MayBaoEpINV_1ViewModel.cs",
+              "DocumentMoniker": "D:\\SDVN_070326\\ver2\\SDVN_17012025\\SDVN_Setup_31.10.2025_SuaTL\\SDVN\\ViewModel\\Line550B\\MayBaoEpINV_1ViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModel\\Line550B\\MayBaoEpINV_1ViewModel.cs",
+              "ToolTip": "D:\\SDVN_070326\\ver2\\SDVN_17012025\\SDVN_Setup_31.10.2025_SuaTL\\SDVN\\ViewModel\\Line550B\\MayBaoEpINV_1ViewModel.cs",
+              "RelativeToolTip": "ViewModel\\Line550B\\MayBaoEpINV_1ViewModel.cs",
+              "ViewState": "AgIAAA0BAAAAAAAAAIAwwCgBAABlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T08:10:12.941Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "SettingWindow.xaml",
+              "DocumentMoniker": "D:\\SDVN_070326\\ver2\\SDVN_17012025\\SDVN_Setup_31.10.2025_SuaTL\\SDVN\\View\\SettingWindow.xaml",
+              "RelativeDocumentMoniker": "View\\SettingWindow.xaml",
+              "ToolTip": "D:\\SDVN_070326\\ver2\\SDVN_17012025\\SDVN_Setup_31.10.2025_SuaTL\\SDVN\\View\\SettingWindow.xaml",
+              "RelativeToolTip": "View\\SettingWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-07T07:20:15.491Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Setting_Window.xaml",
+              "DocumentMoniker": "D:\\SDVN_070326\\ver2\\SDVN_17012025\\SDVN_Setup_31.10.2025_SuaTL\\SDVN\\View\\Setting_Window.xaml",
+              "RelativeDocumentMoniker": "View\\Setting_Window.xaml",
+              "ToolTip": "D:\\SDVN_070326\\ver2\\SDVN_17012025\\SDVN_Setup_31.10.2025_SuaTL\\SDVN\\View\\Setting_Window.xaml",
+              "RelativeToolTip": "View\\Setting_Window.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-09T01:49:31.022Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "TotalLineSTLViewModel.cs",
+              "DocumentMoniker": "D:\\SDVN_070326\\ver2\\SDVN_17012025\\SDVN_Setup_31.10.2025_SuaTL\\SDVN\\ViewModel\\LineSTL\\TotalLineSTLViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModel\\LineSTL\\TotalLineSTLViewModel.cs",
+              "ToolTip": "D:\\SDVN_070326\\ver2\\SDVN_17012025\\SDVN_Setup_31.10.2025_SuaTL\\SDVN\\ViewModel\\LineSTL\\TotalLineSTLViewModel.cs",
+              "RelativeToolTip": "ViewModel\\LineSTL\\TotalLineSTLViewModel.cs",
+              "ViewState": "AgIAAIkCAAAAAAAAAAAcwNwCAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T08:45:58.116Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "TotalLine400BViewModel.cs",
+              "DocumentMoniker": "D:\\SDVN_070326\\ver2\\SDVN_17012025\\SDVN_Setup_31.10.2025_SuaTL\\SDVN\\ViewModel\\Line400B\\TotalLine400BViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModel\\Line400B\\TotalLine400BViewModel.cs",
+              "ToolTip": "D:\\SDVN_070326\\ver2\\SDVN_17012025\\SDVN_Setup_31.10.2025_SuaTL\\SDVN\\ViewModel\\Line400B\\TotalLine400BViewModel.cs",
+              "RelativeToolTip": "ViewModel\\Line400B\\TotalLine400BViewModel.cs",
+              "ViewState": "AgIAAKIHAAAAAAAAAAAcwL0HAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T08:54:20.403Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "MayBaoEpINV_1.xaml",
+              "DocumentMoniker": "D:\\SDVN_070326\\ver2\\SDVN_17012025\\SDVN_Setup_31.10.2025_SuaTL\\SDVN\\View\\Line960B\\MayBaoEpINV_1.xaml",
+              "RelativeDocumentMoniker": "View\\Line960B\\MayBaoEpINV_1.xaml",
+              "ToolTip": "D:\\SDVN_070326\\ver2\\SDVN_17012025\\SDVN_Setup_31.10.2025_SuaTL\\SDVN\\View\\Line960B\\MayBaoEpINV_1.xaml",
+              "RelativeToolTip": "View\\Line960B\\MayBaoEpINV_1.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-06T06:26:34.31Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "MayBaoEpINV_1ViewModel.cs",
+              "DocumentMoniker": "D:\\SDVN_070326\\ver2\\SDVN_17012025\\SDVN_Setup_31.10.2025_SuaTL\\SDVN\\ViewModel\\Line960B\\MayBaoEpINV_1ViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModel\\Line960B\\MayBaoEpINV_1ViewModel.cs",
+              "ToolTip": "D:\\SDVN_070326\\ver2\\SDVN_17012025\\SDVN_Setup_31.10.2025_SuaTL\\SDVN\\ViewModel\\Line960B\\MayBaoEpINV_1ViewModel.cs",
+              "RelativeToolTip": "ViewModel\\Line960B\\MayBaoEpINV_1ViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T06:26:28.262Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Plan_Window.xaml",
+              "DocumentMoniker": "D:\\SDVN_070326\\ver2\\SDVN_17012025\\SDVN_Setup_31.10.2025_SuaTL\\SDVN\\View\\Plan_Window.xaml",
+              "RelativeDocumentMoniker": "View\\Plan_Window.xaml",
+              "ToolTip": "D:\\SDVN_070326\\ver2\\SDVN_17012025\\SDVN_Setup_31.10.2025_SuaTL\\SDVN\\View\\Plan_Window.xaml",
+              "RelativeToolTip": "View\\Plan_Window.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-09T01:31:16.698Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

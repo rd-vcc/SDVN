@@ -1,0 +1,3 @@
+14:41:25 : PLC disconnect
+14:41:32: Reconnect Successful
+23:54:18 : PLC disconnect

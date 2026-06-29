@@ -1,0 +1,436 @@
+﻿<UserControl x:Class="SDVN.View.Home"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:SDVN.View"
+             mc:Ignorable="d"
+             xmlns:ctls="clr-namespace:SDVN.Controls"
+             xmlns:i="http://schemas.microsoft.com/expression/2010/interactivity"
+             xmlns:materialDesign="http://materialdesigninxaml.net/winfx/xaml/themes"
+             xmlns:lvc="clr-namespace:LiveCharts.Wpf;assembly=LiveCharts.Wpf"
+             Name="HomeWindow" DataContext="{StaticResource HomeVM}">
+    <i:Interaction.Triggers>
+        <i:EventTrigger EventName="Loaded">
+            <i:InvokeCommandAction Command="{Binding LoadedWindowCommand}" 
+                           CommandParameter="{Binding ElementName=HomeWindow}"/>
+        </i:EventTrigger>
+    </i:Interaction.Triggers>
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="25"/>
+            <RowDefinition/>
+        </Grid.RowDefinitions>
+        <TextBlock Text="TỔNG QUAN NHÀ MÁY" FontSize="18" Foreground="{DynamicResource SecondaryTextColor}" FontWeight="Bold"
+VerticalAlignment="Center" HorizontalAlignment="Left" Margin="5 0 0 0"/>
+        <StackPanel Margin="20 0 10 0" HorizontalAlignment="Right" Grid.RowSpan="2">
+            <StackPanel Orientation="Horizontal" Margin="0 2" HorizontalAlignment="Right">
+                <TextBlock Text="OEE Ratio" FontSize="13" Foreground="{DynamicResource SecondaryTextColor}" FontWeight="Bold"
+VerticalAlignment="Bottom" HorizontalAlignment="Left" Margin="15 0 5 0"/>
+                <Border Height="2" Width="70" Background="Red" HorizontalAlignment="Stretch"/>
+
+            </StackPanel>
+            <StackPanel Orientation="Horizontal" Margin="0 2" HorizontalAlignment="Right">
+                <TextBlock Text="OK Product Ratio" FontSize="13" Foreground="{DynamicResource SecondaryTextColor}" FontWeight="Bold"
+VerticalAlignment="Bottom" HorizontalAlignment="Left" Margin="15 0 5 0"/>
+                <Border Height="2" Width="70" Background="DarkOrange" HorizontalAlignment="Stretch"/>
+
+            </StackPanel>
+            <StackPanel Orientation="Horizontal" Margin="0 2" HorizontalAlignment="Right">
+                <TextBlock Text="Output Ratio" FontSize="13" Foreground="{DynamicResource SecondaryTextColor}" FontWeight="Bold"
+VerticalAlignment="Bottom" HorizontalAlignment="Left" Margin="15 0 5 0"/>
+                <Border Height="2" Width="70" Background="Green" HorizontalAlignment="Stretch"/>
+
+            </StackPanel>
+            <StackPanel Orientation="Horizontal" Margin="0 2" HorizontalAlignment="Right">
+                <TextBlock Text="Activity Ratio" FontSize="13" Foreground="{DynamicResource SecondaryTextColor}" FontWeight="Bold"
+VerticalAlignment="Bottom" HorizontalAlignment="Left" Margin="15 0 5 0"/>
+                <Border Height="2" Width="70" Background="Purple" HorizontalAlignment="Stretch"/>
+
+            </StackPanel>
+        </StackPanel>
+        <TabControl Background="{x:Null}" Grid.Row="1"
+materialDesign:ColorZoneAssist.Mode="PrimaryMid">
+            <TabItem  Height="30" Width="100" Header="Month">
+                <Grid>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition/>
+                        <ColumnDefinition/>
+                    </Grid.ColumnDefinitions>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="25"/>
+                        <RowDefinition Height="35"/>
+                        <RowDefinition Height="15"/>
+                        <RowDefinition/>
+                        <RowDefinition/>
+                    </Grid.RowDefinitions>
+                    
+                    <!--<Button Name="btnTest" Content="ChangeData" Click="btnTest_Click" Grid.Row="4" Background="Transparent"></Button>-->
+                    <StackPanel Grid.Row="1" Grid.ColumnSpan="2" Orientation="Horizontal" Margin="0 0 0 5">
+                        <TextBlock Text="MONTH:" FontSize="13" Foreground="{DynamicResource SecondaryTextColor}" FontWeight="Bold"
+                            VerticalAlignment="Bottom" HorizontalAlignment="Left" Margin="5 0 5 0"/>
+                        <!--<DatePicker
+                        Width="140" FontSize="15"
+                        Foreground="{DynamicResource SecondaryTextColor}"/>-->
+                        <ComboBox Width="100" 
+                              ItemsSource="{Binding Months}" 
+                              SelectedItem="{Binding SelectedMonth, Mode=TwoWay}"
+                              HorizontalContentAlignment="Center"
+                              FontSize="15"></ComboBox>
+                        <TextBlock Text="YEAR:" FontSize="13" Foreground="{DynamicResource SecondaryTextColor}" FontWeight="Bold"
+        VerticalAlignment="Bottom" HorizontalAlignment="Left" Margin="15 0 5 0"/>
+                        <!--<DatePicker
+                        Width="140" FontSize="15" Foreground="{DynamicResource SecondaryTextColor}"/>-->
+                        <ComboBox Width="100" 
+                              ItemsSource="{Binding Years}" 
+                              SelectedItem="{Binding SelectedYear, Mode=TwoWay}"
+                              HorizontalContentAlignment="Center"
+                              FontSize="15"></ComboBox>
+                        <TextBlock Text="DATA:" FontSize="13" Foreground="{DynamicResource SecondaryTextColor}" FontWeight="Bold"
+VerticalAlignment="Bottom" HorizontalAlignment="Left" Margin="15 0 5 0"/>
+                        <ComboBox Width="150"
+                                    HorizontalContentAlignment="Center"
+                                    FontSize="15"
+                                    ItemsSource="{Binding Options}"
+                                    SelectedItem="{Binding SelectedOption, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"/>
+                        <Button x:Name="btnApply" Width="80" Style="{DynamicResource ButtonsDefaultStyle}" Margin=" 20 0 0 0">
+                            <ctls:ButtonDefault IndicatorBrush="{DynamicResource PrimaryBlueColor}" Text="Apply" VerticalAlignment="Center" Command="{Binding ApplyCommand}" Loaded="ButtonDefault_Loaded"/>
+                        </Button>
+                        <Button x:Name="btnExcelExport" Width="100" Style="{DynamicResource ButtonsDefaultStyle}" Margin=" 20 0 0 0">
+                            <ctls:ButtonDefault IndicatorBrush="{DynamicResource PrimaryBlueColor}" Text="Export Excel" VerticalAlignment="Center" Command="{Binding ExcelExportCommand}"/>
+                        </Button>
+                    </StackPanel>
+                    <Grid Grid.Row="1"  Grid.RowSpan="2" Grid.ColumnSpan="2">
+                        <!--<StackPanel Margin="20 -30 20 0" HorizontalAlignment="Right">
+                            <StackPanel Orientation="Horizontal" Margin="0 2" HorizontalAlignment="Right">
+                                <TextBlock Text="Tỉ lệ OEE" FontSize="13" Foreground="{DynamicResource SecondaryTextColor}" FontWeight="Bold"
+VerticalAlignment="Bottom" HorizontalAlignment="Left" Margin="15 0 5 0"/>
+                                <Border Height="2" Width="70" Background="Red" HorizontalAlignment="Stretch"/>
+
+                            </StackPanel>
+                            <StackPanel Orientation="Horizontal" Margin="0 2" HorizontalAlignment="Right">
+                                <TextBlock Text="Tỉ lệ sản phẩm OK" FontSize="13" Foreground="{DynamicResource SecondaryTextColor}" FontWeight="Bold"
+VerticalAlignment="Bottom" HorizontalAlignment="Left" Margin="15 0 5 0"/>
+                                <Border Height="2" Width="70" Background="DarkOrange" HorizontalAlignment="Stretch"/>
+
+                            </StackPanel>
+                            <StackPanel Orientation="Horizontal" Margin="0 2" HorizontalAlignment="Right">
+                                <TextBlock Text="Tỉ lệ Output" FontSize="13" Foreground="{DynamicResource SecondaryTextColor}" FontWeight="Bold"
+VerticalAlignment="Bottom" HorizontalAlignment="Left" Margin="15 0 5 0"/>
+                                <Border Height="2" Width="70" Background="Green" HorizontalAlignment="Stretch"/>
+
+                            </StackPanel>
+                            <StackPanel Orientation="Horizontal" Margin="0 2" HorizontalAlignment="Right">
+                                <TextBlock Text="Tỉ lệ hoạt động" FontSize="13" Foreground="{DynamicResource SecondaryTextColor}" FontWeight="Bold"
+VerticalAlignment="Bottom" HorizontalAlignment="Left" Margin="15 0 5 0"/>
+                                <Border Height="2" Width="70" Background="Purple" HorizontalAlignment="Stretch"/>
+
+                            </StackPanel>
+                        </StackPanel>-->
+                    </Grid>
+                    <materialDesign:Card Grid.Row="3" Margin="5" UniformCornerRadius="10">
+                        <Grid>
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="25"/>
+                                <RowDefinition/>
+                            </Grid.RowDefinitions>
+                            <Grid>
+                                <StackPanel Orientation="Horizontal">
+                                    <!--<materialDesign:PackIcon Kind="Coin" Foreground="#3EB446" Width="20" Height="20" Margin="7 3 0 0"></materialDesign:PackIcon>-->
+
+                                    <TextBlock Text="Line 550B" FontSize="15" Foreground="{DynamicResource SecondaryTextColor}" FontWeight="Bold"
+                                   VerticalAlignment="Center" HorizontalAlignment="Left" Margin="5 0 0 0"/>
+                                </StackPanel>
+                            </Grid>
+                            <lvc:CartesianChart Series="{Binding SeriesCollection1}" Grid.Row="1">
+                                <lvc:CartesianChart.AxisX>
+                                    <lvc:Axis Title="Ngày" MinValue="1" MaxValue="31">
+                                        <lvc:Axis.Separator>
+                                            <lvc:Separator Step="1"/>
+                                        </lvc:Axis.Separator>
+                                    </lvc:Axis>
+                                </lvc:CartesianChart.AxisX>
+                                <lvc:CartesianChart.AxisY>
+                                    <lvc:Axis Title="Tỷ lệ %" MinValue="0" MaxValue="120"/>
+                                </lvc:CartesianChart.AxisY>
+                            </lvc:CartesianChart>
+                            <!--<control:LineChartControl x:Name="TotalLine550B" Grid.Row="1"></control:LineChartControl>-->
+                        </Grid>
+                    </materialDesign:Card>
+                    <materialDesign:Card Grid.Row="3" Grid.Column="1" Margin="5" UniformCornerRadius="10">
+                        <Grid>
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="25"/>
+                                <RowDefinition/>
+                            </Grid.RowDefinitions>
+                            <Grid>
+                                <StackPanel Orientation="Horizontal">
+                                    <!--<materialDesign:PackIcon Kind="Coin" Foreground="#3EB446" Width="20" Height="20" Margin="7 3 0 0"></materialDesign:PackIcon>-->
+
+                                    <TextBlock Text="Line 960B" FontSize="15" Foreground="{DynamicResource SecondaryTextColor}" FontWeight="Bold"
+                   VerticalAlignment="Center" HorizontalAlignment="Left" Margin="5 0 0 0"/>
+                                </StackPanel>
+                            </Grid>
+                            <!--<control:LineChartControl x:Name="TotalLine960B" Grid.Row="1"></control:LineChartControl>-->
+                            <lvc:CartesianChart Series="{Binding SeriesCollection2}" Grid.Row="1">
+                                <lvc:CartesianChart.AxisX>
+                                    <lvc:Axis Title="Ngày" MinValue="1" MaxValue="31">
+                                        <lvc:Axis.Separator>
+                                            <lvc:Separator Step="1"/>
+                                        </lvc:Axis.Separator>
+                                    </lvc:Axis>
+                                </lvc:CartesianChart.AxisX>
+                                <lvc:CartesianChart.AxisY>
+                                    <lvc:Axis Title="Tỷ lệ %" MinValue="0" MaxValue="120"/>
+                                </lvc:CartesianChart.AxisY>
+                            </lvc:CartesianChart>
+                        </Grid>
+                    </materialDesign:Card>
+                    <materialDesign:Card Grid.Row="4" Margin="5" UniformCornerRadius="10">
+                        <Grid>
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="25"/>
+                                <RowDefinition/>
+                            </Grid.RowDefinitions>
+                            <Grid>
+                                <StackPanel Orientation="Horizontal">
+                                    <!--<materialDesign:PackIcon Kind="Coin" Foreground="#3EB446" Width="20" Height="20" Margin="7 3 0 0"></materialDesign:PackIcon>-->
+
+                                    <TextBlock Text="Line 400B" FontSize="15" Foreground="{DynamicResource SecondaryTextColor}" FontWeight="Bold"
+                   VerticalAlignment="Center" HorizontalAlignment="Left" Margin="5 0 0 0"/>
+                                </StackPanel>
+                            </Grid>
+                            <!--<control:LineChartControl x:Name="TotalLine400B" Grid.Row="1"></control:LineChartControl>-->
+                            <lvc:CartesianChart Series="{Binding SeriesCollection3}" Grid.Row="1">
+                                <lvc:CartesianChart.AxisX>
+                                    <lvc:Axis Title="Ngày" MinValue="1" MaxValue="31">
+                                        <lvc:Axis.Separator>
+                                            <lvc:Separator Step="1"/>
+                                        </lvc:Axis.Separator>
+                                    </lvc:Axis>
+                                </lvc:CartesianChart.AxisX>
+                                <lvc:CartesianChart.AxisY>
+                                    <lvc:Axis Title="Tỷ lệ %" MinValue="0" MaxValue="120"/>
+                                </lvc:CartesianChart.AxisY>
+                            </lvc:CartesianChart>
+                        </Grid>
+                    </materialDesign:Card>
+                    <materialDesign:Card Grid.Row="4" Grid.Column="1" Margin="5" UniformCornerRadius="10">
+                        <Grid>
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="25"/>
+                                <RowDefinition/>
+                            </Grid.RowDefinitions>
+                            <Grid>
+                                <StackPanel Orientation="Horizontal">
+                                    <!--<materialDesign:PackIcon Kind="Coin" Foreground="#3EB446" Width="20" Height="20" Margin="7 3 0 0"></materialDesign:PackIcon>-->
+
+                                    <TextBlock Text="LineSTL" FontSize="15" Foreground="{DynamicResource SecondaryTextColor}" FontWeight="Bold"
+                   VerticalAlignment="Center" HorizontalAlignment="Left" Margin="5 0 0 0"/>
+                                </StackPanel>
+                            </Grid>
+                            <!--<control:LineChartControl x:Name="TotalLineSTL" Grid.Row="1"></control:LineChartControl>-->
+                            <lvc:CartesianChart Series="{Binding SeriesCollection4}" Grid.Row="1">
+                                <lvc:CartesianChart.AxisX>
+                                    <lvc:Axis Title="Ngày" MinValue="1" MaxValue="31">
+                                        <lvc:Axis.Separator>
+                                            <lvc:Separator Step="1"/>
+                                        </lvc:Axis.Separator>
+                                    </lvc:Axis>
+                                </lvc:CartesianChart.AxisX>
+                                <lvc:CartesianChart.AxisY>
+                                    <lvc:Axis Title="Tỷ lệ %" MinValue="0" MaxValue="120"/>
+                                </lvc:CartesianChart.AxisY>
+                            </lvc:CartesianChart>
+                        </Grid>
+                    </materialDesign:Card>
+                </Grid>
+            </TabItem>
+            <TabItem  Height="30" Width="100" Header="Year">
+                <Grid>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition/>
+                        <ColumnDefinition/>
+                    </Grid.ColumnDefinitions>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="45"/>
+                        <RowDefinition Height="15"/>
+                        <RowDefinition/>
+                        <RowDefinition/>
+                    </Grid.RowDefinitions>
+                    <StackPanel Grid.Row="0" Grid.ColumnSpan="2" Orientation="Horizontal" Margin="0 0 0 5">
+                        <TextBlock Text="FROM:" FontSize="13" Foreground="{DynamicResource SecondaryTextColor}" FontWeight="Bold"
+VerticalAlignment="Bottom" HorizontalAlignment="Left" Margin="5 0 5 0"/>
+                        <ComboBox Width="100" 
+                          ItemsSource="{Binding Years}" 
+                          SelectedItem="{Binding SelectedYearStart, Mode=TwoWay}"
+                          HorizontalContentAlignment="Center"
+                          FontSize="15"></ComboBox>
+                        <TextBlock Text="TO:" FontSize="13" Foreground="{DynamicResource SecondaryTextColor}" FontWeight="Bold"
+VerticalAlignment="Bottom" HorizontalAlignment="Left" Margin="35 0 5 0"/>
+                        <ComboBox Width="100" 
+                          ItemsSource="{Binding Years}" 
+                          SelectedItem="{Binding SelectedYearEnd, Mode=TwoWay}"
+                          HorizontalContentAlignment="Center"
+                         FontSize="15"></ComboBox>
+                        <TextBlock Text="DATA:" FontSize="13" Foreground="{DynamicResource SecondaryTextColor}" FontWeight="Bold"
+VerticalAlignment="Bottom" HorizontalAlignment="Left" Margin="35 0 5 0"/>
+                        <ComboBox Width="150"
+                                    HorizontalContentAlignment="Center"
+                                    FontSize="15"
+                                    ItemsSource="{Binding Options}"
+                                    SelectedItem="{Binding SelectedOptionPeriod, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"/>
+                        <Button x:Name="btnApplyPeriod" Width="80" Style="{DynamicResource ButtonsDefaultStyle}" Margin=" 20 0 0 0">
+                            <ctls:ButtonDefault IndicatorBrush="{DynamicResource PrimaryBlueColor}" Text="Apply" VerticalAlignment="Center" Command="{Binding ApplyPeriodCommand}" Loaded="ButtonDefault_Loaded"/>
+                        </Button>
+                        <Button x:Name="btnExportPeriod" Width="100" Style="{DynamicResource ButtonsDefaultStyle}" Margin=" 20 0 0 0">
+                            <ctls:ButtonDefault IndicatorBrush="{DynamicResource PrimaryBlueColor}" Text="Export Excel" VerticalAlignment="Center" Command="{Binding ExportPeriodCommand}"/>
+                        </Button>
+                    </StackPanel>
+                    <materialDesign:Card Grid.Row="2" Margin="5" UniformCornerRadius="10">
+                        <Grid>
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="25"/>
+                                <RowDefinition/>
+                            </Grid.RowDefinitions>
+                            <Grid>
+                                <StackPanel Orientation="Horizontal">
+                                    <TextBlock Text="Line 550B" FontSize="15" Foreground="{DynamicResource SecondaryTextColor}" FontWeight="Bold"
+                VerticalAlignment="Center" HorizontalAlignment="Left" Margin="5 0 0 0"/>
+                                </StackPanel>
+                            </Grid>
+                            <lvc:CartesianChart Series="{Binding SeriesCollection550BPeriod}" Grid.Row="1">
+                                <lvc:CartesianChart.AxisX>
+                                    <lvc:Axis Title="Năm" Labels="{Binding LabelsLine}">
+                                        <lvc:Axis.Separator>
+                                            <lvc:Separator Step="1"/>
+                                        </lvc:Axis.Separator>
+                                    </lvc:Axis>
+                                </lvc:CartesianChart.AxisX>
+                                <lvc:CartesianChart.AxisY>
+                                    <lvc:Axis Title="Tỷ lệ %" MinValue="0" MaxValue="100"/>
+                                </lvc:CartesianChart.AxisY>
+                            </lvc:CartesianChart>
+                            
+                        </Grid>
+                    </materialDesign:Card>
+                    <materialDesign:Card Grid.Row="4" Grid.Column="1" Margin="5" UniformCornerRadius="10">
+                        <Grid>
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="25"/>
+                                <RowDefinition/>
+                            </Grid.RowDefinitions>
+                            <Grid>
+                                <StackPanel Orientation="Horizontal">
+                                    <TextBlock Text="Line 960B" FontSize="15" Foreground="{DynamicResource SecondaryTextColor}" FontWeight="Bold"
+VerticalAlignment="Center" HorizontalAlignment="Left" Margin="5 0 0 0"/>
+                                </StackPanel>
+                            </Grid>
+                            <lvc:CartesianChart Series="{Binding SeriesCollection960BPeriod}" Grid.Row="1">
+                                <lvc:CartesianChart.AxisX>
+                                    <lvc:Axis Title="Năm" Labels="{Binding LabelsLine}">
+                                        <lvc:Axis.Separator>
+                                            <lvc:Separator Step="1"/>
+                                        </lvc:Axis.Separator>
+                                    </lvc:Axis>
+                                </lvc:CartesianChart.AxisX>
+                                <lvc:CartesianChart.AxisY>
+                                    <lvc:Axis Title="Tỷ lệ %" MinValue="0" MaxValue="100"/>
+                                </lvc:CartesianChart.AxisY>
+                            </lvc:CartesianChart>
+                            <!--<lvc:CartesianChart Series="{Binding SeriesCollection2}" Grid.Row="1">
+                                <lvc:CartesianChart.AxisX>
+                                    <lvc:Axis Title="Ngày" MinValue="1" MaxValue="31">
+                                        <lvc:Axis.Separator>
+                                            <lvc:Separator Step="1"/>
+                                        </lvc:Axis.Separator>
+                                    </lvc:Axis>
+                                </lvc:CartesianChart.AxisX>
+                                <lvc:CartesianChart.AxisY>
+                                    <lvc:Axis Title="Tỷ lệ %" MinValue="0" MaxValue="100"/>
+                                </lvc:CartesianChart.AxisY>
+                            </lvc:CartesianChart>-->
+                        </Grid>
+                    </materialDesign:Card>
+                    <materialDesign:Card Grid.Row="4" Margin="5" UniformCornerRadius="10">
+                        <Grid>
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="25"/>
+                                <RowDefinition/>
+                            </Grid.RowDefinitions>
+                            <Grid>
+                                <StackPanel Orientation="Horizontal">
+                                    <TextBlock Text="Line 400B" FontSize="15" Foreground="{DynamicResource SecondaryTextColor}" FontWeight="Bold"
+VerticalAlignment="Center" HorizontalAlignment="Left" Margin="5 0 0 0"/>
+                                </StackPanel>
+                            </Grid>
+                            <lvc:CartesianChart Series="{Binding SeriesCollection400BPeriod}" Grid.Row="1">
+                                <lvc:CartesianChart.AxisX>
+                                    <lvc:Axis Title="Năm" Labels="{Binding LabelsLine}">
+                                        <lvc:Axis.Separator>
+                                            <lvc:Separator Step="1"/>
+                                        </lvc:Axis.Separator>
+                                    </lvc:Axis>
+                                </lvc:CartesianChart.AxisX>
+                                <lvc:CartesianChart.AxisY>
+                                    <lvc:Axis Title="Tỷ lệ %" MinValue="0" MaxValue="100"/>
+                                </lvc:CartesianChart.AxisY>
+                            </lvc:CartesianChart>
+                            <!--<lvc:CartesianChart Series="{Binding SeriesCollection3}" Grid.Row="1">
+                                <lvc:CartesianChart.AxisX>
+                                    <lvc:Axis Title="Ngày" MinValue="1" MaxValue="31">
+                                        <lvc:Axis.Separator>
+                                            <lvc:Separator Step="1"/>
+                                        </lvc:Axis.Separator>
+                                    </lvc:Axis>
+                                </lvc:CartesianChart.AxisX>
+                                <lvc:CartesianChart.AxisY>
+                                    <lvc:Axis Title="Tỷ lệ %" MinValue="0" MaxValue="100"/>
+                                </lvc:CartesianChart.AxisY>
+                            </lvc:CartesianChart>-->
+                        </Grid>
+                    </materialDesign:Card>
+                    <materialDesign:Card Grid.Row="2" Grid.Column="1" Margin="5" UniformCornerRadius="10">
+                        <Grid>
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="25"/>
+                                <RowDefinition/>
+                            </Grid.RowDefinitions>
+                            <Grid>
+                                <StackPanel Orientation="Horizontal">
+                                    <TextBlock Text="LineSTL" FontSize="15" Foreground="{DynamicResource SecondaryTextColor}" FontWeight="Bold"
+VerticalAlignment="Center" HorizontalAlignment="Left" Margin="5 0 0 0"/>
+                                </StackPanel>
+                            </Grid>
+                            <!--<lvc:CartesianChart Series="{Binding SeriesCollection4}" Grid.Row="1">
+                                <lvc:CartesianChart.AxisX>
+                                    <lvc:Axis Title="Ngày" MinValue="1" MaxValue="31">
+                                        <lvc:Axis.Separator>
+                                            <lvc:Separator Step="1"/>
+                                        </lvc:Axis.Separator>
+                                    </lvc:Axis>
+                                </lvc:CartesianChart.AxisX>
+                                <lvc:CartesianChart.AxisY>
+                                    <lvc:Axis Title="Tỷ lệ %" MinValue="0" MaxValue="100"/>
+                                </lvc:CartesianChart.AxisY>
+                            </lvc:CartesianChart>-->
+                            <lvc:CartesianChart Series="{Binding SeriesCollectionSTLPeriod}" Grid.Row="1">
+                                <lvc:CartesianChart.AxisX>
+                                    <lvc:Axis Title="Năm" Labels="{Binding LabelsLine}">
+                                        <lvc:Axis.Separator>
+                                            <lvc:Separator Step="1"/>
+                                        </lvc:Axis.Separator>
+                                    </lvc:Axis>
+                                </lvc:CartesianChart.AxisX>
+                                <lvc:CartesianChart.AxisY>
+                                    <lvc:Axis Title="Tỷ lệ %" MinValue="0" MaxValue="100"/>
+                                </lvc:CartesianChart.AxisY>
+                            </lvc:CartesianChart>
+                        </Grid>
+                    </materialDesign:Card>
+                </Grid>
+            </TabItem>
+        </TabControl>
+        
+    </Grid>
+</UserControl>

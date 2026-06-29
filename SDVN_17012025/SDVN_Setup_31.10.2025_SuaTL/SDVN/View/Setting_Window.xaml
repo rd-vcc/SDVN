@@ -1,0 +1,1272 @@
+﻿<Window x:Class="SDVN.View.Setting_Window"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:SDVN.View"
+        mc:Ignorable="d"
+        WindowStyle="None"
+        xmlns:materialDesign="http://materialdesigninxaml.net/winfx/xaml/themes"
+        xmlns:i="http://schemas.microsoft.com/expression/2010/interactivity"
+        xmlns:ctls="clr-namespace:SDVN.Controls"
+        Background="Transparent"
+        xmlns:uc="clr-namespace:SDVN.View"
+        Height="500" Width="1480"
+        Name="settingWindow"
+        Title="Plan"
+        AllowsTransparency="True"
+        WindowStartupLocation="CenterScreen"
+        DataContext="{StaticResource SettingVM}">
+    <i:Interaction.Triggers>
+        <i:EventTrigger EventName="Loaded">
+            <i:InvokeCommandAction Command="{Binding LoadedWindowCommand}" 
+                       CommandParameter="{Binding ElementName=settingWindow}"/>
+        </i:EventTrigger>
+    </i:Interaction.Triggers>
+    <Border BorderBrush="White" BorderThickness="2" Background="{DynamicResource PrimaryBackgroundColor}"
+    CornerRadius="1">
+        <Grid>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="45"/>
+                <RowDefinition/>
+            </Grid.RowDefinitions>
+            <uc:ControlBarDesign Tag="{Binding Title, ElementName=settingWindow}"></uc:ControlBarDesign>
+            <TabControl Background="{x:Null}" Grid.Row="1"
+materialDesign:ColorZoneAssist.Mode="PrimaryMid">
+                <!--<TabItem  Height="30" Width="100" Header="Plan (Days)">
+                    <materialDesign:Card UniformCornerRadius="10" Margin="5">
+                        <Grid>
+                            --><!--<Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="49*"/>
+                                <ColumnDefinition Width="87*"/>
+                            </Grid.ColumnDefinitions>--><!--
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="45"/>
+                                <RowDefinition Height="45"/>
+                                <RowDefinition/>
+                            </Grid.RowDefinitions>
+                            <StackPanel Grid.Row="0" Orientation="Horizontal" Grid.ColumnSpan="2">
+                                <StackPanel Orientation="Horizontal">
+                                    <TextBlock Text="LINE:" FontSize="13" Foreground="{DynamicResource SecondaryTextColor}" FontWeight="Bold"
+VerticalAlignment="Bottom" HorizontalAlignment="Left" Margin="10 0 10 0"/>
+                                    <ComboBox
+                                            ItemsSource="{Binding Lines}"
+                                            DisplayMemberPath="LineName"
+                                            SelectedItem="{Binding SelectedLine, Mode=TwoWay}"
+                                            Width="100"
+                                            Margin="0" 
+                                        HorizontalContentAlignment="Center"
+                                    FontSize="15"/>
+                                </StackPanel>
+                                <StackPanel Orientation="Horizontal">
+                                    <TextBlock Text="MACHINE:" FontSize="13" Foreground="{DynamicResource SecondaryTextColor}" FontWeight="Bold"
+VerticalAlignment="Bottom" HorizontalAlignment="Left" Margin="10 0 10 0"/>
+                                    <ComboBox
+                                            ItemsSource="{Binding Machines}"
+                                            DisplayMemberPath="MachineName"
+                                            SelectedItem="{Binding SelectedMachine, Mode=TwoWay}"
+                                            Width="150"     HorizontalContentAlignment="Center"
+                                            FontSize="15"/>
+                                </StackPanel>
+                            </StackPanel>
+                            <StackPanel Orientation="Horizontal" Grid.Row="1" Grid.ColumnSpan="2">
+
+                                <TextBlock Text="DAY:" FontSize="13" Foreground="{DynamicResource SecondaryTextColor}" FontWeight="Bold"
+VerticalAlignment="Bottom" HorizontalAlignment="Left" Margin="10 0 10 0"/>
+                                <DatePicker SelectedDate="{Binding selectedDate}" Margin="2 2 2 3"
+Width="130" FontSize="15"
+materialDesign:TextFieldAssist.HasClearButton="True"
+Style="{StaticResource MaterialDesignFloatingHintDatePicker}" />
+                                <Button x:Name="btnApplyDay" Width="80" Style="{DynamicResource ButtonsDefaultStyle}" Margin="10 0 10 0" Height="35">
+                                    <ctls:ButtonDefault IndicatorBrush="{DynamicResource PrimaryBlueColor}" Text="Find" VerticalAlignment="Center" Command="{Binding FindDayCommand}"/>
+                                </Button>
+                                <Button x:Name="btnUpdatePlan" Width="100" Style="{DynamicResource ButtonsDefaultStyle}" Margin="10 0 0 0" Height="35">
+                                    <ctls:ButtonDefault IndicatorBrush="{DynamicResource PrimaryBlueColor}" Text="Update Plan" VerticalAlignment="Center" Command="{Binding UpdateDayPlanCommand}"/>
+                                </Button>
+                                <Button x:Name="btnReCalculateDay" Width="100" Style="{DynamicResource ButtonsDefaultStyle}" Margin=" 20 0 0 0" Height="35">
+                                    <ctls:ButtonDefault IndicatorBrush="{DynamicResource PrimaryBlueColor}" Text="Update Chart" VerticalAlignment="Center" Command="{Binding UpdateChartDayCommand}"/>
+                                </Button>
+                            </StackPanel>
+                            <DataGrid Grid.Row="2" 
+          ItemsSource="{Binding DayPlans}" 
+          AutoGenerateColumns="False" 
+          CanUserAddRows="False"
+          Margin="5,5,5,5" Grid.ColumnSpan="2">
+                                <DataGrid.Columns>
+                                    <DataGridTextColumn Header="Line" Binding="{Binding LineName}" IsReadOnly="True" />
+                                    <DataGridTextColumn Header="Machine" Binding="{Binding MachineName}" IsReadOnly="True" />
+                                    <DataGridTextColumn Header="Day" Binding="{Binding Day,StringFormat='dd-MM-yyyy'}" IsReadOnly="True" />
+                                    <DataGridTextColumn Header="DayPlan" IsReadOnly="True" Binding="{Binding DayPlan, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged,StringFormat='HH:mm', TargetNullValue=''}" />
+                                    <DataGridTextColumn Header="Target Product" IsReadOnly="True" Binding="{Binding TargetProduct, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged, TargetNullValue='0'}" />
+                                    <DataGridTextColumn Header="Cycle Time" Binding="{Binding CycleTime, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged, TargetNullValue='0'}" />
+                                    <DataGridTextColumn Header="Start Shift 1" Binding="{Binding StartShift_1, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged, TargetNullValue=''}" />
+                                    <DataGridTextColumn Header="End Shift 1" Binding="{Binding EndShift_1, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged, TargetNullValue=''}" />
+                                    <DataGridTextColumn Header="Start Shift 2" Binding="{Binding StartShift_2, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged, TargetNullValue=''}" />
+                                    <DataGridTextColumn Header="End Shift 2" Binding="{Binding EndShift_2, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged, TargetNullValue=''}" />
+                                </DataGrid.Columns>
+                            </DataGrid>
+                            <DataGrid Grid.Row="2" 
+                                    ItemsSource="{Binding DayPlans}" 
+                                    AutoGenerateColumns="False" 
+                                    CanUserAddRows="False"
+                                    Margin="5">
+                                <DataGrid.Columns>
+                                    <DataGridTextColumn Header="Line" Binding="{Binding LineName}" IsReadOnly="True" />
+                                    <DataGridTextColumn Header="Machine" Binding="{Binding MachineName}" IsReadOnly="True" />
+                                    <DataGridTextColumn Header="Day" Binding="{Binding Day}" IsReadOnly="True" />
+                                    <DataGridTextColumn Header="DayPlan" Binding="{Binding DayPlan, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}" />
+                                    <DataGridTextColumn Header="Start Shift 1" Binding="{Binding StartShift_1, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}" />
+                                    <DataGridTemplateColumn Header="Start Shift 1">
+                                        <DataGridTemplateColumn.CellEditingTemplate>
+                                            <DataTemplate>
+                                                <TextBox Text="{Binding StartShift_1, StringFormat='HH:mm', UpdateSourceTrigger=PropertyChanged}" />
+                                            </DataTemplate>
+                                        </DataGridTemplateColumn.CellEditingTemplate>
+                                    </DataGridTemplateColumn>
+                                    <DataGridTextColumn Header="End Shift 1" Binding="{Binding EndShift_1, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}" />
+                                    <DataGridTextColumn Header="Start Shift 2" Binding="{Binding StartShift_2, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}" />
+                                    <DataGridTextColumn Header="End Shift 2" Binding="{Binding EndShift_2, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}" />
+                                </DataGrid.Columns>
+                            </DataGrid>
+                        </Grid>
+                    </materialDesign:Card>
+                </TabItem>-->
+                <TabItem  Height="30" Width="100" Header="Plan (Days)">
+                    <materialDesign:Card UniformCornerRadius="10" Margin="5">
+                        <Grid>
+                            <!--<Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="49*"/>
+                                <ColumnDefinition Width="87*"/>
+                            </Grid.ColumnDefinitions>-->
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="180"/>
+                                <RowDefinition/>
+                            </Grid.RowDefinitions>
+                            <Grid Grid.Row="0">
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="360"></ColumnDefinition>
+                                    <ColumnDefinition Width="500"></ColumnDefinition>
+                                    <ColumnDefinition Width="500"></ColumnDefinition>
+                                    <ColumnDefinition Width="100"></ColumnDefinition>
+                                </Grid.ColumnDefinitions>
+                                <Grid Grid.Column="0">
+                                    <Grid.RowDefinitions>
+                                        <RowDefinition Height="45"/>
+                                        <RowDefinition Height="45"/>
+                                        <RowDefinition Height="45"/>
+                                        <RowDefinition Height="45"/>
+                                    </Grid.RowDefinitions>
+                                    <StackPanel Grid.Row="0" Orientation="Horizontal" Grid.ColumnSpan="2">
+                                        <StackPanel Orientation="Horizontal">
+                                            <TextBlock Text="LINE:" Width="70" FontSize="15" Foreground="{DynamicResource SecondaryTextColor}" FontWeight="Bold"
+VerticalAlignment="Bottom" HorizontalAlignment="Left" Margin="10 0 10 5"/>
+                                            <ComboBox
+                                            ItemsSource="{Binding Lines}"
+                                            DisplayMemberPath="LineName"
+                                            SelectedItem="{Binding SelectedLine, Mode=TwoWay}"
+                                            Width="260"
+                                            Margin="0" 
+                                        HorizontalContentAlignment="Center"
+                                    FontSize="15"/>
+                                        </StackPanel>
+                                        
+                                    </StackPanel>
+                                    <Grid Grid.Row="1">
+                                        <StackPanel Orientation="Horizontal">
+                                            <TextBlock Text="MACHINE:" Width="70" FontSize="15" Foreground="{DynamicResource SecondaryTextColor}" FontWeight="Bold"
+VerticalAlignment="Bottom" HorizontalAlignment="Left" Margin="10 0 10 5"/>
+                                            <ComboBox
+                                            ItemsSource="{Binding Machines}"
+                                            DisplayMemberPath="MachineName"
+                                            SelectedItem="{Binding SelectedMachine, Mode=TwoWay}"
+                                            Width="260"     HorizontalContentAlignment="Center"
+                                            FontSize="15"/>
+                                        </StackPanel>
+                                    </Grid>
+                                    <StackPanel Orientation="Horizontal" Grid.Row="2" Grid.ColumnSpan="2">
+
+                                        <TextBlock Text="DAY:" Width="70" FontSize="15" Foreground="{DynamicResource SecondaryTextColor}" FontWeight="Bold"
+VerticalAlignment="Bottom" HorizontalAlignment="Left" Margin="10 0 10 5"/>
+                                        <DatePicker SelectedDate="{Binding selectedDate}" Margin="2 2 2 3" 
+Width="260" FontSize="15"
+materialDesign:TextFieldAssist.HasClearButton="True"
+Style="{StaticResource MaterialDesignFloatingHintDatePicker}" />
+                                        
+                                    </StackPanel>
+                                    <Grid Grid.Row="3">
+                                        <StackPanel Orientation="Horizontal">
+                                            <Button x:Name="btnApplyDay" Width="100" Style="{DynamicResource ButtonsDefaultStyle}" Margin="10 0 10 0" Height="35">
+                                                <ctls:ButtonDefault IndicatorBrush="{DynamicResource PrimaryBlueColor}" Text="Find" VerticalAlignment="Center" Command="{Binding FindDayCommand}"/>
+                                            </Button>
+                                            <Button x:Name="btnUpdatePlan" Width="100" Style="{DynamicResource ButtonsDefaultStyle}" Margin="10 0 0 0" Height="35">
+                                                <ctls:ButtonDefault IndicatorBrush="{DynamicResource PrimaryBlueColor}" Text="Update Plan" VerticalAlignment="Center" Command="{Binding UpdateDayPlanCommand}"/>
+                                            </Button>
+                                            <Button x:Name="btnReCalculateDay" Width="100" Style="{DynamicResource ButtonsDefaultStyle}" Margin=" 20 0 0 0" Height="35">
+                                                <ctls:ButtonDefault IndicatorBrush="{DynamicResource PrimaryBlueColor}" Text="Update Chart" VerticalAlignment="Center" Command="{Binding UpdateChartDayCommand}"/>
+                                            </Button>
+                                        </StackPanel>
+                                    </Grid>
+                                </Grid>
+                                <Grid Grid.Column="1">
+                                    <Grid.RowDefinitions>
+                                        <RowDefinition Height="45"></RowDefinition>
+                                        <RowDefinition Height="45"></RowDefinition>
+                                        <RowDefinition Height="45"></RowDefinition>
+                                        <RowDefinition Height="45"></RowDefinition>
+                                    </Grid.RowDefinitions>
+                                    <Grid Grid.Row="0">
+                                        <!-- ROW 0: Shift 1 | X | Exceed | 123 | (mins) -->
+                                        <StackPanel Grid.Row="0"
+                Orientation="Horizontal"
+                VerticalAlignment="Center"
+                Margin="0,0,0,2">
+
+                                            <!-- Shift 1 -->
+                                            
+                                            <TextBlock Text="Shift 1"
+                                                       FontSize="20" Foreground="{DynamicResource SecondaryTextColor}" FontWeight="Bold"
+VerticalAlignment="Bottom" HorizontalAlignment="Left" Margin="10 0 10 0"/>
+
+                                            <!-- Checkbox X -->
+                                            <CheckBox
+                                                
+                  VerticalAlignment="Center"
+                  Margin="0,0,12,0"
+                  FontWeight="SemiBold"
+                  IsChecked="{Binding IsShift1Enabled, Mode=TwoWay}"/>
+
+                                            
+                                            <TextBlock Text="OT"
+                   FontSize="20" Foreground="{DynamicResource SecondaryTextColor}" FontWeight="Bold"
+VerticalAlignment="Bottom" HorizontalAlignment="Left" Margin="10 0 10 0"/>
+                                            <CheckBox
+                              
+VerticalAlignment="Center"
+Margin="0,0,0,0"
+FontWeight="SemiBold"
+IsChecked="{Binding IsOT1Enabled, Mode=TwoWay}"/>
+                                        </StackPanel>
+                                    </Grid>
+                                    <Grid Grid.Row="1">
+                                        <StackPanel Grid.Row="0"
+Orientation="Horizontal"
+VerticalAlignment="Center"
+Margin="0,0,0,2">
+                                            <TextBlock Text="Start Shift 1" Width="95"
+                                                       FontSize="13" Foreground="{DynamicResource SecondaryTextColor}" FontWeight="Bold"
+VerticalAlignment="Bottom" HorizontalAlignment="Left" Margin="10 0 10 0"/>
+                                            <TextBox 
+                 Height="30"
+                                                Width="130"
+                                                IsEnabled="{Binding IsShift1Enabled}"
+                 VerticalContentAlignment="Center"
+                 Text="{Binding StartShift1Text,
+                                Mode=TwoWay,
+                                                StringFormat=M/dd/yyyy h:mm:ss tt,
+                                UpdateSourceTrigger=PropertyChanged}"
+                 ToolTip="M/dd/yyyy h:mm:ss tt"/>
+
+                                            <TextBlock Text="End Shift 1" Width="95"
+                                                       FontSize="13" Foreground="{DynamicResource SecondaryTextColor}" FontWeight="Bold"
+VerticalAlignment="Bottom" HorizontalAlignment="Left" Margin="10 0 10 0"/>
+                                            <TextBox 
+                 Height="30"
+                 VerticalContentAlignment="Center"
+                                                Width="130"
+                                                IsEnabled="{Binding IsShift1Enabled}"
+                 Text="{Binding EndShift1Text,
+                                Mode=TwoWay,
+                                                StringFormat=M/dd/yyyy h:mm:ss tt,
+                                UpdateSourceTrigger=PropertyChanged}"
+                 ToolTip="M/dd/yyyy h:mm:ss tt"/>
+                                        </StackPanel>
+                                            
+                                    </Grid>
+                                    <Grid Grid.Row="2">
+                                        <StackPanel Grid.Row="0"
+Orientation="Horizontal"
+VerticalAlignment="Center"
+Margin="0,0,0,2">
+                                            <TextBlock Text="Start Exceed" Width="95"
+                                                       FontSize="13" Foreground="{DynamicResource SecondaryTextColor}" FontWeight="Bold"
+VerticalAlignment="Bottom" HorizontalAlignment="Left" Margin="10 0 10 0"/>
+                                            <TextBox 
+                 Height="30"
+                                                Width="130"
+                                                IsEnabled="{Binding IsShift1Enabled}"
+                 VerticalContentAlignment="Center"
+                 Text="{Binding StartExceed1Text,
+                                Mode=TwoWay,
+                                                StringFormat=M/dd/yyyy h:mm:ss tt,
+                                UpdateSourceTrigger=PropertyChanged}"
+                 ToolTip="M/dd/yyyy h:mm:ss tt"/>
+
+                                            <TextBlock Text="End Exceed" Width="95"
+                                                       FontSize="13" Foreground="{DynamicResource SecondaryTextColor}" FontWeight="Bold"
+VerticalAlignment="Bottom" HorizontalAlignment="Left" Margin="10 0 10 0"/>
+                                            <TextBox 
+                 Height="30"
+                 VerticalContentAlignment="Center"
+                                                Width="130"
+                                                IsEnabled="{Binding IsShift1Enabled}"
+                 Text="{Binding EndExceed1Text,
+                                Mode=TwoWay,
+                                                StringFormat=M/dd/yyyy h:mm:ss tt,
+                                UpdateSourceTrigger=PropertyChanged}"
+                 ToolTip="M/dd/yyyy h:mm:ss tt"/>
+                                        </StackPanel>
+
+                                    </Grid>
+                                    <Grid Grid.Row="3">
+                                        <StackPanel Grid.Row="0"
+Orientation="Horizontal"
+VerticalAlignment="Center"
+Margin="0,0,0,2">
+                                            <TextBlock Text="Start Exceed OT" Width="95"
+                                                       FontSize="13" Foreground="{DynamicResource SecondaryTextColor}" FontWeight="Bold"
+VerticalAlignment="Bottom" HorizontalAlignment="Left" Margin="10 0 10 0"/>
+                                            <TextBox 
+                 Height="30"
+                                                Width="130"
+                                                IsEnabled="{Binding IsOT1Enabled}"
+                 VerticalContentAlignment="Center"
+                 Text="{Binding StartExceedOT1Text,
+                                Mode=TwoWay,
+                                                StringFormat=M/dd/yyyy h:mm:ss tt,
+                                UpdateSourceTrigger=PropertyChanged}"
+                 ToolTip="M/dd/yyyy h:mm:ss tt"/>
+
+                                            <TextBlock Text="End Exceed OT" Width="95"
+                                                       FontSize="13" Foreground="{DynamicResource SecondaryTextColor}" FontWeight="Bold"
+VerticalAlignment="Bottom" HorizontalAlignment="Left" Margin="10 0 10 0"/>
+                                            <TextBox 
+                 Height="30"
+                 VerticalContentAlignment="Center"
+                                                Width="130"
+                                                IsEnabled="{Binding IsOT1Enabled}"
+                 Text="{Binding EndExceedOT1Text,
+                                Mode=TwoWay,
+                                                StringFormat=M/dd/yyyy h:mm:ss tt,
+                                UpdateSourceTrigger=PropertyChanged}"
+                 ToolTip="M/dd/yyyy h:mm:ss tt"/>
+                                            
+                                        </StackPanel>
+
+                                    </Grid>
+
+                                </Grid>
+                                <Grid Grid.Column="2">
+                                    <Grid.RowDefinitions>
+                                        <RowDefinition Height="45"></RowDefinition>
+                                        <RowDefinition Height="45"></RowDefinition>
+                                        <RowDefinition Height="45"></RowDefinition>
+                                        <RowDefinition Height="45"></RowDefinition>
+                                    </Grid.RowDefinitions>
+                                    <Grid Grid.Row="0">
+                                        <!-- ROW 0: Shift 1 | X | Exceed | 123 | (mins) -->
+                                        <StackPanel Grid.Row="0"
+                Orientation="Horizontal"
+                VerticalAlignment="Center"
+                Margin="0,0,0,2">
+
+                                            <!-- Shift 1 -->
+
+                                            <TextBlock Text="Shift 2"
+                                                       FontSize="20" Foreground="{DynamicResource SecondaryTextColor}" FontWeight="Bold"
+VerticalAlignment="Bottom" HorizontalAlignment="Left" Margin="10 0 10 0"/>
+
+                                            <!-- Checkbox X -->
+                                            <CheckBox 
+                  VerticalAlignment="Center"
+                  Margin="0,0,12,0"
+                  FontWeight="SemiBold"
+                  IsChecked="{Binding IsShift2Enabled, Mode=TwoWay}"/>
+
+                                            <TextBlock Text="OT"
+                   FontSize="20" Foreground="{DynamicResource SecondaryTextColor}" FontWeight="Bold"
+VerticalAlignment="Bottom" HorizontalAlignment="Left" Margin="10 0 10 0"/>
+                                            <CheckBox
+                              
+VerticalAlignment="Center"
+Margin="0,0,12,0"
+FontWeight="SemiBold"
+IsChecked="{Binding IsOT2Enabled, Mode=TwoWay}"/>
+                                        </StackPanel>
+                                    </Grid>
+                                    <Grid Grid.Row="1">
+                                        <StackPanel Grid.Row="0"
+Orientation="Horizontal"
+VerticalAlignment="Center"
+Margin="0,0,0,2">
+                                            <TextBlock Text="Start Shift 2" Width="95"
+                                                       FontSize="13" Foreground="{DynamicResource SecondaryTextColor}" FontWeight="Bold"
+VerticalAlignment="Bottom" HorizontalAlignment="Left" Margin="10 0 10 0"/>
+                                            <TextBox 
+                 Height="30"
+                                                Width="130"
+                                                IsEnabled="{Binding IsShift2Enabled}"
+                 VerticalContentAlignment="Center"
+                 Text="{Binding StartShift2Text,
+                                Mode=TwoWay,
+                                                StringFormat=M/dd/yyyy h:mm:ss tt,
+                                UpdateSourceTrigger=PropertyChanged}"
+                 ToolTip="M/dd/yyyy h:mm:ss tt"/>
+
+                                            <TextBlock Text="End Shift 2" Width="95"
+                                                       FontSize="13" Foreground="{DynamicResource SecondaryTextColor}" FontWeight="Bold"
+VerticalAlignment="Bottom" HorizontalAlignment="Left" Margin="10 0 10 0"/>
+                                            <TextBox 
+                 Height="30"
+                 VerticalContentAlignment="Center"
+                                                Width="130"
+                                                IsEnabled="{Binding IsShift2Enabled}"
+                 Text="{Binding EndShift2Text,
+                                Mode=TwoWay,
+                                                StringFormat=M/dd/yyyy h:mm:ss tt,
+                                UpdateSourceTrigger=PropertyChanged}"
+                 ToolTip="M/dd/yyyy h:mm:ss tt"/>
+                                        </StackPanel>
+
+                                    </Grid>
+                                    <Grid Grid.Row="2">
+                                        <StackPanel Grid.Row="0"
+Orientation="Horizontal"
+VerticalAlignment="Center"
+Margin="0,0,0,2">
+                                            <TextBlock Text="Start Exceed" Width="95"
+                                                       FontSize="13" Foreground="{DynamicResource SecondaryTextColor}" FontWeight="Bold"
+VerticalAlignment="Bottom" HorizontalAlignment="Left" Margin="10 0 10 0"/>
+                                            <TextBox 
+                 Height="30"
+                                                Width="130"
+                                                IsEnabled="{Binding IsShift2Enabled}"
+                 VerticalContentAlignment="Center"
+                 Text="{Binding StartExceed2Text,
+                                Mode=TwoWay,
+                                                StringFormat=M/dd/yyyy h:mm:ss tt,
+                                UpdateSourceTrigger=PropertyChanged}"
+                 ToolTip="M/dd/yyyy h:mm:ss tt"/>
+
+                                            <TextBlock Text="End Exceed" Width="95"
+                                                       FontSize="13" Foreground="{DynamicResource SecondaryTextColor}" FontWeight="Bold"
+VerticalAlignment="Bottom" HorizontalAlignment="Left" Margin="10 0 10 0"/>
+                                            <TextBox 
+                 Height="30"
+                 VerticalContentAlignment="Center"
+                                                Width="130"
+                                                IsEnabled="{Binding IsShift2Enabled}"
+                 Text="{Binding EndExceed2Text,
+                                Mode=TwoWay,
+                                                StringFormat=M/dd/yyyy h:mm:ss tt,
+                                UpdateSourceTrigger=PropertyChanged}"
+                 ToolTip="M/dd/yyyy h:mm:ss tt"/>
+                                        </StackPanel>
+
+                                    </Grid>
+                                    <Grid Grid.Row="3">
+                                        <StackPanel Grid.Row="0"
+Orientation="Horizontal"
+VerticalAlignment="Center"
+Margin="0,0,0,2">
+                                            <TextBlock Text="Start Exceed OT" Width="95"
+                                                       FontSize="13" Foreground="{DynamicResource SecondaryTextColor}" FontWeight="Bold"
+VerticalAlignment="Bottom" HorizontalAlignment="Left" Margin="10 0 10 0"/>
+                                            <TextBox 
+                 Height="30"
+                                                Width="130"
+                                                IsEnabled="{Binding IsOT2Enabled}"
+                 VerticalContentAlignment="Center"
+                 Text="{Binding StartExceedOT2Text,
+                                Mode=TwoWay,
+                                                StringFormat=M/dd/yyyy h:mm:ss tt,
+                                UpdateSourceTrigger=PropertyChanged}"
+                 ToolTip="M/dd/yyyy h:mm:ss tt"/>
+
+                                            <TextBlock Text="End Exceed OT" Width="95"
+                                                       FontSize="13" Foreground="{DynamicResource SecondaryTextColor}" FontWeight="Bold"
+VerticalAlignment="Bottom" HorizontalAlignment="Left" Margin="10 0 10 0"/>
+                                            <TextBox 
+                 Height="30"
+                 VerticalContentAlignment="Center"
+                                                Width="130"
+                                                IsEnabled="{Binding IsOT2Enabled}"
+                 Text="{Binding EndExceedOT2Text,
+                                Mode=TwoWay,
+                                                StringFormat=M/dd/yyyy h:mm:ss tt,
+                                UpdateSourceTrigger=PropertyChanged}"
+                 ToolTip="M/dd/yyyy h:mm:ss tt"/>
+                                            
+                                        </StackPanel>
+
+                                    </Grid>
+                                </Grid>
+                                <Grid Grid.Column="3">
+                                    <Button x:Name="btnUpdateAll" Width="80" Style="{DynamicResource ButtonsDefaultStyle}" Margin="0 0 0 0" Height="35">
+                                        <ctls:ButtonDefault IndicatorBrush="{DynamicResource PrimaryBlueColor}" Text="Update All" VerticalAlignment="Center" Command="{Binding UpdateAllPlanCommand}"/>
+                                    </Button>
+                                </Grid>
+                            </Grid>
+                            <Grid Grid.Row="1">
+                                
+                                <DataGrid  
+                          ItemsSource="{Binding DayPlans}" 
+                          AutoGenerateColumns="False" 
+                          CanUserAddRows="False"
+                          Margin="5">
+                                    <DataGrid.Columns>
+                                        <DataGridTextColumn Header="Line" Binding="{Binding LineName}" IsReadOnly="True" />
+                                        <DataGridTextColumn Header="Machine" Binding="{Binding MachineName}" IsReadOnly="True" />
+                                        <DataGridTextColumn Header="Day" Binding="{Binding Day,StringFormat='dd-MM-yyyy'}" IsReadOnly="True" />
+                                        <DataGridTextColumn Header="DayPlan" IsReadOnly="True" Binding="{Binding DayPlan, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged,StringFormat='HH:mm', TargetNullValue=''}" />
+                                        <DataGridTextColumn Header="Target Product" IsReadOnly="True" Binding="{Binding TargetProduct, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged, TargetNullValue='0'}" />
+                                        <DataGridTextColumn Header="Cycle Time" Binding="{Binding CycleTime, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged, TargetNullValue='0'}" />
+                                        <DataGridTextColumn Header="Start Shift 1" Binding="{Binding StartShift_1, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged, TargetNullValue=''}" />
+                                        <DataGridTextColumn Header="End Shift 1" Binding="{Binding EndShift_1, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged, TargetNullValue=''}" />
+                                        <!--<DataGridTextColumn Header="Exceed Time 1" Binding="{Binding ExceedTime_1, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged, TargetNullValue=''}" />-->
+                                        <DataGridTextColumn Header="Start Exceed 1" Binding="{Binding StartExceedTime_1, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged, TargetNullValue=''}" />
+                                        <DataGridTextColumn Header="End Exceed 1" Binding="{Binding EndExceedTime_1, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged, TargetNullValue=''}" />
+                                        <DataGridTextColumn Header="Start Exceed OT 1" Binding="{Binding StartExceedTime_OT1, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged, TargetNullValue=''}" />
+                                        <DataGridTextColumn Header="End Exceed OT 1" Binding="{Binding EndExceedTime_OT1, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged, TargetNullValue=''}" />
+                                        <DataGridTextColumn Header="Start Shift 2" Binding="{Binding StartShift_2, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged, TargetNullValue=''}" />
+                                        <DataGridTextColumn Header="End Shift 2" Binding="{Binding EndShift_2, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged, TargetNullValue=''}" />
+                                        <!--<DataGridTextColumn Header="Exceed Time 2" Binding="{Binding ExceedTime_2, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged, TargetNullValue=''}" />-->
+                                        <DataGridTextColumn Header="Start Exceed 2" Binding="{Binding StartExceedTime_2, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged, TargetNullValue=''}" />
+                                        <DataGridTextColumn Header="End Exceed 2" Binding="{Binding EndExceedTime_2, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged, TargetNullValue=''}" />
+                                        <DataGridTextColumn Header="Start Exceed OT 2" Binding="{Binding StartExceedTime_OT2, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged, TargetNullValue=''}" />
+                                        <DataGridTextColumn Header="End Exceed OT 2" Binding="{Binding EndExceedTime_OT2, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged, TargetNullValue=''}" />
+                                    </DataGrid.Columns>
+                                </DataGrid>
+                            </Grid>
+                        </Grid>
+                    </materialDesign:Card>
+                </TabItem>
+
+                <TabItem  Height="30" Width="100" Header="Plan (Month)">
+                    <materialDesign:Card UniformCornerRadius="10" Margin="5">
+                        <Grid>
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="180"/>
+                                <RowDefinition/>
+                            </Grid.RowDefinitions>
+                            <Grid Grid.Row="0">
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="360"></ColumnDefinition>
+                                    <ColumnDefinition Width="500"></ColumnDefinition>
+                                    <ColumnDefinition Width="500"></ColumnDefinition>
+                                    <ColumnDefinition Width="100"></ColumnDefinition>
+                                </Grid.ColumnDefinitions>
+                                <Grid Grid.Row="0">
+                                    <Grid.RowDefinitions>
+                                        <RowDefinition Height="45"/>
+                                        <RowDefinition Height="45"/>
+                                        <RowDefinition Height="45"/>
+                                        <RowDefinition Height="45"/>
+                                    </Grid.RowDefinitions>
+                                    <StackPanel Grid.Row="0" Orientation="Horizontal">
+                                        <StackPanel Orientation="Horizontal">
+                                            <TextBlock Text="LINE:" FontSize="15" Width="80" Foreground="{DynamicResource SecondaryTextColor}" FontWeight="Bold"
+VerticalAlignment="Bottom" HorizontalAlignment="Left" Margin="10 0 10 0"/>
+                                            <ComboBox
+                                            ItemsSource="{Binding Lines}"
+                                            DisplayMemberPath="LineName"
+                                            SelectedItem="{Binding SelectedLine, Mode=TwoWay}"
+                                            Width="260"
+                                            Margin="0" 
+                                        HorizontalContentAlignment="Center"
+                                    FontSize="15"/>
+                                        </StackPanel>
+                                        
+                                    </StackPanel>
+                                    <Grid Grid.Row="1">
+                                        <StackPanel Orientation="Horizontal">
+                                            <TextBlock Text="MACHINE:" FontSize="15" Width="80" Foreground="{DynamicResource SecondaryTextColor}" FontWeight="Bold"
+VerticalAlignment="Bottom" HorizontalAlignment="Left" Margin="10 0 10 0"/>
+                                            <ComboBox
+                                            ItemsSource="{Binding Machines}"
+                                            DisplayMemberPath="MachineName"
+                                            SelectedItem="{Binding SelectedMachine, Mode=TwoWay}"
+                                            Width="260"     HorizontalContentAlignment="Center"
+                                            FontSize="15"/>
+                                        </StackPanel>
+                                    </Grid>
+                                    <Grid Grid.Row="2">
+                                        <StackPanel Grid.Row="1" Orientation="Horizontal" Margin="0 0 0 5">
+
+                                            <TextBlock Text="MONTH:" FontSize="15" Width="80" Foreground="{DynamicResource SecondaryTextColor}" FontWeight="Bold"
+                    VerticalAlignment="Bottom" HorizontalAlignment="Left" Margin="10 0 10 0"/>
+                                            <!--<DatePicker
+                Width="140" FontSize="15"
+                Foreground="{DynamicResource SecondaryTextColor}"/>-->
+                                            <ComboBox Width="80" 
+                      ItemsSource="{Binding Months}" 
+                      SelectedItem="{Binding SelectedMonth, Mode=TwoWay}"
+                      HorizontalContentAlignment="Center"
+                      FontSize="15"></ComboBox>
+                                            <TextBlock Text="YEAR:" FontSize="15" Width="60" Foreground="{DynamicResource SecondaryTextColor}" FontWeight="Bold"
+VerticalAlignment="Bottom" HorizontalAlignment="Left" Margin="10 0 10 0"/>
+                                            <!--<DatePicker
+                Width="140" FontSize="15" Foreground="{DynamicResource SecondaryTextColor}"/>-->
+                                            <ComboBox Width="100" 
+                      ItemsSource="{Binding Years}" 
+                      SelectedItem="{Binding SelectedYear, Mode=TwoWay}"
+                      HorizontalContentAlignment="Center"
+                      FontSize="15"></ComboBox>
+                                        </StackPanel>
+                                    </Grid>
+                                    <Grid Grid.Row="3">
+                                        <StackPanel Orientation="Horizontal">
+                                            <Button x:Name="btnApplyMonth" Width="100" Style="{DynamicResource ButtonsDefaultStyle}" Margin="10 0 0 0" Height="35">
+                                                <ctls:ButtonDefault IndicatorBrush="{DynamicResource PrimaryBlueColor}" Text="Find" VerticalAlignment="Center" Command="{Binding FindMonthCommand}"/>
+                                            </Button>
+                                            <Button x:Name="btnExportMonth" Width="100" Style="{DynamicResource ButtonsDefaultStyle}" Margin=" 20 0 0 0" Height="35">
+                                                <ctls:ButtonDefault IndicatorBrush="{DynamicResource PrimaryBlueColor}" Text="Update Plan" VerticalAlignment="Center" Command="{Binding UpdatePlanMonthCommand}"/>
+                                            </Button>
+                                            <Button x:Name="btnReCalculate" Width="100" Style="{DynamicResource ButtonsDefaultStyle}" Margin=" 20 0 0 0" Height="35">
+                                                <ctls:ButtonDefault IndicatorBrush="{DynamicResource PrimaryBlueColor}" Text="Update Chart" VerticalAlignment="Center" Command="{Binding UpdateChartMonthCommand}"/>
+                                            </Button>
+                                        </StackPanel>
+                                    </Grid>
+                                </Grid>
+                                <Grid Grid.Column="1">
+                                    <Grid.RowDefinitions>
+                                        <RowDefinition Height="45"></RowDefinition>
+                                        <RowDefinition Height="45"></RowDefinition>
+                                        <RowDefinition Height="45"></RowDefinition>
+                                        <RowDefinition Height="45"></RowDefinition>
+                                    </Grid.RowDefinitions>
+                                    <Grid Grid.Row="0">
+                                        <!-- ROW 0: Shift 1 | X | Exceed | 123 | (mins) -->
+                                        <StackPanel Grid.Row="0"
+                Orientation="Horizontal"
+                VerticalAlignment="Center"
+                Margin="0,0,0,2">
+
+                                            <!-- Shift 1 -->
+
+                                            <TextBlock Text="Shift 1"
+                                                       FontSize="20" Foreground="{DynamicResource SecondaryTextColor}" FontWeight="Bold"
+VerticalAlignment="Bottom" HorizontalAlignment="Left" Margin="10 0 10 0"/>
+
+                                            <!-- Checkbox X -->
+                                            <CheckBox
+                                                
+                  VerticalAlignment="Center"
+                  Margin="0,0,12,0"
+                  FontWeight="SemiBold"
+                  IsChecked="{Binding IsShift1Enabled, Mode=TwoWay}"/>
+
+
+                                            <TextBlock Text="OT"
+                   FontSize="20" Foreground="{DynamicResource SecondaryTextColor}" FontWeight="Bold"
+VerticalAlignment="Bottom" HorizontalAlignment="Left" Margin="10 0 10 0"/>
+                                            <CheckBox
+                              
+VerticalAlignment="Center"
+Margin="0,0,0,0"
+FontWeight="SemiBold"
+IsChecked="{Binding IsOT1Enabled, Mode=TwoWay}"/>
+                                        </StackPanel>
+                                    </Grid>
+                                    <Grid Grid.Row="1">
+                                        <StackPanel Grid.Row="0"
+Orientation="Horizontal"
+VerticalAlignment="Center"
+Margin="0,0,0,2">
+                                            <TextBlock Text="Start Shift 1" Width="95"
+                                                       FontSize="13" Foreground="{DynamicResource SecondaryTextColor}" FontWeight="Bold"
+VerticalAlignment="Bottom" HorizontalAlignment="Left" Margin="10 0 10 0"/>
+                                            <TextBox 
+                 Height="30"
+                                                Width="130"
+                                                IsEnabled="{Binding IsShift1Enabled}"
+                 VerticalContentAlignment="Center"
+                 Text="{Binding StartShift1Text,
+                                Mode=TwoWay,
+                                                StringFormat=M/dd/yyyy h:mm:ss tt,
+                                UpdateSourceTrigger=PropertyChanged}"
+                 ToolTip="M/dd/yyyy h:mm:ss tt"/>
+
+                                            <TextBlock Text="End Shift 1" Width="95"
+                                                       FontSize="13" Foreground="{DynamicResource SecondaryTextColor}" FontWeight="Bold"
+VerticalAlignment="Bottom" HorizontalAlignment="Left" Margin="10 0 10 0"/>
+                                            <TextBox 
+                 Height="30"
+                 VerticalContentAlignment="Center"
+                                                Width="130"
+                                                IsEnabled="{Binding IsShift1Enabled}"
+                 Text="{Binding EndShift1Text,
+                                Mode=TwoWay,
+                                                StringFormat=M/dd/yyyy h:mm:ss tt,
+                                UpdateSourceTrigger=PropertyChanged}"
+                 ToolTip="M/dd/yyyy h:mm:ss tt"/>
+                                        </StackPanel>
+
+                                    </Grid>
+                                    <Grid Grid.Row="2">
+                                        <StackPanel Grid.Row="0"
+Orientation="Horizontal"
+VerticalAlignment="Center"
+Margin="0,0,0,2">
+                                            <TextBlock Text="Start Exceed" Width="95"
+                                                       FontSize="13" Foreground="{DynamicResource SecondaryTextColor}" FontWeight="Bold"
+VerticalAlignment="Bottom" HorizontalAlignment="Left" Margin="10 0 10 0"/>
+                                            <TextBox 
+                 Height="30"
+                                                Width="130"
+                                                IsEnabled="{Binding IsShift1Enabled}"
+                 VerticalContentAlignment="Center"
+                 Text="{Binding StartExceed1Text,
+                                Mode=TwoWay,
+                                                StringFormat=M/dd/yyyy h:mm:ss tt,
+                                UpdateSourceTrigger=PropertyChanged}"
+                 ToolTip="M/dd/yyyy h:mm:ss tt"/>
+
+                                            <TextBlock Text="End Exceed" Width="95"
+                                                       FontSize="13" Foreground="{DynamicResource SecondaryTextColor}" FontWeight="Bold"
+VerticalAlignment="Bottom" HorizontalAlignment="Left" Margin="10 0 10 0"/>
+                                            <TextBox 
+                 Height="30"
+                 VerticalContentAlignment="Center"
+                                                Width="145"
+                                                IsEnabled="{Binding IsShift1Enabled}"
+                 Text="{Binding EndExceed1Text,
+                                Mode=TwoWay,
+                                                StringFormat=M/dd/yyyy h:mm:ss tt,
+                                UpdateSourceTrigger=PropertyChanged}"
+                 ToolTip="M/dd/yyyy h:mm:ss tt"/>
+                                        </StackPanel>
+
+                                    </Grid>
+                                    <Grid Grid.Row="3">
+                                        <StackPanel Grid.Row="0"
+Orientation="Horizontal"
+VerticalAlignment="Center"
+Margin="0,0,0,2">
+                                            <TextBlock Text="Start Exceed OT" Width="95"
+                                                       FontSize="13" Foreground="{DynamicResource SecondaryTextColor}" FontWeight="Bold"
+VerticalAlignment="Bottom" HorizontalAlignment="Left" Margin="10 0 10 0"/>
+                                            <TextBox 
+                 Height="30"
+                                                Width="130"
+                                                IsEnabled="{Binding IsOT1Enabled}"
+                 VerticalContentAlignment="Center"
+                 Text="{Binding StartExceedOT1Text,
+                                Mode=TwoWay,
+                                                StringFormat=M/dd/yyyy h:mm:ss tt,
+                                UpdateSourceTrigger=PropertyChanged}"
+                 ToolTip="M/dd/yyyy h:mm:ss tt"/>
+
+                                            <TextBlock Text="End Exceed OT" Width="95"
+                                                       FontSize="13" Foreground="{DynamicResource SecondaryTextColor}" FontWeight="Bold"
+VerticalAlignment="Bottom" HorizontalAlignment="Left" Margin="10 0 10 0"/>
+                                            <TextBox 
+                 Height="30"
+                 VerticalContentAlignment="Center"
+                                                Width="130"
+                                                IsEnabled="{Binding IsOT1Enabled}"
+                 Text="{Binding EndExceedOT1Text,
+                                Mode=TwoWay,
+                                                StringFormat=M/dd/yyyy h:mm:ss tt,
+                                UpdateSourceTrigger=PropertyChanged}"
+                 ToolTip="M/dd/yyyy h:mm:ss tt"/>
+
+                                        </StackPanel>
+
+                                    </Grid>
+
+                                </Grid>
+                                <Grid Grid.Column="2">
+                                    <Grid.RowDefinitions>
+                                        <RowDefinition Height="45"></RowDefinition>
+                                        <RowDefinition Height="45"></RowDefinition>
+                                        <RowDefinition Height="45"></RowDefinition>
+                                        <RowDefinition Height="45"></RowDefinition>
+                                    </Grid.RowDefinitions>
+                                    <Grid Grid.Row="0">
+                                        <!-- ROW 0: Shift 1 | X | Exceed | 123 | (mins) -->
+                                        <StackPanel Grid.Row="0"
+                Orientation="Horizontal"
+                VerticalAlignment="Center"
+                Margin="0,0,0,2">
+
+                                            <!-- Shift 1 -->
+
+                                            <TextBlock Text="Shift 2"
+                                                       FontSize="20" Foreground="{DynamicResource SecondaryTextColor}" FontWeight="Bold"
+VerticalAlignment="Bottom" HorizontalAlignment="Left" Margin="10 0 10 0"/>
+
+                                            <!-- Checkbox X -->
+                                            <CheckBox 
+                  VerticalAlignment="Center"
+                  Margin="0,0,12,0"
+                  FontWeight="SemiBold"
+                  IsChecked="{Binding IsShift2Enabled, Mode=TwoWay}"/>
+
+                                            <TextBlock Text="OT"
+                   FontSize="20" Foreground="{DynamicResource SecondaryTextColor}" FontWeight="Bold"
+VerticalAlignment="Bottom" HorizontalAlignment="Left" Margin="10 0 10 0"/>
+                                            <CheckBox
+                              
+VerticalAlignment="Center"
+Margin="0,0,12,0"
+FontWeight="SemiBold"
+IsChecked="{Binding IsOT2Enabled, Mode=TwoWay}"/>
+                                        </StackPanel>
+                                    </Grid>
+                                    <Grid Grid.Row="1">
+                                        <StackPanel Grid.Row="0"
+Orientation="Horizontal"
+VerticalAlignment="Center"
+Margin="0,0,0,2">
+                                            <TextBlock Text="Start Shift 2" Width="95"
+                                                       FontSize="13" Foreground="{DynamicResource SecondaryTextColor}" FontWeight="Bold"
+VerticalAlignment="Bottom" HorizontalAlignment="Left" Margin="10 0 10 0"/>
+                                            <TextBox 
+                 Height="30"
+                                                Width="130"
+                                                IsEnabled="{Binding IsShift2Enabled}"
+                 VerticalContentAlignment="Center"
+                 Text="{Binding StartShift2Text,
+                                Mode=TwoWay,
+                                                StringFormat=M/dd/yyyy h:mm:ss tt,
+                                UpdateSourceTrigger=PropertyChanged}"
+                 ToolTip="M/dd/yyyy h:mm:ss tt"/>
+
+                                            <TextBlock Text="End Shift 2" Width="95"
+                                                       FontSize="13" Foreground="{DynamicResource SecondaryTextColor}" FontWeight="Bold"
+VerticalAlignment="Bottom" HorizontalAlignment="Left" Margin="10 0 10 0"/>
+                                            <TextBox 
+                 Height="30"
+                 VerticalContentAlignment="Center"
+                                                Width="130"
+                                                IsEnabled="{Binding IsShift2Enabled}"
+                 Text="{Binding EndShift2Text,
+                                Mode=TwoWay,
+                                                StringFormat=M/dd/yyyy h:mm:ss tt,
+                                UpdateSourceTrigger=PropertyChanged}"
+                 ToolTip="M/dd/yyyy h:mm:ss tt"/>
+                                        </StackPanel>
+
+                                    </Grid>
+                                    <Grid Grid.Row="2">
+                                        <StackPanel Grid.Row="0"
+Orientation="Horizontal"
+VerticalAlignment="Center"
+Margin="0,0,0,2">
+                                            <TextBlock Text="Start Exceed" Width="95"
+                                                       FontSize="13" Foreground="{DynamicResource SecondaryTextColor}" FontWeight="Bold"
+VerticalAlignment="Bottom" HorizontalAlignment="Left" Margin="10 0 10 0"/>
+                                            <TextBox 
+                 Height="30"
+                                                Width="130"
+                                                IsEnabled="{Binding IsShift2Enabled}"
+                 VerticalContentAlignment="Center"
+                 Text="{Binding StartExceed2Text,
+                                Mode=TwoWay,
+                                                StringFormat=M/dd/yyyy h:mm:ss tt,
+                                UpdateSourceTrigger=PropertyChanged}"
+                 ToolTip="M/dd/yyyy h:mm:ss tt"/>
+
+                                            <TextBlock Text="End Exceed" Width="95"
+                                                       FontSize="13" Foreground="{DynamicResource SecondaryTextColor}" FontWeight="Bold"
+VerticalAlignment="Bottom" HorizontalAlignment="Left" Margin="10 0 10 0"/>
+                                            <TextBox 
+                 Height="30"
+                 VerticalContentAlignment="Center"
+                                                Width="130"
+                                                IsEnabled="{Binding IsShift2Enabled}"
+                 Text="{Binding EndExceed2Text,
+                                Mode=TwoWay,
+                                                StringFormat=M/dd/yyyy h:mm:ss tt,
+                                UpdateSourceTrigger=PropertyChanged}"
+                 ToolTip="M/dd/yyyy h:mm:ss tt"/>
+                                        </StackPanel>
+
+                                    </Grid>
+                                    <Grid Grid.Row="3">
+                                        <StackPanel Grid.Row="0"
+Orientation="Horizontal"
+VerticalAlignment="Center"
+Margin="0,0,0,2">
+                                            <TextBlock Text="Start Exceed OT" Width="95"
+                                                       FontSize="13" Foreground="{DynamicResource SecondaryTextColor}" FontWeight="Bold"
+VerticalAlignment="Bottom" HorizontalAlignment="Left" Margin="10 0 10 0"/>
+                                            <TextBox 
+                 Height="30"
+                                                Width="130"
+                                                IsEnabled="{Binding IsOT2Enabled}"
+                 VerticalContentAlignment="Center"
+                 Text="{Binding StartExceedOT2Text,
+                                Mode=TwoWay,
+                                                StringFormat=M/dd/yyyy h:mm:ss tt,
+                                UpdateSourceTrigger=PropertyChanged}"
+                 ToolTip="M/dd/yyyy h:mm:ss tt"/>
+
+                                            <TextBlock Text="End Exceed OT" Width="95"
+                                                       FontSize="13" Foreground="{DynamicResource SecondaryTextColor}" FontWeight="Bold"
+VerticalAlignment="Bottom" HorizontalAlignment="Left" Margin="10 0 10 0"/>
+                                            <TextBox 
+                 Height="30"
+                 VerticalContentAlignment="Center"
+                                                Width="130"
+                                                IsEnabled="{Binding IsOT2Enabled}"
+                 Text="{Binding EndExceedOT2Text,
+                                Mode=TwoWay,
+                                                StringFormat=M/dd/yyyy h:mm:ss tt,
+                                UpdateSourceTrigger=PropertyChanged}"
+                 ToolTip="M/dd/yyyy h:mm:ss tt"/>
+
+                                        </StackPanel>
+
+                                    </Grid>
+                                </Grid>
+                                <Grid Grid.Column="3">
+                                    <Button x:Name="btnUpdateAllMonth" Width="80" Style="{DynamicResource ButtonsDefaultStyle}" Margin="0 0 0 0" Height="35">
+                                        <ctls:ButtonDefault IndicatorBrush="{DynamicResource PrimaryBlueColor}" Text="Update All" VerticalAlignment="Center" Command="{Binding UpdateAllMonthPlanCommand}"/>
+                                    </Button>
+                                </Grid>
+
+                            </Grid>
+
+                            <!--<DataGrid Grid.Row="2" 
+                                      ItemsSource="{Binding MonthlyPlans}" 
+                                      AutoGenerateColumns="False" 
+                                      CanUserAddRows="False"
+                                      Margin="5">
+                                <DataGrid.Columns>
+                                    <DataGridTextColumn Header="Line" Binding="{Binding LineName}" IsReadOnly="True" />
+                                    <DataGridTextColumn Header="Machine" Binding="{Binding MachineName}" IsReadOnly="True" />
+                                    <DataGridTextColumn Header="Day" Binding="{Binding Day,StringFormat='dd-MM-yyyy'}" IsReadOnly="True" />
+                                    <DataGridTextColumn Header="DayPlan" Binding="{Binding DayPlan, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged,StringFormat='HH:mm', TargetNullValue=''}" />
+
+                                    <DataGridTextColumn Header="Start Shift 1" Binding="{Binding StartShift_1, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged, TargetNullValue=''}" />
+                                    <DataGridTextColumn Header="End Shift 1" Binding="{Binding EndShift_1, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged, TargetNullValue=''}" />
+                                    <DataGridTextColumn Header="Start Shift 2" Binding="{Binding StartShift_2, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged, TargetNullValue=''}" />
+                                    <DataGridTextColumn Header="End Shift 2" Binding="{Binding EndShift_2, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged, TargetNullValue=''}" />
+                                    <DataGridTextColumn Header="Start Shift 3" Binding="{Binding StartShift_3, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged, TargetNullValue=''}" />
+                                    <DataGridTextColumn Header="End Shift 3" Binding="{Binding EndShift_3, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged, TargetNullValue=''}" />
+                                </DataGrid.Columns>
+                            </DataGrid>-->
+                            <DataGrid Grid.Row="1" 
+                                      ItemsSource="{Binding MonthlyPlans}" 
+                                      AutoGenerateColumns="False" 
+                                      CanUserAddRows="False"
+                                      Margin="5">
+                                <!--<DataGrid.Columns>
+                                    <DataGridTextColumn Header="Line" Binding="{Binding LineName}" IsReadOnly="True" />
+                                    <DataGridTextColumn Header="Machine" Binding="{Binding MachineName}" IsReadOnly="True" />
+                                    <DataGridTextColumn Header="Day" Binding="{Binding Day,StringFormat='dd-MM-yyyy'}" IsReadOnly="True" />
+                                    <DataGridTextColumn Header="DayPlan" IsReadOnly="True" Binding="{Binding DayPlan, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged,StringFormat='HH:mm', TargetNullValue=''}" />
+                                    <DataGridTextColumn Header="Target Product" IsReadOnly="True" Binding="{Binding TargetProduct, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged, TargetNullValue='0'}" />
+                                    <DataGridTextColumn Header="Cycle Time" Binding="{Binding CycleTime, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged, TargetNullValue='0'}" />
+                                    <DataGridTextColumn Header="Start Shift 1" Binding="{Binding StartShift_1, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged, TargetNullValue=''}" />
+                                    <DataGridTextColumn Header="End Shift 1" Binding="{Binding EndShift_1, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged, TargetNullValue=''}" />
+                                    <DataGridTextColumn Header="Start Shift 2" Binding="{Binding StartShift_2, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged, TargetNullValue=''}" />
+                                    <DataGridTextColumn Header="End Shift 2" Binding="{Binding EndShift_2, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged, TargetNullValue=''}" />
+                                </DataGrid.Columns>-->
+                                <DataGrid.Columns>
+                                    <!--<DataGridTextColumn Header="Line" Binding="{Binding LineName}" IsReadOnly="True" />
+                                    <DataGridTextColumn Header="Machine" Binding="{Binding MachineName}" IsReadOnly="True" />
+                                    <DataGridTextColumn Header="Day" Binding="{Binding Day,StringFormat='dd-MM-yyyy'}" IsReadOnly="True" />
+                                    <DataGridTextColumn Header="DayPlan" IsReadOnly="True" Binding="{Binding DayPlan, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged,StringFormat='HH:mm', TargetNullValue=''}" />
+                                    <DataGridTextColumn Header="Target Product" IsReadOnly="True" Binding="{Binding TargetProduct, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged, TargetNullValue='0'}" />
+                                    <DataGridTextColumn Header="Cycle Time" Binding="{Binding CycleTime, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged, TargetNullValue='0'}" />
+                                    <DataGridTextColumn Header="Start Shift 1" Binding="{Binding StartShift_1, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged, TargetNullValue=''}" />
+                                    <DataGridTextColumn Header="End Shift 1" Binding="{Binding EndShift_1, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged, TargetNullValue=''}" />
+                                    <DataGridTextColumn Header="Exceed Time 1" Binding="{Binding ExceedTime_1, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged, TargetNullValue=''}" />
+                                    <DataGridTextColumn Header="Start Shift 2" Binding="{Binding StartShift_2, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged, TargetNullValue=''}" />
+                                    <DataGridTextColumn Header="End Shift 2" Binding="{Binding EndShift_2, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged, TargetNullValue=''}" />
+                                    <DataGridTextColumn Header="Exceed Time 2" Binding="{Binding ExceedTime_2, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged, TargetNullValue=''}" />-->
+                                    <DataGridTextColumn Header="Line" Binding="{Binding LineName}" IsReadOnly="True" />
+                                    <DataGridTextColumn Header="Machine" Binding="{Binding MachineName}" IsReadOnly="True" />
+                                    <DataGridTextColumn Header="Day" Binding="{Binding Day,StringFormat='dd-MM-yyyy'}" IsReadOnly="True" />
+                                    <DataGridTextColumn Header="DayPlan" IsReadOnly="True" Binding="{Binding DayPlan, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged,StringFormat='HH:mm', TargetNullValue=''}" />
+                                    <DataGridTextColumn Header="Target Product" IsReadOnly="True" Binding="{Binding TargetProduct, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged, TargetNullValue='0'}" />
+                                    <DataGridTextColumn Header="Cycle Time" Binding="{Binding CycleTime, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged, TargetNullValue='0'}" />
+                                    <DataGridTextColumn Header="Start Shift 1" Binding="{Binding StartShift_1, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged, TargetNullValue=''}" />
+                                    <DataGridTextColumn Header="End Shift 1" Binding="{Binding EndShift_1, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged, TargetNullValue=''}" />
+                                    <!--<DataGridTextColumn Header="Exceed Time 1" Binding="{Binding ExceedTime_1, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged, TargetNullValue=''}" />-->
+                                    <DataGridTextColumn Header="Start Exceed 1" Binding="{Binding StartExceedTime_1, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged, TargetNullValue=''}" />
+                                    <DataGridTextColumn Header="End Exceed 1" Binding="{Binding EndExceedTime_1, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged, TargetNullValue=''}" />
+                                    <DataGridTextColumn Header="Start Exceed OT 1" Binding="{Binding StartExceedTime_OT1, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged, TargetNullValue=''}" />
+                                    <DataGridTextColumn Header="End Exceed OT 1" Binding="{Binding EndExceedTime_OT1, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged, TargetNullValue=''}" />
+                                    <DataGridTextColumn Header="Start Shift 2" Binding="{Binding StartShift_2, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged, TargetNullValue=''}" />
+                                    <DataGridTextColumn Header="End Shift 2" Binding="{Binding EndShift_2, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged, TargetNullValue=''}" />
+                                    <!--<DataGridTextColumn Header="Exceed Time 2" Binding="{Binding ExceedTime_2, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged, TargetNullValue=''}" />-->
+                                    <DataGridTextColumn Header="Start Exceed 2" Binding="{Binding StartExceedTime_2, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged, TargetNullValue=''}" />
+                                    <DataGridTextColumn Header="End Exceed 2" Binding="{Binding EndExceedTime_2, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged, TargetNullValue=''}" />
+                                    <DataGridTextColumn Header="Start Exceed OT 2" Binding="{Binding StartExceedTime_OT2, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged, TargetNullValue=''}" />
+                                    <DataGridTextColumn Header="End Exceed OT 2" Binding="{Binding EndExceedTime_OT2, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged, TargetNullValue=''}" />
+                                </DataGrid.Columns>
+                            </DataGrid>
+                        </Grid>
+                    </materialDesign:Card>
+                </TabItem>
+                <!--<TabItem  Height="30" Width="100" Header="Product (Days)">
+                    <materialDesign:Card UniformCornerRadius="10" Margin="5">
+                        <Grid>
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="45"/>
+                                <RowDefinition Height="45"/>
+                                <RowDefinition/>
+                            </Grid.RowDefinitions>
+                            <StackPanel Grid.Row="0" Orientation="Horizontal">
+                                <StackPanel Orientation="Horizontal">
+                                    <TextBlock Text="LINE:" FontSize="13" Foreground="{DynamicResource SecondaryTextColor}" FontWeight="Bold"
+VerticalAlignment="Bottom" HorizontalAlignment="Left" Margin="10 0 10 0"/>
+                                    <ComboBox
+                                            ItemsSource="{Binding Lines}"
+                                            DisplayMemberPath="LineName"
+                                            SelectedItem="{Binding SelectedLine, Mode=TwoWay}"
+                                            Width="100"
+                                            Margin="0" 
+                                        HorizontalContentAlignment="Center"
+                                    FontSize="15"/>
+                                </StackPanel>
+                                <StackPanel Orientation="Horizontal">
+                                    <TextBlock Text="MACHINE:" FontSize="13" Foreground="{DynamicResource SecondaryTextColor}" FontWeight="Bold"
+VerticalAlignment="Bottom" HorizontalAlignment="Left" Margin="10 0 10 0"/>
+                                    <ComboBox
+                                            ItemsSource="{Binding Machines}"
+                                            DisplayMemberPath="MachineName"
+                                            SelectedItem="{Binding SelectedMachine, Mode=TwoWay}"
+                                            Width="150"     HorizontalContentAlignment="Center"
+                                            FontSize="15"/>
+                                </StackPanel>
+                            </StackPanel>
+                            <StackPanel Orientation="Horizontal" Grid.Row="1">
+                                -->
+                <!--<StackPanel Orientation="Horizontal">
+                                    <TextBlock Text="Line: " FontSize="17" Foreground="{DynamicResource SecondaryTextColor}" FontWeight="Normal"
+VerticalAlignment="Center" HorizontalAlignment="Left" Margin="15 0 0 0"/>
+                                    <ComboBox ItemsSource="{Binding Lines}"
+                                                  DisplayMemberPath="LineName"
+                                                  SelectedItem="{Binding SelectedLine, Mode=TwoWay}"
+                                                  Width="100"
+                                                  Margin="0,0,0,10" />
+                                </StackPanel>
+
+                                -->
+                <!--<StackPanel Orientation="Horizontal">
+                                    <TextBlock Text="Machine: " FontSize="17" Foreground="{DynamicResource SecondaryTextColor}" FontWeight="Normal"
+VerticalAlignment="Center" HorizontalAlignment="Left" Margin="15 0 0 0"/>
+                                    <ComboBox
+        ItemsSource="{Binding Machines}"
+        DisplayMemberPath="MachineName"
+        SelectedItem="{Binding SelectedMachine, Mode=TwoWay}"
+        Width="130" />
+                                </StackPanel>-->
+                <!--
+
+                                <StackPanel Orientation="Horizontal">
+                                    <TextBlock Text="Day: " FontSize="17" Foreground="{DynamicResource SecondaryTextColor}" FontWeight="Normal"
+VerticalAlignment="Center" HorizontalAlignment="Left" Margin="15 0 0 0"/>
+                                    <DatePicker SelectedDate="{Binding selectedDate}" Margin="2 2 2 3"
+        Width="130" FontSize="15"
+        materialDesign:TextFieldAssist.HasClearButton="True"
+        Style="{StaticResource MaterialDesignFloatingHintDatePicker}" />
+                                </StackPanel>-->
+
+
+                <!--<StackPanel Orientation="Horizontal" >
+                                    <TextBlock Text="Day Plan (Hours): " FontSize="17" Foreground="{DynamicResource SecondaryTextColor}" FontWeight="Normal"
+VerticalAlignment="Center" HorizontalAlignment="Left" Margin="15 0 0 0" Width="135"/>
+                                    <TextBox Text="{Binding DayPlan, Mode=TwoWay}" MinWidth="130" 
+                             VerticalContentAlignment="Center" FontSize="17" Margin="2 2 2 3">
+                                        <i:Interaction.Triggers>
+                                            <i:EventTrigger EventName="PreviewTextInput">
+                                                <ctls:EventArgsCommandAction Command="{Binding PreviewTextCommand}"/>
+                                            </i:EventTrigger>
+                                        </i:Interaction.Triggers>
+                                    </TextBox>
+                                </StackPanel>-->
+                <!--
+                                <TextBlock Text="DAY:" FontSize="13" Foreground="{DynamicResource SecondaryTextColor}" FontWeight="Bold"
+VerticalAlignment="Bottom" HorizontalAlignment="Left" Margin="10 0 10 0"/>
+                                <DatePicker SelectedDate="{Binding selectedDate}" Margin="2 2 2 3"
+Width="130" FontSize="15"
+materialDesign:TextFieldAssist.HasClearButton="True"
+Style="{StaticResource MaterialDesignFloatingHintDatePicker}" />
+                                <Button x:Name="btnApplyDayProduct" Width="80" Style="{DynamicResource ButtonsDefaultStyle}" Margin="10 0 10 0" Height="35">
+                                    <ctls:ButtonDefault IndicatorBrush="{DynamicResource PrimaryBlueColor}" Text="Find" VerticalAlignment="Center" Command="{Binding FindDayProductCommand}"/>
+                                </Button>
+                                <Button x:Name="btnUpdateProduct" Width="100" Style="{DynamicResource ButtonsDefaultStyle}" Margin="10 0 0 0" Height="35">
+                                    <ctls:ButtonDefault IndicatorBrush="{DynamicResource PrimaryBlueColor}" Text="Update Plan" VerticalAlignment="Center" Command="{Binding UpdateDayProductCommand}"/>
+                                </Button>
+                            </StackPanel>
+                            <DataGrid Grid.Row="2" 
+          ItemsSource="{Binding DayProduct}" 
+          AutoGenerateColumns="False" 
+          CanUserAddRows="False"
+          Margin="5">
+                                <DataGrid.Columns>
+                                    <DataGridTextColumn Header="Line" Binding="{Binding LineName}" IsReadOnly="True" />
+                                    <DataGridTextColumn Header="Machine" Binding="{Binding MachineName}" IsReadOnly="True" />
+                                    <DataGridTextColumn Header="Day" Binding="{Binding Day,StringFormat='dd-MM-yyyy'}" IsReadOnly="True" />
+                                    <DataGridTextColumn Header="Total Product Target" Binding="{Binding TotalProduct_Target, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged, TargetNullValue=''}" />
+                                    <DataGridTextColumn Header="Total Product Actual" Binding="{Binding TotalProduct_Actual, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged, TargetNullValue='0'}" />
+                                    <DataGridTextColumn Header="Total Product OK" Binding="{Binding TotalProduct_OK, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged, TargetNullValue=''}" />
+                                    <DataGridTextColumn Header="Total Product NG" Binding="{Binding TotalProduct_NG, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged, TargetNullValue=''}" />
+                                    <DataGridTextColumn Header="Product Shift 1 Target" Binding="{Binding ProductShift1_Target, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged, TargetNullValue=''}" />
+                                    <DataGridTextColumn Header="Product Shift 1 Actual" Binding="{Binding ProductShift1_Actual, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged, TargetNullValue=''}" />
+                                    <DataGridTextColumn Header="Product Shift 1 OK" Binding="{Binding ProductShift1_OK, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged, TargetNullValue=''}" />
+                                    <DataGridTextColumn Header="Product Shift 1 NG" Binding="{Binding ProductShift1_NG, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged, TargetNullValue=''}" />
+                                    <DataGridTextColumn Header="Product Shift 2 Target" Binding="{Binding ProductShift2_Target, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged, TargetNullValue=''}" />
+                                    <DataGridTextColumn Header="Product Shift 2 Actual" Binding="{Binding ProductShift2_Actual, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged, TargetNullValue=''}" />
+                                    <DataGridTextColumn Header="Product Shift 2 OK" Binding="{Binding ProductShift2_OK, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged, TargetNullValue=''}" />
+                                    <DataGridTextColumn Header="Product Shift 2 NG" Binding="{Binding ProductShift2_NG, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged, TargetNullValue=''}" />
+                                    <DataGridTextColumn Header="Product Shift 3 Target" Binding="{Binding ProductShift3_Target, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged, TargetNullValue=''}" />
+                                    <DataGridTextColumn Header="Product Shift 3 Actual" Binding="{Binding ProductShift3_Actual, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged, TargetNullValue=''}" />
+                                    <DataGridTextColumn Header="Product Shift 3 OK" Binding="{Binding ProductShift3_OK, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged, TargetNullValue=''}" />
+                                    <DataGridTextColumn Header="Product Shift 3 NG" Binding="{Binding ProductShift3_NG, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged, TargetNullValue=''}" />
+                                </DataGrid.Columns>
+                            </DataGrid>
+                            -->
+                <!--<DataGrid Grid.Row="2" 
+                                    ItemsSource="{Binding DayPlans}" 
+                                    AutoGenerateColumns="False" 
+                                    CanUserAddRows="False"
+                                    Margin="5">
+                                <DataGrid.Columns>
+                                    <DataGridTextColumn Header="Line" Binding="{Binding LineName}" IsReadOnly="True" />
+                                    <DataGridTextColumn Header="Machine" Binding="{Binding MachineName}" IsReadOnly="True" />
+                                    <DataGridTextColumn Header="Day" Binding="{Binding Day}" IsReadOnly="True" />
+                                    <DataGridTextColumn Header="DayPlan" Binding="{Binding DayPlan, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}" />
+                                    <DataGridTextColumn Header="Start Shift 1" Binding="{Binding StartShift_1, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}" />
+                                    <DataGridTemplateColumn Header="Start Shift 1">
+                                        <DataGridTemplateColumn.CellEditingTemplate>
+                                            <DataTemplate>
+                                                <TextBox Text="{Binding StartShift_1, StringFormat='HH:mm', UpdateSourceTrigger=PropertyChanged}" />
+                                            </DataTemplate>
+                                        </DataGridTemplateColumn.CellEditingTemplate>
+                                    </DataGridTemplateColumn>
+                                    <DataGridTextColumn Header="End Shift 1" Binding="{Binding EndShift_1, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}" />
+                                    <DataGridTextColumn Header="Start Shift 2" Binding="{Binding StartShift_2, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}" />
+                                    <DataGridTextColumn Header="End Shift 2" Binding="{Binding EndShift_2, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}" />
+                                </DataGrid.Columns>
+                            </DataGrid>-->
+                <!--
+                        </Grid>
+                    </materialDesign:Card>
+                </TabItem>
+                <TabItem  Height="30" Width="100" Header="Product (Month)">
+                    <materialDesign:Card UniformCornerRadius="10" Margin="5">
+                        <Grid>
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="45"/>
+                                <RowDefinition Height="45"/>
+                                <RowDefinition/>
+                            </Grid.RowDefinitions>
+                            <StackPanel Grid.Row="0" Orientation="Horizontal">
+                                <StackPanel Orientation="Horizontal">
+                                    <TextBlock Text="LINE:" FontSize="13" Foreground="{DynamicResource SecondaryTextColor}" FontWeight="Bold"
+VerticalAlignment="Bottom" HorizontalAlignment="Left" Margin="10 0 10 0"/>
+                                    <ComboBox
+                                            ItemsSource="{Binding Lines}"
+                                            DisplayMemberPath="LineName"
+                                            SelectedItem="{Binding SelectedLine, Mode=TwoWay}"
+                                            Width="100"
+                                            Margin="0" 
+                                        HorizontalContentAlignment="Center"
+                                    FontSize="15"/>
+                                </StackPanel>
+                                <StackPanel Orientation="Horizontal">
+                                    <TextBlock Text="MACHINE:" FontSize="13" Foreground="{DynamicResource SecondaryTextColor}" FontWeight="Bold"
+VerticalAlignment="Bottom" HorizontalAlignment="Left" Margin="10 0 10 0"/>
+                                    <ComboBox
+                                            ItemsSource="{Binding Machines}"
+                                            DisplayMemberPath="MachineName"
+                                            SelectedItem="{Binding SelectedMachine, Mode=TwoWay}"
+                                            Width="150"     HorizontalContentAlignment="Center"
+                                            FontSize="15"/>
+                                </StackPanel>
+                            </StackPanel>
+                            <StackPanel Grid.Row="1" Orientation="Horizontal" Margin="0 0 0 5">
+
+                                <TextBlock Text="MONTH:" FontSize="13" Foreground="{DynamicResource SecondaryTextColor}" FontWeight="Bold"
+                    VerticalAlignment="Bottom" HorizontalAlignment="Left" Margin="10 0 10 0"/>
+                                -->
+                <!--<DatePicker
+                Width="140" FontSize="15"
+                Foreground="{DynamicResource SecondaryTextColor}"/>-->
+                <!--
+                                <ComboBox Width="100" 
+                      ItemsSource="{Binding Months}" 
+                      SelectedItem="{Binding SelectedMonth, Mode=TwoWay}"
+                      HorizontalContentAlignment="Center"
+                      FontSize="15"></ComboBox>
+                                <TextBlock Text="YEAR:" FontSize="13" Foreground="{DynamicResource SecondaryTextColor}" FontWeight="Bold"
+VerticalAlignment="Bottom" HorizontalAlignment="Left" Margin="10 0 10 0"/>
+                                -->
+                <!--<DatePicker
+                Width="140" FontSize="15" Foreground="{DynamicResource SecondaryTextColor}"/>-->
+                <!--
+                                <ComboBox Width="100" 
+                      ItemsSource="{Binding Years}" 
+                      SelectedItem="{Binding SelectedYear, Mode=TwoWay}"
+                      HorizontalContentAlignment="Center"
+                      FontSize="15"></ComboBox>
+
+                                <Button x:Name="btnProductApplyMonth" Width="80" Style="{DynamicResource ButtonsDefaultStyle}" Margin="10 0 0 0" Height="35">
+                                    <ctls:ButtonDefault IndicatorBrush="{DynamicResource PrimaryBlueColor}" Text="Find" VerticalAlignment="Center" Command="{Binding FindMonthProductCommand}"/>
+                                </Button>
+                                <Button x:Name="btnProductExportMonth" Width="100" Style="{DynamicResource ButtonsDefaultStyle}" Margin=" 20 0 0 0" Height="35">
+                                    <ctls:ButtonDefault IndicatorBrush="{DynamicResource PrimaryBlueColor}" Text="Update Plan" VerticalAlignment="Center" Command="{Binding UpdateMonthProductCommand}"/>
+                                </Button>
+                            </StackPanel>
+
+                            -->
+                <!--<DataGrid Grid.Row="2" 
+                                      ItemsSource="{Binding MonthlyPlans}" 
+                                      AutoGenerateColumns="False" 
+                                      CanUserAddRows="False"
+                                      Margin="5">
+                                <DataGrid.Columns>
+                                    <DataGridTextColumn Header="Line" Binding="{Binding LineName}" IsReadOnly="True" />
+                                    <DataGridTextColumn Header="Machine" Binding="{Binding MachineName}" IsReadOnly="True" />
+                                    <DataGridTextColumn Header="Day" Binding="{Binding Day,StringFormat='dd-MM-yyyy'}" IsReadOnly="True" />
+                                    <DataGridTextColumn Header="DayPlan" Binding="{Binding DayPlan, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged,StringFormat='HH:mm', TargetNullValue=''}" />
+
+                                    <DataGridTextColumn Header="Start Shift 1" Binding="{Binding StartShift_1, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged, TargetNullValue=''}" />
+                                    <DataGridTextColumn Header="End Shift 1" Binding="{Binding EndShift_1, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged, TargetNullValue=''}" />
+                                    <DataGridTextColumn Header="Start Shift 2" Binding="{Binding StartShift_2, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged, TargetNullValue=''}" />
+                                    <DataGridTextColumn Header="End Shift 2" Binding="{Binding EndShift_2, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged, TargetNullValue=''}" />
+                                    <DataGridTextColumn Header="Start Shift 3" Binding="{Binding StartShift_3, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged, TargetNullValue=''}" />
+                                    <DataGridTextColumn Header="End Shift 3" Binding="{Binding EndShift_3, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged, TargetNullValue=''}" />
+                                </DataGrid.Columns>
+                            </DataGrid>-->
+                <!--
+                            <DataGrid Grid.Row="2" 
+                                      ItemsSource="{Binding MonthProduct}" 
+                                      AutoGenerateColumns="False" 
+                                      CanUserAddRows="False"
+                                      Margin="5">
+                                <DataGrid.Columns>
+                                    <DataGridTextColumn Header="Line" Binding="{Binding LineName}" IsReadOnly="True" />
+                                    <DataGridTextColumn Header="Machine" Binding="{Binding MachineName}" IsReadOnly="True" />
+                                    <DataGridTextColumn Header="Day" Binding="{Binding Day,StringFormat='dd-MM-yyyy'}" IsReadOnly="True" />
+                                    <DataGridTextColumn Header="Total Product Target" Binding="{Binding TotalProduct_Target, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged, TargetNullValue=''}" />
+                                    <DataGridTextColumn Header="Total Product Actual" Binding="{Binding TotalProduct_Actual, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged, TargetNullValue='0'}" />
+                                    <DataGridTextColumn Header="Total Product OK" Binding="{Binding TotalProduct_OK, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged, TargetNullValue=''}" />
+                                    <DataGridTextColumn Header="Total Product NG" Binding="{Binding TotalProduct_NG, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged, TargetNullValue=''}" />
+                                    <DataGridTextColumn Header="Product Shift 1 Target" Binding="{Binding ProductShift1_Target, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged, TargetNullValue=''}" />
+                                    <DataGridTextColumn Header="Product Shift 1 Actual" Binding="{Binding ProductShift1_Actual, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged, TargetNullValue=''}" />
+                                    <DataGridTextColumn Header="Product Shift 1 OK" Binding="{Binding ProductShift1_OK, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged, TargetNullValue=''}" />
+                                    <DataGridTextColumn Header="Product Shift 1 NG" Binding="{Binding ProductShift1_NG, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged, TargetNullValue=''}" />
+                                    <DataGridTextColumn Header="Product Shift 2 Target" Binding="{Binding ProductShift2_Target, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged, TargetNullValue=''}" />
+                                    <DataGridTextColumn Header="Product Shift 2 Actual" Binding="{Binding ProductShift2_Actual, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged, TargetNullValue=''}" />
+                                    <DataGridTextColumn Header="Product Shift 2 OK" Binding="{Binding ProductShift2_OK, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged, TargetNullValue=''}" />
+                                    <DataGridTextColumn Header="Product Shift 2 NG" Binding="{Binding ProductShift2_NG, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged, TargetNullValue=''}" />
+                                    <DataGridTextColumn Header="Product Shift 3 Target" Binding="{Binding ProductShift3_Target, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged, TargetNullValue=''}" />
+                                    <DataGridTextColumn Header="Product Shift 3 Actual" Binding="{Binding ProductShift3_Actual, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged, TargetNullValue=''}" />
+                                    <DataGridTextColumn Header="Product Shift 3 OK" Binding="{Binding ProductShift3_OK, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged, TargetNullValue=''}" />
+                                    <DataGridTextColumn Header="Product Shift 3 NG" Binding="{Binding ProductShift3_NG, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged, TargetNullValue=''}" />
+                                </DataGrid.Columns>
+                            </DataGrid>
+                        </Grid>
+                    </materialDesign:Card>
+                </TabItem>-->
+            </TabControl>
+        </Grid>
+    </Border>
+</Window>

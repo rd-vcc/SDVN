@@ -1,0 +1,60 @@
+﻿<Window x:Class="SDVN.View.LoginDbWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:SDVN.View"
+        mc:Ignorable="d"
+        WindowStyle="SingleBorderWindow"
+        xmlns:materialDesign="http://materialdesigninxaml.net/winfx/xaml/themes"
+        xmlns:i="http://schemas.microsoft.com/expression/2010/interactivity"
+        xmlns:ctls="clr-namespace:SDVN.Controls"
+        Background="{DynamicResource PrimaryBackgroundColor}"
+        xmlns:uc="clr-namespace:SDVN.View"
+        Title="Login" Height="250" Width="300"
+        Name="LoginDBWindow"
+        AllowsTransparency="False"
+        DataContext="{StaticResource loginVM}"
+        WindowStartupLocation="CenterScreen">
+    <i:Interaction.Triggers>
+        <i:EventTrigger EventName="Loaded">
+            <i:InvokeCommandAction Command="{Binding LoadedWindowCommand}" 
+                           CommandParameter="{Binding ElementName=LoginDBWindow}"/>
+        </i:EventTrigger>
+    </i:Interaction.Triggers>
+    <!--<Border BorderBrush="White" BorderThickness="2" Background="{DynamicResource PrimaryBackgroundColor}"
+        CornerRadius="8">-->
+        <Grid>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="35"/>
+                <RowDefinition/>
+            </Grid.RowDefinitions>
+            <!--<uc:ControlBarDesign Tag="{Binding Title, ElementName=LoginDBWindow}"></uc:ControlBarDesign>-->
+            <StackPanel Grid.Row="1" Orientation="Vertical" VerticalAlignment="Top" Margin="0 20 0 0">
+                <TextBlock Text="Please enter password" FontSize="15" Foreground="{DynamicResource SecondaryTextColor}" FontWeight="Bold"
+VerticalAlignment="Bottom" HorizontalAlignment="Center" Margin="0 0 0 30"/>
+                <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
+                    <TextBlock Text="Password:" FontSize="13" Foreground="{DynamicResource SecondaryTextColor}" FontWeight="Bold"
+        VerticalAlignment="Bottom" HorizontalAlignment="Left" Margin="5 0 10 0"/>
+                <PasswordBox Width="150" x:Name="PasswordInput" KeyDown="PasswordInput_KeyDown">
+                </PasswordBox>
+                
+                </StackPanel>
+            <TextBlock Text="{Binding notification}" Foreground="Red" Width="120">
+
+            </TextBlock>
+            <Button VerticalAlignment="Bottom" 
+                    Content="LOGIN" Width="80" 
+                    Background="#0046A9" 
+                    Margin="0 20 0 0"
+                    IsEnabled="True"
+                    Command="{Binding ConnectDBCommand}"
+                    CommandParameter="{Binding ElementName=PasswordInput}"
+                    >
+                
+            </Button>
+        </StackPanel>
+            
+        </Grid>
+    <!--</Border>-->
+</Window>

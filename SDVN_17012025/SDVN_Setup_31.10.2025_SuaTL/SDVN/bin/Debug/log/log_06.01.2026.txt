@@ -1,0 +1,3 @@
+13:30:37 : PLC disconnect
+13:34:04 : PLC disconnect
+13:37:35 : PLC disconnect

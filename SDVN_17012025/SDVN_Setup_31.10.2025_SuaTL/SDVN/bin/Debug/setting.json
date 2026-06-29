@@ -1,0 +1,7 @@
+[
+  "10.73.132.104",
+  "8081",
+  "255.255.255.0",
+  "10.73.132.254",
+  "server=127.0.0.1;port=3306;database=sdvn;uid=root;password=1234;SslMode=None;"
+]

@@ -1,0 +1,283 @@
+﻿<UserControl x:Class="SDVN.View.Trouble.Trouble_List"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:SDVN.View.Trouble"
+             mc:Ignorable="d" 
+             xmlns:converter="clr-namespace:SDVN.Converter"
+             xmlns:ctls="clr-namespace:SDVN.Controls"
+             xmlns:i="http://schemas.microsoft.com/expression/2010/interactivity"
+             xmlns:materialDesign="http://materialdesigninxaml.net/winfx/xaml/themes"
+             xmlns:lvc="clr-namespace:LiveCharts.Wpf;assembly=LiveCharts.Wpf"     
+             Name="TroubleListWindow" DataContext="{StaticResource TroubleListVM}">
+    <UserControl.Resources>
+        <converter:PieChartConverter x:Key="PieChartConvert"/>
+    </UserControl.Resources>
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="25"/>
+            <RowDefinition/>
+        </Grid.RowDefinitions>
+        <TextBlock Text="TROUBLE LIST" FontSize="18" Foreground="{DynamicResource SecondaryTextColor}" FontWeight="Bold"
+VerticalAlignment="Center" HorizontalAlignment="Left" Margin="5 0 0 0"/>
+        <TabControl Grid.Row="2"  Background="{x:Null}">
+            <TabItem Header="Day" Height="30" Width="100">
+                <materialDesign:Card UniformCornerRadius="10" Margin="5">
+                    <Grid>
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="45"/>
+                            <RowDefinition Height="45"/>
+                            <RowDefinition/>
+                        </Grid.RowDefinitions>
+                        <StackPanel Grid.Row="0" Orientation="Horizontal">
+                            <StackPanel Orientation="Horizontal">
+                                <TextBlock Text="LINE:" FontSize="13" Foreground="{DynamicResource SecondaryTextColor}" FontWeight="Bold"
+VerticalAlignment="Bottom" HorizontalAlignment="Left" Margin="10 0 10 0"/>
+                                <ComboBox
+                                            ItemsSource="{Binding Lines}"
+                                            DisplayMemberPath="LineName"
+                                            SelectedItem="{Binding SelectedLine, Mode=TwoWay}"
+                                            Width="100"
+                                            Margin="0" 
+                                        HorizontalContentAlignment="Center"
+                                    FontSize="15"/>
+                            </StackPanel>
+                            <StackPanel Orientation="Horizontal">
+                                <TextBlock Text="MACHINE:" FontSize="13" Foreground="{DynamicResource SecondaryTextColor}" FontWeight="Bold"
+VerticalAlignment="Bottom" HorizontalAlignment="Left" Margin="10 0 10 0"/>
+                                <ComboBox
+                                            ItemsSource="{Binding Machines}"
+                                            DisplayMemberPath="MachineName"
+                                            SelectedItem="{Binding SelectedMachine, Mode=TwoWay}"
+                                            Width="150"     HorizontalContentAlignment="Center"
+                                            FontSize="15"/>
+                            </StackPanel>
+                        </StackPanel>
+                        <StackPanel Orientation="Horizontal" Grid.Row="1">
+                            <TextBlock Text="DAY:" FontSize="13" Foreground="{DynamicResource SecondaryTextColor}" FontWeight="Bold"
+VerticalAlignment="Bottom" HorizontalAlignment="Left" Margin="10 0 10 0"/>
+                            <DatePicker SelectedDate="{Binding selectedDate}" Margin="2 2 2 3"
+Width="130" FontSize="15"
+materialDesign:TextFieldAssist.HasClearButton="True"
+Style="{StaticResource MaterialDesignFloatingHintDatePicker}" />
+                            <Button x:Name="btnApplyDay" Width="80" Style="{DynamicResource ButtonsDefaultStyle}" Margin="10 0 10 0" Height="35">
+                                <ctls:ButtonDefault IndicatorBrush="{DynamicResource PrimaryBlueColor}" Text="Find" VerticalAlignment="Center" Command="{Binding FindDayCommand}"/>
+                            </Button>
+                            <Button x:Name="btnExcelDay" Width="100" Style="{DynamicResource ButtonsDefaultStyle}" Margin="10 0 10 0" Height="35">
+                                <ctls:ButtonDefault IndicatorBrush="{DynamicResource PrimaryBlueColor}" Text="Export Excel" VerticalAlignment="Center" Command="{Binding ExcelDayCommand}"/>
+                            </Button>
+                            <!--<Button x:Name="btnUpdatePlan" Width="100" Style="{DynamicResource ButtonsDefaultStyle}" Margin="10 0 0 0" Height="35">
+                            <ctls:ButtonDefault IndicatorBrush="{DynamicResource PrimaryBlueColor}" Text="Update Plan" VerticalAlignment="Center" Command="{Binding UpdateDayPlanCommand}"/>
+                        </Button>
+                        <Button x:Name="btnReCalculateDay" Width="100" Style="{DynamicResource ButtonsDefaultStyle}" Margin=" 20 0 0 0" Height="35">
+                            <ctls:ButtonDefault IndicatorBrush="{DynamicResource PrimaryBlueColor}" Text="Update Chart" VerticalAlignment="Center" Command="{Binding UpdateChartDayCommand}"/>
+                        </Button>-->
+                        </StackPanel>
+                        <!--<DataGrid Grid.Row="2"
+          AutoGenerateColumns="False"
+          IsReadOnly="True"
+          Margin="5"
+          Foreground="Black"
+            ItemsSource="{Binding ListAlarm}">
+                        <DataGrid.ColumnHeaderStyle>
+                            <Style TargetType="DataGridColumnHeader">
+                                <Setter Property="Foreground"  Value="Black" />
+                            </Style>
+                        </DataGrid.ColumnHeaderStyle>
+                        <DataGrid.Columns>
+                            <DataGridTextColumn Header="No" Binding="{Binding No}"/>
+                            <DataGridTextColumn Header="Occ./Recovery DateTime" Binding="{Binding RecoveryTime}" Width="2*"/>
+                            <DataGridTextColumn Header="Alarm No" Binding="{Binding AlarmNo}"/>
+                            <DataGridTextColumn Header="Count" Binding="{Binding Count}"/>
+                            <DataGridTextColumn Header="Product No" Binding="{Binding ProductNo}"/>
+                            <DataGridTextColumn Header="ON/OFF" Binding="{Binding ONOFF}"/>
+                            <DataGridTextColumn Header="Message" Binding="{Binding Message}" Width="3*"/>
+                            <DataGridTextColumn Header="Analysis Report" Binding="{Binding RecovryTime}"/>
+                        </DataGrid.Columns>
+                    </DataGrid>-->
+                        <DataGrid Grid.Row="2" 
+                                  ItemsSource="{Binding ListAlarmDays}" 
+                                  IsReadOnly="True"
+                                  AutoGenerateColumns="False" 
+                                  CanUserAddRows="False"
+                                  Margin="5">
+                            <DataGrid.Columns>
+                                <DataGridTextColumn Header="Machine Name" Binding="{Binding MachineName}"/>
+                                <DataGridTextColumn Header="Start Time" Binding="{Binding StartTime}"/>
+                                <DataGridTextColumn Header="End Time" Binding="{Binding EndTime}"/>
+                                <DataGridTextColumn Header="Alarm No" Binding="{Binding AlarmNo}"/>
+                                <DataGridTextColumn Header="Count" Binding="{Binding Count}"/>
+                                <DataGridTextColumn Header="Message" Binding="{Binding Message}"/>
+                                <DataGridTextColumn Header="Recovery Time" Binding="{Binding RecoveryTime, Converter={StaticResource PieChartConvert}, ConverterParameter=time}"/>
+                            </DataGrid.Columns>
+                        </DataGrid>
+                    </Grid>
+                </materialDesign:Card>
+            </TabItem>
+            <TabItem Header="Month" IsSelected="True"  Height="30" Width="100">
+                <materialDesign:Card Grid.Row="2" Grid.Column="0" Margin="5"
+                                     UniformCornerRadius="10">
+                    <Grid>
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="45"/>
+                            <RowDefinition Height="45"/>
+                            <RowDefinition/>
+                        </Grid.RowDefinitions>
+                        <StackPanel Grid.Row="0" Orientation="Horizontal">
+                            <StackPanel Orientation="Horizontal">
+                                <TextBlock Text="LINE:" FontSize="13" Foreground="{DynamicResource SecondaryTextColor}" FontWeight="Bold"
+VerticalAlignment="Bottom" HorizontalAlignment="Left" Margin="10 0 10 0"/>
+                                <ComboBox
+                                            ItemsSource="{Binding Lines}"
+                                            DisplayMemberPath="LineName"
+                                            SelectedItem="{Binding SelectedLine, Mode=TwoWay}"
+                                            Width="100"
+                                            Margin="0" 
+                                        HorizontalContentAlignment="Center"
+                                    FontSize="15"/>
+                            </StackPanel>
+                            <StackPanel Orientation="Horizontal">
+                                <TextBlock Text="MACHINE:" FontSize="13" Foreground="{DynamicResource SecondaryTextColor}" FontWeight="Bold"
+VerticalAlignment="Bottom" HorizontalAlignment="Left" Margin="10 0 10 0"/>
+                                <ComboBox
+                                            ItemsSource="{Binding Machines}"
+                                            DisplayMemberPath="MachineName"
+                                            SelectedItem="{Binding SelectedMachine, Mode=TwoWay}"
+                                            Width="150"     HorizontalContentAlignment="Center"
+                                            FontSize="15"/>
+                            </StackPanel>
+                        </StackPanel>
+                        <StackPanel Grid.Row="1" Orientation="Horizontal" Margin="0 0 0 5">
+
+                            <TextBlock Text="MONTH:" FontSize="13" Foreground="{DynamicResource SecondaryTextColor}" FontWeight="Bold"
+                    VerticalAlignment="Bottom" HorizontalAlignment="Left" Margin="10 0 10 0"/>
+                            <!--<DatePicker
+                Width="140" FontSize="15"
+                Foreground="{DynamicResource SecondaryTextColor}"/>-->
+                            <ComboBox Width="100" 
+                      ItemsSource="{Binding Months}" 
+                      SelectedItem="{Binding SelectedMonth, Mode=TwoWay}"
+                      HorizontalContentAlignment="Center"
+                      FontSize="15"></ComboBox>
+                            <TextBlock Text="YEAR:" FontSize="13" Foreground="{DynamicResource SecondaryTextColor}" FontWeight="Bold"
+VerticalAlignment="Bottom" HorizontalAlignment="Left" Margin="10 0 10 0"/>
+                            <!--<DatePicker
+                Width="140" FontSize="15" Foreground="{DynamicResource SecondaryTextColor}"/>-->
+                            <ComboBox Width="100" 
+                      ItemsSource="{Binding Years}" 
+                      SelectedItem="{Binding SelectedYear, Mode=TwoWay}"
+                      HorizontalContentAlignment="Center"
+                      FontSize="15"></ComboBox>
+
+                            <Button x:Name="btnApplyMonth" Width="80" Style="{DynamicResource ButtonsDefaultStyle}" Margin="10 0 0 0" Height="35">
+                                <ctls:ButtonDefault IndicatorBrush="{DynamicResource PrimaryBlueColor}" Text="Find" VerticalAlignment="Center" Command="{Binding FindMonthCommand}"/>
+                            </Button>
+                            <Button x:Name="btnExportExcel" Width="100" Style="{DynamicResource ButtonsDefaultStyle}" Margin="10 0 0 0" Height="35">
+                                <ctls:ButtonDefault IndicatorBrush="{DynamicResource PrimaryBlueColor}" Text="Export Excel" VerticalAlignment="Top" Command="{Binding ExcelMonthCommand}"/>
+                            </Button>
+                            <!--<Button x:Name="btnExportMonth" Width="100" Style="{DynamicResource ButtonsDefaultStyle}" Margin=" 20 0 0 0" Height="35">
+                                <ctls:ButtonDefault IndicatorBrush="{DynamicResource PrimaryBlueColor}" Text="Update Plan" VerticalAlignment="Center" Command="{Binding UpdatePlanMonthCommand}"/>
+                            </Button>
+                            <Button x:Name="btnReCalculate" Width="100" Style="{DynamicResource ButtonsDefaultStyle}" Margin=" 20 0 0 0" Height="35">
+                                <ctls:ButtonDefault IndicatorBrush="{DynamicResource PrimaryBlueColor}" Text="Update Chart" VerticalAlignment="Center" Command="{Binding UpdateChartMonthCommand}"/>
+                            </Button>-->
+                        </StackPanel>
+                        <DataGrid Grid.Row="2" 
+          ItemsSource="{Binding ListAlarmMonths}" 
+          IsReadOnly="True"
+          AutoGenerateColumns="False" 
+          CanUserAddRows="False"
+          Margin="5">
+                            <DataGrid.Columns>
+                                <DataGridTextColumn Header="Machine Name" Binding="{Binding MachineName}"/>
+                                <DataGridTextColumn Header="Start Time" Binding="{Binding StartTime}"/>
+                                <DataGridTextColumn Header="End Time" Binding="{Binding EndTime}"/>
+                                <DataGridTextColumn Header="Alarm No" Binding="{Binding AlarmNo}"/>
+                                <DataGridTextColumn Header="Count" Binding="{Binding Count}"/>
+                                <DataGridTextColumn Header="Message" Binding="{Binding Message}"/>
+                                <DataGridTextColumn Header="Recovery Time" Binding="{Binding RecoveryTime, Converter={StaticResource PieChartConvert}, ConverterParameter=time}"/>
+                            </DataGrid.Columns>
+                        </DataGrid>
+                    </Grid>
+                </materialDesign:Card>
+            </TabItem>
+            <TabItem Header="Year" IsSelected="True"  Height="30" Width="100">
+                <materialDesign:Card Grid.Row="2" Grid.Column="0" Margin="5"
+                     UniformCornerRadius="10">
+                    <Grid>
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="45"/>
+                            <RowDefinition Height="45"/>
+                            <RowDefinition/>
+                        </Grid.RowDefinitions>
+                        <StackPanel Grid.Row="0" Orientation="Horizontal">
+                            <StackPanel Orientation="Horizontal">
+                                <TextBlock Text="LINE:" FontSize="13" Foreground="{DynamicResource SecondaryTextColor}" FontWeight="Bold"
+VerticalAlignment="Bottom" HorizontalAlignment="Left" Margin="10 0 10 0"/>
+                                <ComboBox
+                                            ItemsSource="{Binding Lines}"
+                                            DisplayMemberPath="LineName"
+                                            SelectedItem="{Binding SelectedLine, Mode=TwoWay}"
+                                            Width="100"
+                                            Margin="0" 
+                                        HorizontalContentAlignment="Center"
+                                    FontSize="15"/>
+                            </StackPanel>
+                            <StackPanel Orientation="Horizontal">
+                                <TextBlock Text="MACHINE:" FontSize="13" Foreground="{DynamicResource SecondaryTextColor}" FontWeight="Bold"
+VerticalAlignment="Bottom" HorizontalAlignment="Left" Margin="10 0 10 0"/>
+                                <ComboBox
+                                            ItemsSource="{Binding Machines}"
+                                            DisplayMemberPath="MachineName"
+                                            SelectedItem="{Binding SelectedMachine, Mode=TwoWay}"
+                                            Width="150"     HorizontalContentAlignment="Center"
+                                            FontSize="15"/>
+                            </StackPanel>
+                        </StackPanel>
+                        <StackPanel Grid.Row="1" Orientation="Horizontal" Margin="0 0 0 5">
+                            <TextBlock Text="FROM:" FontSize="13" Foreground="{DynamicResource SecondaryTextColor}" FontWeight="Bold"
+VerticalAlignment="Bottom" HorizontalAlignment="Left" Margin="5 0 5 0"/>
+                            <ComboBox Width="100" 
+                                  ItemsSource="{Binding Years}" 
+                                  SelectedItem="{Binding SelectedYear, Mode=TwoWay}"
+                                  HorizontalContentAlignment="Center"
+                                  FontSize="15"></ComboBox>
+                            <TextBlock Text="TO:" FontSize="13" Foreground="{DynamicResource SecondaryTextColor}" FontWeight="Bold"
+VerticalAlignment="Bottom" HorizontalAlignment="Left" Margin="35 0 5 0"/>
+                            <ComboBox Width="100" 
+                                  ItemsSource="{Binding Years}" 
+                                  SelectedItem="{Binding SelectedYearEnd, Mode=TwoWay}"
+                                  HorizontalContentAlignment="Center"
+                                  FontSize="15"></ComboBox>
+
+                            <Button x:Name="btnApplyYear" Width="80" Style="{DynamicResource ButtonsDefaultStyle}" Margin="10 0 0 0" Height="35">
+                                <ctls:ButtonDefault IndicatorBrush="{DynamicResource PrimaryBlueColor}" Text="Find" VerticalAlignment="Center" Command="{Binding FindYearCommand}"/>
+                            </Button>
+                            <Button x:Name="btnExcelYear" Width="100" Style="{DynamicResource ButtonsDefaultStyle}" Margin="10 0 0 0" Height="35">
+                                <ctls:ButtonDefault IndicatorBrush="{DynamicResource PrimaryBlueColor}" Text="Export Excel" VerticalAlignment="Center" Command="{Binding ExcelYearCommand}"/>
+                            </Button>
+                        </StackPanel>
+                        <DataGrid Grid.Row="2" 
+ItemsSource="{Binding ListAlarmYears}" 
+IsReadOnly="True"
+AutoGenerateColumns="False" 
+CanUserAddRows="False"
+Margin="5">
+                            <DataGrid.Columns>
+                                <DataGridTextColumn Header="Machine Name" Binding="{Binding MachineName}"/>
+                                <DataGridTextColumn Header="Start Time" Binding="{Binding StartTime}"/>
+                                <DataGridTextColumn Header="End Time" Binding="{Binding EndTime}"/>
+                                <DataGridTextColumn Header="Alarm No" Binding="{Binding AlarmNo}"/>
+                                <DataGridTextColumn Header="Count" Binding="{Binding Count}"/>
+                                <DataGridTextColumn Header="Message" Binding="{Binding Message}"/>
+                                <DataGridTextColumn Header="Recovery Time" Binding="{Binding RecoveryTime, Converter={StaticResource PieChartConvert}, ConverterParameter=time}"/>
+                            </DataGrid.Columns>
+                        </DataGrid>
+                    </Grid>
+                </materialDesign:Card>
+            </TabItem>
+        </TabControl>
+        
+    </Grid>
+</UserControl>

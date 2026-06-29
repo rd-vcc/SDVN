@@ -1,0 +1,601 @@
+﻿<UserControl x:Class="SDVN.View.Trouble.MainTrouble"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:SDVN.View.Trouble"
+             mc:Ignorable="d" 
+             xmlns:converter="clr-namespace:SDVN.Converter"
+             xmlns:ctls="clr-namespace:SDVN.Controls"
+             xmlns:sys="clr-namespace:System;assembly=mscorlib"
+             xmlns:i="http://schemas.microsoft.com/expression/2010/interactivity"
+             xmlns:materialDesign="http://materialdesigninxaml.net/winfx/xaml/themes"
+             xmlns:lvc="clr-namespace:LiveCharts.Wpf;assembly=LiveCharts.Wpf"     
+             Name="MainTroubleWindow" DataContext="{StaticResource MainTroubleVM}">
+    <i:Interaction.Triggers>
+        <i:EventTrigger EventName="Loaded">
+            <i:InvokeCommandAction Command="{Binding LoadedWindowCommand}" 
+                   CommandParameter="{Binding ElementName=MainTroubleWindow}"/>
+        </i:EventTrigger>
+    </i:Interaction.Triggers>
+    <UserControl.Resources>
+        <converter:PieChartConverter x:Key="PieChartConvert"/>
+        <converter:IndexConverter x:Key="CountDatagrid"></converter:IndexConverter>
+        <converter:ParetoTitleConverter x:Key="ParetoTitleConverter"></converter:ParetoTitleConverter>
+        <converter:ParetoYAxisTitleConverter x:Key="ParetoYAxisTitleConverter"></converter:ParetoYAxisTitleConverter>
+        <converter:ChartPointToStringConverter x:Key="ChartPointToStringConverter"></converter:ChartPointToStringConverter>
+        <DataTemplate x:Key="WhiteDataLabelTemplate">
+            <TextBlock Text="{Binding LabelFormatter, Converter={StaticResource ChartPointToStringConverter}}"
+               Foreground="White"
+               FontSize="14"
+               FontWeight="Bold"/>
+        </DataTemplate>
+        <Style TargetType="TextBlock">
+            <Setter Property="Foreground" Value="Black"/>
+        </Style>
+    </UserControl.Resources>
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="25"/>
+            <RowDefinition/>
+        </Grid.RowDefinitions>
+        <TextBlock Text="TROUBLE ANALYSIS" FontSize="18" Foreground="{DynamicResource SecondaryTextColor}" FontWeight="Bold"
+VerticalAlignment="Center" HorizontalAlignment="Left" Margin="5 0 0 0"/>
+        <TabControl Grid.Row="2"  Background="{x:Null}">
+            <TabItem Header="Day" Height="30" Width="100">
+                
+                        <materialDesign:Card UniformCornerRadius="10" Margin="5">
+                            <Grid>
+                                <Grid.RowDefinitions>
+                                    <RowDefinition Height="45"/>
+                                    <RowDefinition Height="45"/>
+                                    <RowDefinition/>
+                                    <RowDefinition/>
+                                </Grid.RowDefinitions>
+                                <StackPanel Grid.Row="0" Orientation="Horizontal">
+                                    <StackPanel Orientation="Horizontal">
+                                        <TextBlock Text="LINE:" FontSize="13" Foreground="{DynamicResource SecondaryTextColor}" FontWeight="Bold"
+VerticalAlignment="Bottom" HorizontalAlignment="Left" Margin="10 0 10 0"/>
+                                        <ComboBox
+                                            ItemsSource="{Binding Lines}"
+                                            DisplayMemberPath="LineName"
+                                            SelectedItem="{Binding SelectedLine, Mode=TwoWay}"
+                                            Width="100"
+                                            Margin="0" 
+                                        HorizontalContentAlignment="Center"
+                                    FontSize="15"/>
+                                    </StackPanel>
+                                    <StackPanel Orientation="Horizontal">
+                                        <TextBlock Text="MACHINE:" FontSize="13" Foreground="{DynamicResource SecondaryTextColor}" FontWeight="Bold"
+VerticalAlignment="Bottom" HorizontalAlignment="Left" Margin="10 0 10 0"/>
+                                        <ComboBox
+                                            ItemsSource="{Binding Machines}"
+                                            DisplayMemberPath="MachineName"
+                                            SelectedItem="{Binding SelectedMachine, Mode=TwoWay}"
+                                            Width="150"     HorizontalContentAlignment="Center"
+                                            FontSize="15"/>
+                                    </StackPanel>
+                                </StackPanel>
+                                <StackPanel Orientation="Horizontal" Grid.Row="1">
+                                    <TextBlock Text="DAY:" FontSize="13" Foreground="{DynamicResource SecondaryTextColor}" FontWeight="Bold"
+VerticalAlignment="Bottom" HorizontalAlignment="Left" Margin="10 0 10 0"/>
+                                    <DatePicker SelectedDate="{Binding selectedDate}" Margin="2 2 2 3"
+Width="130" FontSize="15"
+materialDesign:TextFieldAssist.HasClearButton="True"
+Style="{StaticResource MaterialDesignFloatingHintDatePicker}" />
+                                    <TextBlock Text="DATA:" FontSize="13" Foreground="{DynamicResource SecondaryTextColor}" FontWeight="Bold"
+VerticalAlignment="Bottom" HorizontalAlignment="Left" Margin="10 0 10 0"/>
+                                    <ComboBox ItemsSource="{Binding MetricOptions}"
+                                              SelectedValue="{Binding SelectedMetric, Mode=TwoWay}"
+                                              DisplayMemberPath="Value"
+                                              SelectedValuePath="Key"
+                                                      Width="150"
+        Margin="0" 
+    HorizontalContentAlignment="Center"
+                                              FontSize="15"/>
+                                    <Button x:Name="btnApplyDay" Width="80" Style="{DynamicResource ButtonsDefaultStyle}" Margin="10 0 10 0" Height="35">
+                                        <ctls:ButtonDefault IndicatorBrush="{DynamicResource PrimaryBlueColor}" Text="Find" VerticalAlignment="Center" Command="{Binding FindDayCommand}"/>
+                                    </Button>
+                                </StackPanel>
+                                <materialDesign:Card Grid.Row="2" Grid.Column="0" Margin="10" UniformCornerRadius="10">
+                            <lvc:CartesianChart>
+                                <lvc:CartesianChart.Series>
+                                    <lvc:ColumnSeries Title="{Binding SelectedMetric, Converter={StaticResource ParetoTitleConverter}}"
+                              Values="{Binding FrequencyValues}"
+                              DataLabels="True"
+                              LabelPoint="{Binding LabelFormatter}"/>
+                                    <lvc:LineSeries Title="Cumulative ratio %"
+                            Values="{Binding CumulativeValues}"
+                            ScalesYAt="1"
+                            PointGeometrySize="8" />
+                                </lvc:CartesianChart.Series>
+
+                                <lvc:CartesianChart.AxisX>
+                                    <lvc:AxesCollection>
+                                        <lvc:Axis Title="Error Code"
+                          Labels="{Binding Labels}" />
+                                    </lvc:AxesCollection>
+                                </lvc:CartesianChart.AxisX>
+
+                                <lvc:CartesianChart.AxisY>
+                                    <lvc:AxesCollection>
+                                        <!-- Trục trái: metric -->
+                                        <lvc:Axis Title="{Binding SelectedMetric, Converter={StaticResource ParetoYAxisTitleConverter}}"
+                          MinValue="0" />
+                                        <!-- Trục phải: % -->
+                                        <lvc:Axis Title="Percent %"
+                          Position="RightTop"
+                          MinValue="0"
+                          MaxValue="100"/>
+                                    </lvc:AxesCollection>
+                                </lvc:CartesianChart.AxisY>
+                            </lvc:CartesianChart>
+                        </materialDesign:Card>
+                                
+                                    <DataGrid Grid.Row="3" 
+                                              ItemsSource="{Binding ListAlarmDays}" 
+                                              IsReadOnly="True"
+                                              AutoGenerateColumns="False" 
+                                              CanUserAddRows="False"
+                                              Margin="10">
+                                <DataGrid.Columns>
+                                    <DataGridTextColumn Header="Machine Name" Binding="{Binding MachineName}"/>
+                                    <DataGridTextColumn Header="Alarm No" Binding="{Binding ErrorCode}"/>
+                                    <DataGridTextColumn Header="Message" Binding="{Binding ErrorName}"/>
+                                    <DataGridTextColumn Header="Count" Binding="{Binding Count}"/>
+                                    <DataGridTextColumn Header="Recovery Time" Binding="{Binding RecoveryTime, Converter={StaticResource PieChartConvert}, ConverterParameter=time}"/>
+                                </DataGrid.Columns>
+                                </DataGrid>
+                                <!--</materialDesign:Card>-->
+                            </Grid>
+                        </materialDesign:Card>
+                    <!--</TabItem>
+                    <TabItem  Height="30" Width="100" IsSelected="True"
+Header="Recovery Time">
+                        <Grid>
+                            <Grid.RowDefinitions>
+                                <RowDefinition/>
+                                <RowDefinition/>
+                            </Grid.RowDefinitions>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="2*"/>
+                                <ColumnDefinition/>
+                            </Grid.ColumnDefinitions>
+                            --><!--<StackPanel Grid.Row="0" Orientation="Horizontal" Margin="0 0 0 5">
+                        <TextBlock Text="NGÀY:" FontSize="13" Foreground="{DynamicResource SecondaryTextColor}" FontWeight="Bold"
+VerticalAlignment="Bottom" HorizontalAlignment="Left" Margin="5 0 5 0"/>
+                        <DatePicker SelectedDate="{Binding selectedDate}"
+                                Width="120" FontSize="15"
+                                materialDesign:TextFieldAssist.HasClearButton="True"
+                                Style="{StaticResource MaterialDesignFloatingHintDatePicker}" />
+
+                        <Button x:Name="btnApplyDay" Width="80" Style="{DynamicResource ButtonsDefaultStyle}" Margin=" 20 0 0 0">
+                            <ctls:ButtonDefault IndicatorBrush="{DynamicResource PrimaryBlueColor}" Text="Xác nhận" VerticalAlignment="Center" Command="{Binding ApplyCommand}"/>
+                        </Button>
+                    </StackPanel>--><!--
+                            <materialDesign:Card Background="#1E1E1E" Grid.Row="0" Grid.Column="0" Margin="5" UniformCornerRadius="10">
+                                <lvc:CartesianChart>
+                                    --><!-- Cấu hình Series --><!--
+                                    <lvc:CartesianChart.Series>
+                                        <lvc:ColumnSeries Title="Recovery Time [s]" Fill="Red"
+                  Values="{Binding FrequencyValues}"
+                  DataLabels="True" LabelPoint="{Binding LabelFormatter}"/>
+                                        <lvc:LineSeries Title="Cumulative ratio %" Stroke="Green"
+                Values="{Binding CumulativeValues}"
+                ScalesYAt="1"
+                PointGeometrySize="8" />
+                                    </lvc:CartesianChart.Series>
+
+                                    --><!-- Cấu hình trục X --><!--
+                                    <lvc:CartesianChart.AxisX>
+                                        <lvc:AxesCollection>
+                                            <lvc:Axis Title="Alarm No" Labels="{Binding Labels}" />
+                                        </lvc:AxesCollection>
+                                    </lvc:CartesianChart.AxisX>
+
+                                    --><!-- Cấu hình trục Y (2 trục) --><!--
+                                    <lvc:CartesianChart.AxisY>
+                                        <lvc:AxesCollection>
+                                            <lvc:Axis Title="Recovery Time [s]" MinValue="0" MaxValue="20000"/>
+                                            <lvc:Axis Title="Tích lũy %" 
+              Position="RightTop"
+              MinValue="0" 
+              MaxValue="100" />
+                                        </lvc:AxesCollection>
+                                    </lvc:CartesianChart.AxisY>
+                                </lvc:CartesianChart>
+                            </materialDesign:Card>
+
+                            <Grid Grid.Column="1" Grid.Row="0" Grid.RowSpan="2">
+                                <materialDesign:Card  Margin="5" UniformCornerRadius="10" Background="#1E1E1E">
+                                    <Grid Margin="10">
+                                        <Grid.RowDefinitions>
+                                            <RowDefinition Height="100"/>
+                                            <RowDefinition Height="150"/>
+                                            <RowDefinition/>
+                                        </Grid.RowDefinitions>
+                                        <StackPanel Grid.Row="0">
+                                            <TextBlock Text="Product" FontSize="13" Foreground="{DynamicResource PrimaryTextColor}" FontWeight="Bold"
+VerticalAlignment="Bottom" HorizontalAlignment="Left" Margin="5 0 5 0"/>
+                                            <StackPanel Orientation="Horizontal">
+                                                <RadioButton Foreground="{DynamicResource PrimaryTextColor}" Content="All Product" IsChecked="True" GroupName="product" Margin="0 0 10 0"></RadioButton>
+                                                <RadioButton Foreground="{DynamicResource PrimaryTextColor}" Content="Single Product" GroupName="product"></RadioButton>
+                                            </StackPanel>
+                                        </StackPanel>
+                                        <TabControl Grid.Row="1" Background="#1E1E1E">
+                                            <TabItem Header="Day" Height="25" Width="100">
+                                                <StackPanel Grid.Row="0" Orientation="Horizontal" Margin="0 0 0 5" VerticalAlignment="Top">
+                                                    <TextBlock Text="DAY:" FontSize="13" Foreground="{DynamicResource PrimaryTextColor}" FontWeight="Bold"
+VerticalAlignment="Bottom" HorizontalAlignment="Left" Margin="5 0 5 0"/>
+                                                    <DatePicker SelectedDate="{Binding selectedDate}" Foreground="{DynamicResource PrimaryTextColor}"
+                                Width="120" FontSize="15"
+                                materialDesign:TextFieldAssist.HasClearButton="True"
+                                Style="{StaticResource MaterialDesignFloatingHintDatePicker}" />
+
+                                                    <Button x:Name="btnApplyDayCount" Width="80" Style="{DynamicResource ButtonsDefaultStyle}" Margin=" 20 0 0 0">
+                                                        <ctls:ButtonDefault IndicatorBrush="{DynamicResource PrimaryBlueColor}" Text="Apply" VerticalAlignment="Center" Command="{Binding ApplyCommand}"/>
+                                                    </Button>
+                                                </StackPanel>
+                                            </TabItem>
+                                            <TabItem Header="Month" Height="25" Width="100">
+                                                <StackPanel Grid.Row="0" Orientation="Horizontal" Margin="0 0 0 5" VerticalAlignment="Top">
+                                                    <TextBlock Text="MONTH:" FontSize="13" Foreground="{DynamicResource PrimaryTextColor}" FontWeight="Bold"
+                    VerticalAlignment="Bottom" HorizontalAlignment="Left" Margin="5 0 5 0"/>
+                                                    --><!--<DatePicker
+                Width="140" FontSize="15"
+                Foreground="{DynamicResource SecondaryTextColor}"/>--><!--
+                                                    <ComboBox Width="100" 
+                      ItemsSource="{Binding Months}" 
+                      SelectedItem="{Binding SelectedMonth, Mode=TwoWay}"
+                      HorizontalContentAlignment="Center"
+                      FontSize="15"></ComboBox>
+                                                    <TextBlock Text="YEAR:" FontSize="13" Foreground="{DynamicResource PrimaryTextColor}" FontWeight="Bold"
+VerticalAlignment="Bottom" HorizontalAlignment="Left" Margin="15 0 5 0"/>
+                                                    --><!--<DatePicker
+                Width="140" FontSize="15" Foreground="{DynamicResource SecondaryTextColor}"/>--><!--
+                                                    <ComboBox Width="100" 
+                      ItemsSource="{Binding Years}" 
+                      SelectedItem="{Binding SelectedYear, Mode=TwoWay}"
+                      HorizontalContentAlignment="Center"
+                      FontSize="15"></ComboBox>
+                                                    <Button x:Name="btnApplyMonthCount" Width="80" Style="{DynamicResource ButtonsDefaultStyle}" Margin=" 20 0 0 0">
+                                                        <ctls:ButtonDefault IndicatorBrush="{DynamicResource PrimaryBlueColor}" Text="Apply" VerticalAlignment="Center" Command="{Binding ApplyCommand}"/>
+                                                    </Button>
+                                                </StackPanel>
+                                            </TabItem>
+                                            <TabItem Header="Period" Height="25" Width="100">
+                                                <StackPanel>
+                                                    <TextBlock Text="FROM:" FontSize="13" Foreground="{DynamicResource PrimaryTextColor}" FontWeight="Bold"
+VerticalAlignment="Bottom" HorizontalAlignment="Left" Margin="5 0 5 0"/>
+                                                    <StackPanel Grid.Row="0" Orientation="Horizontal" Margin="0 0 0 5" VerticalAlignment="Top">
+                                                        <TextBlock Text="MONTH:" FontSize="13" Foreground="{DynamicResource PrimaryTextColor}" FontWeight="SemiBold"
+                    VerticalAlignment="Bottom" HorizontalAlignment="Left" Margin="5 0 5 0"/>
+                                                        --><!--<DatePicker
+                Width="140" FontSize="15"
+                Foreground="{DynamicResource SecondaryTextColor}"/>--><!--
+                                                        <ComboBox Width="100" 
+                      ItemsSource="{Binding Months}" 
+                      SelectedItem="{Binding SelectedMonth, Mode=TwoWay}"
+                      HorizontalContentAlignment="Center"
+                      FontSize="15"></ComboBox>
+                                                        <TextBlock Text="YEAR:" FontSize="13" Foreground="{DynamicResource PrimaryTextColor}" FontWeight="SemiBold"
+VerticalAlignment="Bottom" HorizontalAlignment="Left" Margin="15 0 5 0"/>
+                                                        --><!--<DatePicker
+                Width="140" FontSize="15" Foreground="{DynamicResource SecondaryTextColor}"/>--><!--
+                                                        <ComboBox Width="100" 
+                      ItemsSource="{Binding Years}" 
+                      SelectedItem="{Binding SelectedYear, Mode=TwoWay}"
+                      HorizontalContentAlignment="Center"
+                      FontSize="15"></ComboBox>
+                                                    </StackPanel>
+                                                    <TextBlock Text="TO:" FontSize="13" Foreground="{DynamicResource PrimaryTextColor}" FontWeight="Bold"
+VerticalAlignment="Bottom" HorizontalAlignment="Left" Margin="5 20 5 0"/>
+                                                    <StackPanel Grid.Row="0" Orientation="Horizontal" Margin="0 0 0 5" VerticalAlignment="Top">
+                                                        <TextBlock Text="MONTH:" FontSize="13" Foreground="{DynamicResource PrimaryTextColor}" FontWeight="SemiBold"
+                    VerticalAlignment="Bottom" HorizontalAlignment="Left" Margin="5 0 5 0"/>
+                                                        --><!--<DatePicker
+                Width="140" FontSize="15"
+                Foreground="{DynamicResource SecondaryTextColor}"/>--><!--
+                                                        <ComboBox Width="100" 
+                      ItemsSource="{Binding Months}" 
+                      SelectedItem="{Binding SelectedMonth, Mode=TwoWay}"
+                      HorizontalContentAlignment="Center"
+                      FontSize="15"></ComboBox>
+                                                        <TextBlock Text="YEAR:" FontSize="13" Foreground="{DynamicResource PrimaryTextColor}" FontWeight="SemiBold"
+VerticalAlignment="Bottom" HorizontalAlignment="Left" Margin="15 0 5 0"/>
+                                                        --><!--<DatePicker
+                Width="140" FontSize="15" Foreground="{DynamicResource SecondaryTextColor}"/>--><!--
+                                                        <ComboBox Width="100" 
+                      ItemsSource="{Binding Years}" 
+                      SelectedItem="{Binding SelectedYear, Mode=TwoWay}"
+                      HorizontalContentAlignment="Center"
+                      FontSize="15"></ComboBox>
+                                                        <Button x:Name="btnApplyPeriodCount" Width="80" Style="{DynamicResource ButtonsDefaultStyle}" Margin=" 20 0 0 0">
+                                                            <ctls:ButtonDefault IndicatorBrush="{DynamicResource PrimaryBlueColor}" Text="Apply" VerticalAlignment="Center" Command="{Binding ApplyCommand}"/>
+                                                        </Button>
+                                                    </StackPanel>
+                                                </StackPanel>
+                                            </TabItem>
+                                        </TabControl>
+                                    </Grid>
+
+                                </materialDesign:Card>
+                            </Grid>
+                            <materialDesign:Card Background="#1E1E1E" Grid.Row="2" Grid.Column="0" Margin="5" UniformCornerRadius="10">
+                                <DataGrid Grid.Row="1" ColumnWidth="*"
+                                  Background="Transparent"
+                                AutoGenerateColumns="False"
+                                HeadersVisibility="Column"
+                                IsReadOnly="True"
+                                Margin="10"
+                                  Foreground="White"
+                                  HorizontalAlignment="Center"
+                                  ItemsSource="{Binding ListAlarm}">
+                                    <DataGrid.ColumnHeaderStyle>
+                                        <Style TargetType="DataGridColumnHeader">
+                                            <Setter Property="Foreground"  Value="White" />
+                                            <Setter Property="FontFamily" Value="Montserrat"/>
+                                            <Setter Property="Background" Value="Transparent"/>
+                                            <Setter Property="FontSize" Value="16"/>
+                                            <Setter Property="FontWeight" Value="SemiBold"/>
+                                        </Style>
+                                    </DataGrid.ColumnHeaderStyle>
+                                    <DataGrid.Columns>
+                                        <DataGridTextColumn Header="No" Binding="{Binding No}" Width="70"/>
+                                        <DataGridTextColumn Header="Alarm No." Binding="{Binding AlarmNo}"/>
+                                        <DataGridTextColumn Header="Message" Binding="{Binding Message}" Width="2*"/>
+                                        <DataGridTextColumn Header="Count" Binding="{Binding Count}"/>
+                                        <DataGridTextColumn Header="Wait time [s]" Binding="{Binding WaitTime}"/>
+                                        <DataGridTextColumn Header="Recovery time [s]" Binding="{Binding RecoveryTime}"/>
+                                    </DataGrid.Columns>
+                                </DataGrid>
+                            </materialDesign:Card>
+                        </Grid>
+                    </TabItem>
+                </TabControl>-->
+            </TabItem>
+            <TabItem  Header="Month" Height="30" Width="100">
+                <materialDesign:Card UniformCornerRadius="10" Margin="5">
+                    <Grid>
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="45"/>
+                            <RowDefinition Height="45"/>
+                            <RowDefinition/>
+                            <RowDefinition/>
+                        </Grid.RowDefinitions>
+                        <StackPanel Grid.Row="0" Orientation="Horizontal">
+                            <StackPanel Orientation="Horizontal">
+                                <TextBlock Text="LINE:" FontSize="13" Foreground="{DynamicResource SecondaryTextColor}" FontWeight="Bold"
+VerticalAlignment="Bottom" HorizontalAlignment="Left" Margin="10 0 10 0"/>
+                                <ComboBox
+                                            ItemsSource="{Binding Lines}"
+                                            DisplayMemberPath="LineName"
+                                            SelectedItem="{Binding SelectedLine, Mode=TwoWay}"
+                                            Width="100"
+                                            Margin="0" 
+                                        HorizontalContentAlignment="Center"
+                                    FontSize="15"/>
+                            </StackPanel>
+                            <StackPanel Orientation="Horizontal">
+                                <TextBlock Text="MACHINE:" FontSize="13" Foreground="{DynamicResource SecondaryTextColor}" FontWeight="Bold"
+VerticalAlignment="Bottom" HorizontalAlignment="Left" Margin="10 0 10 0"/>
+                                <ComboBox
+                                            ItemsSource="{Binding Machines}"
+                                            DisplayMemberPath="MachineName"
+                                            SelectedItem="{Binding SelectedMachine, Mode=TwoWay}"
+                                            Width="150"     HorizontalContentAlignment="Center"
+                                            FontSize="15"/>
+                            </StackPanel>
+                        </StackPanel>
+                        <StackPanel Grid.Row="1" Orientation="Horizontal" Margin="0 0 0 5">
+
+                            <TextBlock Text="MONTH:" FontSize="13" Foreground="{DynamicResource SecondaryTextColor}" FontWeight="Bold"
+                    VerticalAlignment="Bottom" HorizontalAlignment="Left" Margin="10 0 10 0"/>
+                            <!--<DatePicker
+                Width="140" FontSize="15"
+                Foreground="{DynamicResource SecondaryTextColor}"/>-->
+                            <ComboBox Width="100" 
+                      ItemsSource="{Binding Months}" 
+                      SelectedItem="{Binding SelectedMonth, Mode=TwoWay}"
+                      HorizontalContentAlignment="Center"
+                      FontSize="15"></ComboBox>
+                            <TextBlock Text="YEAR:" FontSize="13" Foreground="{DynamicResource SecondaryTextColor}" FontWeight="Bold"
+VerticalAlignment="Bottom" HorizontalAlignment="Left" Margin="10 0 10 0"/>
+                            <!--<DatePicker
+                Width="140" FontSize="15" Foreground="{DynamicResource SecondaryTextColor}"/>-->
+                            <ComboBox Width="100" 
+                      ItemsSource="{Binding Years}" 
+                      SelectedItem="{Binding SelectedYear, Mode=TwoWay}"
+                      HorizontalContentAlignment="Center"
+                      FontSize="15"></ComboBox>
+                            <TextBlock Text="DATA:" FontSize="13" Foreground="{DynamicResource SecondaryTextColor}" FontWeight="Bold"
+VerticalAlignment="Bottom" HorizontalAlignment="Left" Margin="10 0 10 0"/>
+                            <ComboBox ItemsSource="{Binding MetricOptions}"
+                                              SelectedValue="{Binding SelectedMetric, Mode=TwoWay}"
+                                              DisplayMemberPath="Value"
+                                              SelectedValuePath="Key"
+                                                      Width="150"
+        Margin="0" 
+    HorizontalContentAlignment="Center"
+                                              FontSize="15"/>
+                            <Button x:Name="btnApplyMonth" Width="80" Style="{DynamicResource ButtonsDefaultStyle}" Margin="10 0 0 0" Height="35">
+                                <ctls:ButtonDefault IndicatorBrush="{DynamicResource PrimaryBlueColor}" Text="Find" VerticalAlignment="Center" Command="{Binding FindMonthCommand}"/>
+                            </Button>
+                            <!--<Button x:Name="btnExportMonth" Width="100" Style="{DynamicResource ButtonsDefaultStyle}" Margin=" 20 0 0 0" Height="35">
+                                <ctls:ButtonDefault IndicatorBrush="{DynamicResource PrimaryBlueColor}" Text="Update Plan" VerticalAlignment="Center" Command="{Binding UpdatePlanMonthCommand}"/>
+                            </Button>
+                            <Button x:Name="btnReCalculate" Width="100" Style="{DynamicResource ButtonsDefaultStyle}" Margin=" 20 0 0 0" Height="35">
+                                <ctls:ButtonDefault IndicatorBrush="{DynamicResource PrimaryBlueColor}" Text="Update Chart" VerticalAlignment="Center" Command="{Binding UpdateChartMonthCommand}"/>
+                            </Button>-->
+                        </StackPanel>
+                        <materialDesign:Card Grid.Row="2" Grid.Column="0" Margin="10" UniformCornerRadius="10">
+                            <lvc:CartesianChart>
+                                <lvc:CartesianChart.Series>
+                                    <lvc:ColumnSeries Title="{Binding SelectedMetric, Converter={StaticResource ParetoTitleConverter}}"
+                              Values="{Binding FrequencyValues}"
+                              DataLabels="True"
+                              LabelPoint="{Binding LabelFormatter}"/>
+                                    <lvc:LineSeries Title="Cumulative ratio %"
+                            Values="{Binding CumulativeValues}"
+                            ScalesYAt="1"
+                            PointGeometrySize="8" />
+                                </lvc:CartesianChart.Series>
+
+                                <lvc:CartesianChart.AxisX>
+                                    <lvc:AxesCollection>
+                                        <lvc:Axis Title="Error Code"
+                          Labels="{Binding Labels}" />
+                                    </lvc:AxesCollection>
+                                </lvc:CartesianChart.AxisX>
+
+                                <lvc:CartesianChart.AxisY>
+                                    <lvc:AxesCollection>
+                                        <!-- Trục trái: metric -->
+                                        <lvc:Axis Title="{Binding SelectedMetric, Converter={StaticResource ParetoYAxisTitleConverter}}"
+                          MinValue="0" />
+                                        <!-- Trục phải: % -->
+                                        <lvc:Axis Title="Percent %"
+                          Position="RightTop"
+                          MinValue="0"
+                          MaxValue="100"/>
+                                    </lvc:AxesCollection>
+                                </lvc:CartesianChart.AxisY>
+                            </lvc:CartesianChart>
+                        </materialDesign:Card>
+
+                        <DataGrid Grid.Row="3" 
+                                              ItemsSource="{Binding ListAlarmMonths}" 
+                                              IsReadOnly="True"
+                                              AutoGenerateColumns="False" 
+                                              CanUserAddRows="False"
+                                              Margin="10">
+                            <DataGrid.Columns>
+                                <DataGridTextColumn Header="Machine Name" Binding="{Binding MachineName}"/>
+                                <DataGridTextColumn Header="Alarm No" Binding="{Binding ErrorCode}"/>
+                                <DataGridTextColumn Header="Message" Binding="{Binding ErrorName}"/>
+                                <DataGridTextColumn Header="Count" Binding="{Binding Count}"/>
+                                <DataGridTextColumn Header="Recovery Time" Binding="{Binding RecoveryTime, Converter={StaticResource PieChartConvert}, ConverterParameter=time}"/>
+                            </DataGrid.Columns>
+                        </DataGrid>
+                        <!--</materialDesign:Card>-->
+                    </Grid>
+                </materialDesign:Card>
+            </TabItem>
+            <TabItem  Header="Year" Height="30" Width="100">
+                <materialDesign:Card Grid.Row="2" Grid.Column="0" Margin="5"
+                     UniformCornerRadius="10">
+                    <Grid>
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="45"/>
+                            <RowDefinition Height="45"/>
+                            <RowDefinition/>
+                            <RowDefinition/>
+                        </Grid.RowDefinitions>
+                        <StackPanel Grid.Row="0" Orientation="Horizontal">
+                            <StackPanel Orientation="Horizontal">
+                                <TextBlock Text="LINE:" FontSize="13" Foreground="{DynamicResource SecondaryTextColor}" FontWeight="Bold"
+VerticalAlignment="Bottom" HorizontalAlignment="Left" Margin="10 0 10 0"/>
+                                <ComboBox
+                                            ItemsSource="{Binding Lines}"
+                                            DisplayMemberPath="LineName"
+                                            SelectedItem="{Binding SelectedLine, Mode=TwoWay}"
+                                            Width="100"
+                                            Margin="0" 
+                                        HorizontalContentAlignment="Center"
+                                    FontSize="15"/>
+                            </StackPanel>
+                            <StackPanel Orientation="Horizontal">
+                                <TextBlock Text="MACHINE:" FontSize="13" Foreground="{DynamicResource SecondaryTextColor}" FontWeight="Bold"
+VerticalAlignment="Bottom" HorizontalAlignment="Left" Margin="10 0 10 0"/>
+                                <ComboBox
+                                            ItemsSource="{Binding Machines}"
+                                            DisplayMemberPath="MachineName"
+                                            SelectedItem="{Binding SelectedMachine, Mode=TwoWay}"
+                                            Width="150"     HorizontalContentAlignment="Center"
+                                            FontSize="15"/>
+                            </StackPanel>
+                        </StackPanel>
+                        <StackPanel Grid.Row="1" Orientation="Horizontal" Margin="0 0 0 5">
+                            <TextBlock Text="FROM:" FontSize="13" Foreground="{DynamicResource SecondaryTextColor}" FontWeight="Bold"
+VerticalAlignment="Bottom" HorizontalAlignment="Left" Margin="5 0 5 0"/>
+                            <ComboBox Width="100" 
+                                  ItemsSource="{Binding Years}" 
+                                  SelectedItem="{Binding SelectedYear, Mode=TwoWay}"
+                                  HorizontalContentAlignment="Center"
+                                  FontSize="15"></ComboBox>
+                            <TextBlock Text="TO:" FontSize="13" Foreground="{DynamicResource SecondaryTextColor}" FontWeight="Bold"
+VerticalAlignment="Bottom" HorizontalAlignment="Left" Margin="35 0 5 0"/>
+                            <ComboBox Width="100" 
+                                  ItemsSource="{Binding Years}" 
+                                  SelectedItem="{Binding SelectedYearEnd, Mode=TwoWay}"
+                                  HorizontalContentAlignment="Center"
+                                  FontSize="15"></ComboBox>
+                            <TextBlock Text="DATA:" FontSize="13" Foreground="{DynamicResource SecondaryTextColor}" FontWeight="Bold"
+VerticalAlignment="Bottom" HorizontalAlignment="Left" Margin="10 0 10 0"/>
+                            <ComboBox ItemsSource="{Binding MetricOptions}"
+                                              SelectedValue="{Binding SelectedMetric, Mode=TwoWay}"
+                                              DisplayMemberPath="Value"
+                                              SelectedValuePath="Key"
+                                                      Width="150"
+        Margin="0" 
+    HorizontalContentAlignment="Center"
+                                              FontSize="15"/>
+                            <Button x:Name="btnApplyYear" Width="80" Style="{DynamicResource ButtonsDefaultStyle}" Margin="10 0 0 0" Height="35">
+                                <ctls:ButtonDefault IndicatorBrush="{DynamicResource PrimaryBlueColor}" Text="Find" VerticalAlignment="Center" Command="{Binding FindYearCommand}"/>
+                            </Button>
+                        </StackPanel>
+                        <materialDesign:Card Grid.Row="2" Grid.Column="0" Margin="10" UniformCornerRadius="10">
+                            <lvc:CartesianChart>
+                                <lvc:CartesianChart.Series>
+                                    <lvc:ColumnSeries Title="{Binding SelectedMetric, Converter={StaticResource ParetoTitleConverter}}"
+      Values="{Binding FrequencyValues}"
+      DataLabels="True"
+      LabelPoint="{Binding LabelFormatter}"/>
+                                    <lvc:LineSeries Title="Cumulative ratio %"
+    Values="{Binding CumulativeValues}"
+    ScalesYAt="1"
+    PointGeometrySize="8" />
+                                </lvc:CartesianChart.Series>
+
+                                <lvc:CartesianChart.AxisX>
+                                    <lvc:AxesCollection>
+                                        <lvc:Axis Title="Error Code"
+  Labels="{Binding Labels}" />
+                                    </lvc:AxesCollection>
+                                </lvc:CartesianChart.AxisX>
+
+                                <lvc:CartesianChart.AxisY>
+                                    <lvc:AxesCollection>
+                                        <!-- Trục trái: metric -->
+                                        <lvc:Axis Title="{Binding SelectedMetric, Converter={StaticResource ParetoYAxisTitleConverter}}"
+  MinValue="0" />
+                                        <!-- Trục phải: % -->
+                                        <lvc:Axis Title="Percent %"
+  Position="RightTop"
+  MinValue="0"
+  MaxValue="100"/>
+                                    </lvc:AxesCollection>
+                                </lvc:CartesianChart.AxisY>
+                            </lvc:CartesianChart>
+                        </materialDesign:Card>
+
+                        <DataGrid Grid.Row="3" 
+                                  ItemsSource="{Binding ListAlarmYears}" 
+                                  IsReadOnly="True"
+                                  AutoGenerateColumns="False" 
+                                  CanUserAddRows="False"
+                                  Margin="10">
+                            <DataGrid.Columns>
+                                <DataGridTextColumn Header="Machine Name" Binding="{Binding MachineName}"/>
+                                <DataGridTextColumn Header="Alarm No" Binding="{Binding ErrorCode}"/>
+                                <DataGridTextColumn Header="Message" Binding="{Binding ErrorName}"/>
+                                <DataGridTextColumn Header="Count" Binding="{Binding Count}"/>
+                                <DataGridTextColumn Header="Recovery Time" Binding="{Binding RecoveryTime, Converter={StaticResource PieChartConvert}, ConverterParameter=time}"/>
+                            </DataGrid.Columns>
+                        </DataGrid>
+                    </Grid>
+                </materialDesign:Card>
+            </TabItem>
+        </TabControl>
+    </Grid>
+</UserControl>

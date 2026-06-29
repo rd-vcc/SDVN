@@ -1,0 +1,236 @@
+D:\3.Dự án\14. VCC QLTS\WPFModernVerticalMenu-main\bin\Debug\VCC_QuanLyTaiSan.exe.config
+D:\3.Dự án\14. VCC QLTS\WPFModernVerticalMenu-main\bin\Debug\VCC_QuanLyTaiSan.exe
+D:\3.Dự án\14. VCC QLTS\WPFModernVerticalMenu-main\bin\Debug\VCC_QuanLyTaiSan.pdb
+D:\3.Dự án\14. VCC QLTS\WPFModernVerticalMenu-main\obj\Debug\VCC_QuanLyTaiSan.csproj.AssemblyReference.cache
+D:\3.Dự án\14. VCC QLTS\WPFModernVerticalMenu-main\obj\Debug\Controls\MenuItem.g.cs
+D:\3.Dự án\14. VCC QLTS\WPFModernVerticalMenu-main\obj\Debug\Controls\UserPopup.g.cs
+D:\3.Dự án\14. VCC QLTS\WPFModernVerticalMenu-main\obj\Debug\MainWindow.g.cs
+D:\3.Dự án\14. VCC QLTS\WPFModernVerticalMenu-main\obj\Debug\Pages\Dashboard.g.cs
+D:\3.Dự án\14. VCC QLTS\WPFModernVerticalMenu-main\obj\Debug\Pages\Home.g.cs
+D:\3.Dự án\14. VCC QLTS\WPFModernVerticalMenu-main\obj\Debug\App.g.cs
+D:\3.Dự án\14. VCC QLTS\WPFModernVerticalMenu-main\obj\Debug\GeneratedInternalTypeHelper.g.cs
+D:\3.Dự án\14. VCC QLTS\WPFModernVerticalMenu-main\obj\Debug\VCC_QuanLyTaiSan_MarkupCompile.cache
+D:\3.Dự án\14. VCC QLTS\WPFModernVerticalMenu-main\obj\Debug\VCC_QuanLyTaiSan_MarkupCompile.lref
+D:\3.Dự án\14. VCC QLTS\WPFModernVerticalMenu-main\obj\Debug\App.baml
+D:\3.Dự án\14. VCC QLTS\WPFModernVerticalMenu-main\obj\Debug\Assets\Icons.baml
+D:\3.Dự án\14. VCC QLTS\WPFModernVerticalMenu-main\obj\Debug\Controls\MenuItem.baml
+D:\3.Dự án\14. VCC QLTS\WPFModernVerticalMenu-main\obj\Debug\Controls\UserPopup.baml
+D:\3.Dự án\14. VCC QLTS\WPFModernVerticalMenu-main\obj\Debug\MainWindow.baml
+D:\3.Dự án\14. VCC QLTS\WPFModernVerticalMenu-main\obj\Debug\Pages\Dashboard.baml
+D:\3.Dự án\14. VCC QLTS\WPFModernVerticalMenu-main\obj\Debug\Pages\Home.baml
+D:\3.Dự án\14. VCC QLTS\WPFModernVerticalMenu-main\obj\Debug\Styles\MainStyle.baml
+D:\3.Dự án\14. VCC QLTS\WPFModernVerticalMenu-main\obj\Debug\Themes\DarkTheme.baml
+D:\3.Dự án\14. VCC QLTS\WPFModernVerticalMenu-main\obj\Debug\VCC_QuanLyTaiSan.g.resources
+D:\3.Dự án\14. VCC QLTS\WPFModernVerticalMenu-main\obj\Debug\VCC_QuanLyTaiSan.Properties.Resources.resources
+D:\3.Dự án\14. VCC QLTS\WPFModernVerticalMenu-main\obj\Debug\VCC_QuanLyTaiSan.csproj.GenerateResource.cache
+D:\3.Dự án\14. VCC QLTS\WPFModernVerticalMenu-main\obj\Debug\VCC_QuanLyTaiSan.csproj.CoreCompileInputs.cache
+D:\3.Dự án\14. VCC QLTS\WPFModernVerticalMenu-main\obj\Debug\VCC_QuanLyTaiSan.exe
+D:\3.Dự án\14. VCC QLTS\WPFModernVerticalMenu-main\obj\Debug\VCC_QuanLyTaiSan.pdb
+D:\3.Dự án\14. VCC QLTS\VCC_QuanLyTaiSan\bin\Debug\VCC_QuanLyTaiSan.exe.config
+D:\3.Dự án\14. VCC QLTS\VCC_QuanLyTaiSan\bin\Debug\VCC_QuanLyTaiSan.exe
+D:\3.Dự án\14. VCC QLTS\VCC_QuanLyTaiSan\bin\Debug\VCC_QuanLyTaiSan.pdb
+D:\3.Dự án\14. VCC QLTS\VCC_QuanLyTaiSan\obj\Debug\VCC_QuanLyTaiSan.csproj.AssemblyReference.cache
+D:\3.Dự án\14. VCC QLTS\VCC_QuanLyTaiSan\obj\Debug\Controls\MenuItem.g.cs
+D:\3.Dự án\14. VCC QLTS\VCC_QuanLyTaiSan\obj\Debug\Controls\UserPopup.g.cs
+D:\3.Dự án\14. VCC QLTS\VCC_QuanLyTaiSan\obj\Debug\MainWindow.g.cs
+D:\3.Dự án\14. VCC QLTS\VCC_QuanLyTaiSan\obj\Debug\Pages\Dashboard.g.cs
+D:\3.Dự án\14. VCC QLTS\VCC_QuanLyTaiSan\obj\Debug\Pages\Home.g.cs
+D:\3.Dự án\14. VCC QLTS\VCC_QuanLyTaiSan\obj\Debug\App.g.cs
+D:\3.Dự án\14. VCC QLTS\VCC_QuanLyTaiSan\obj\Debug\GeneratedInternalTypeHelper.g.cs
+D:\3.Dự án\14. VCC QLTS\VCC_QuanLyTaiSan\obj\Debug\VCC_QuanLyTaiSan_MarkupCompile.cache
+D:\3.Dự án\14. VCC QLTS\VCC_QuanLyTaiSan\obj\Debug\VCC_QuanLyTaiSan_MarkupCompile.lref
+D:\3.Dự án\14. VCC QLTS\VCC_QuanLyTaiSan\obj\Debug\App.baml
+D:\3.Dự án\14. VCC QLTS\VCC_QuanLyTaiSan\obj\Debug\Assets\Icons.baml
+D:\3.Dự án\14. VCC QLTS\VCC_QuanLyTaiSan\obj\Debug\Controls\MenuItem.baml
+D:\3.Dự án\14. VCC QLTS\VCC_QuanLyTaiSan\obj\Debug\Controls\UserPopup.baml
+D:\3.Dự án\14. VCC QLTS\VCC_QuanLyTaiSan\obj\Debug\MainWindow.baml
+D:\3.Dự án\14. VCC QLTS\VCC_QuanLyTaiSan\obj\Debug\Pages\Dashboard.baml
+D:\3.Dự án\14. VCC QLTS\VCC_QuanLyTaiSan\obj\Debug\Pages\Home.baml
+D:\3.Dự án\14. VCC QLTS\VCC_QuanLyTaiSan\obj\Debug\Styles\MainStyle.baml
+D:\3.Dự án\14. VCC QLTS\VCC_QuanLyTaiSan\obj\Debug\Themes\DarkTheme.baml
+D:\3.Dự án\14. VCC QLTS\VCC_QuanLyTaiSan\obj\Debug\VCC_QuanLyTaiSan.g.resources
+D:\3.Dự án\14. VCC QLTS\VCC_QuanLyTaiSan\obj\Debug\VCC_QuanLyTaiSan.Properties.Resources.resources
+D:\3.Dự án\14. VCC QLTS\VCC_QuanLyTaiSan\obj\Debug\VCC_QuanLyTaiSan.csproj.GenerateResource.cache
+D:\3.Dự án\14. VCC QLTS\VCC_QuanLyTaiSan\obj\Debug\VCC_QuanLyTaiSan.csproj.CoreCompileInputs.cache
+D:\3.Dự án\14. VCC QLTS\VCC_QuanLyTaiSan\obj\Debug\VCC_QuanLyTaiSan.exe
+D:\3.Dự án\14. VCC QLTS\VCC_QuanLyTaiSan\obj\Debug\VCC_QuanLyTaiSan.pdb
+D:\3.Dự án\14. VCC QLTS\VCC_QuanLyTaiSan\obj\Debug\Pages\Vattu_Linhkien.g.cs
+D:\3.Dự án\14. VCC QLTS\VCC_QuanLyTaiSan\obj\Debug\Pages\Vattu_Linhkien.baml
+D:\3.Dự án\14. VCC QLTS\VCC_QuanLyTaiSan\obj\Debug\Pages\CapPhat.g.cs
+D:\3.Dự án\14. VCC QLTS\VCC_QuanLyTaiSan\obj\Debug\Pages\CapPhat.baml
+D:\3.Dự án\14. VCC QLTS\VCC_QuanLyTaiSan\obj\Debug\Pages\DieuChuyen.g.cs
+D:\3.Dự án\14. VCC QLTS\VCC_QuanLyTaiSan\obj\Debug\Pages\SuaChua.g.cs
+D:\3.Dự án\14. VCC QLTS\VCC_QuanLyTaiSan\obj\Debug\Pages\DieuChuyen.baml
+D:\3.Dự án\14. VCC QLTS\VCC_QuanLyTaiSan\obj\Debug\Pages\SuaChua.baml
+D:\3.Dự án\14. VCC QLTS\VCC_QuanLyTaiSan\obj\Debug\Pages\BaoDuong.g.cs
+D:\3.Dự án\14. VCC QLTS\VCC_QuanLyTaiSan\obj\Debug\Pages\BaoDuong.baml
+D:\3.Dự án\14. VCC QLTS\VCC_QuanLyTaiSan\obj\Debug\Pages\MatHuyThanhLy.g.cs
+D:\3.Dự án\14. VCC QLTS\VCC_QuanLyTaiSan\obj\Debug\Pages\MatHuyThanhLy.baml
+D:\3.Dự án\14. VCC QLTS\VCC_QuanLyTaiSan\obj\Debug\Pages\KhauHao.g.cs
+D:\3.Dự án\14. VCC QLTS\VCC_QuanLyTaiSan\obj\Debug\Pages\KiemKe.g.cs
+D:\3.Dự án\14. VCC QLTS\VCC_QuanLyTaiSan\obj\Debug\Pages\ViecCanLam.g.cs
+D:\3.Dự án\14. VCC QLTS\VCC_QuanLyTaiSan\obj\Debug\Pages\KhauHao.baml
+D:\3.Dự án\14. VCC QLTS\VCC_QuanLyTaiSan\obj\Debug\Pages\KiemKe.baml
+D:\3.Dự án\14. VCC QLTS\VCC_QuanLyTaiSan\obj\Debug\Pages\ViecCanLam.baml
+D:\3.Dự án\14. VCC QLTS\VCC_QuanLyTaiSan\obj\Debug\Pages\BaoCao.g.cs
+D:\3.Dự án\14. VCC QLTS\VCC_QuanLyTaiSan\obj\Debug\Pages\QuaTrinhSuDung.g.cs
+D:\3.Dự án\14. VCC QLTS\VCC_QuanLyTaiSan\obj\Debug\Pages\BaoCao.baml
+D:\3.Dự án\14. VCC QLTS\VCC_QuanLyTaiSan\obj\Debug\Pages\QuaTrinhSuDung.baml
+D:\3.Dự án\14. VCC QLTS\VCC_QuanLyTaiSan\obj\Debug\Pages\HeThong.g.cs
+D:\3.Dự án\14. VCC QLTS\VCC_QuanLyTaiSan\obj\Debug\Pages\HeThong.baml
+D:\3.Dự án\14. VCC QLTS\VCC_QuanLyTaiSan\bin\Debug\MaterialDesignColors.dll
+D:\3.Dự án\14. VCC QLTS\VCC_QuanLyTaiSan\bin\Debug\MaterialDesignThemes.Wpf.dll
+D:\3.Dự án\14. VCC QLTS\VCC_QuanLyTaiSan\bin\Debug\Microsoft.Xaml.Behaviors.dll
+D:\3.Dự án\14. VCC QLTS\VCC_QuanLyTaiSan\bin\Debug\MaterialDesignColors.pdb
+D:\3.Dự án\14. VCC QLTS\VCC_QuanLyTaiSan\bin\Debug\MaterialDesignThemes.Wpf.pdb
+D:\3.Dự án\14. VCC QLTS\VCC_QuanLyTaiSan\bin\Debug\MaterialDesignThemes.Wpf.xml
+D:\3.Dự án\14. VCC QLTS\VCC_QuanLyTaiSan\bin\Debug\Microsoft.Xaml.Behaviors.pdb
+D:\3.Dự án\14. VCC QLTS\VCC_QuanLyTaiSan\bin\Debug\Microsoft.Xaml.Behaviors.xml
+D:\3.Dự án\14. VCC QLTS\VCC_QuanLyTaiSan\obj\Debug\Pages\Login\Login.g.cs
+D:\3.Dự án\14. VCC QLTS\VCC_QuanLyTaiSan\obj\Debug\Pages\Login\Login.baml
+D:\3.Dự án\14. VCC QLTS\VCC_QuanLyTaiSan\obj\Debug\VCC_Quan.6FEC5B4D.Up2Date
+D:\3.Dự án\14. VCC QLTS\VCC_QuanLyTaiSan\bin\Debug\BouncyCastle.Cryptography.dll
+D:\3.Dự án\14. VCC QLTS\VCC_QuanLyTaiSan\bin\Debug\EntityFramework.dll
+D:\3.Dự án\14. VCC QLTS\VCC_QuanLyTaiSan\bin\Debug\EntityFramework.SqlServer.dll
+D:\3.Dự án\14. VCC QLTS\VCC_QuanLyTaiSan\bin\Debug\Google.Protobuf.dll
+D:\3.Dự án\14. VCC QLTS\VCC_QuanLyTaiSan\bin\Debug\K4os.Compression.LZ4.dll
+D:\3.Dự án\14. VCC QLTS\VCC_QuanLyTaiSan\bin\Debug\K4os.Compression.LZ4.Streams.dll
+D:\3.Dự án\14. VCC QLTS\VCC_QuanLyTaiSan\bin\Debug\K4os.Hash.xxHash.dll
+D:\3.Dự án\14. VCC QLTS\VCC_QuanLyTaiSan\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+D:\3.Dự án\14. VCC QLTS\VCC_QuanLyTaiSan\bin\Debug\MySql.Data.dll
+D:\3.Dự án\14. VCC QLTS\VCC_QuanLyTaiSan\bin\Debug\MySql.Data.EntityFramework.dll
+D:\3.Dự án\14. VCC QLTS\VCC_QuanLyTaiSan\bin\Debug\System.Buffers.dll
+D:\3.Dự án\14. VCC QLTS\VCC_QuanLyTaiSan\bin\Debug\System.Configuration.ConfigurationManager.dll
+D:\3.Dự án\14. VCC QLTS\VCC_QuanLyTaiSan\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+D:\3.Dự án\14. VCC QLTS\VCC_QuanLyTaiSan\bin\Debug\System.IO.Pipelines.dll
+D:\3.Dự án\14. VCC QLTS\VCC_QuanLyTaiSan\bin\Debug\System.Memory.dll
+D:\3.Dự án\14. VCC QLTS\VCC_QuanLyTaiSan\bin\Debug\System.Numerics.Vectors.dll
+D:\3.Dự án\14. VCC QLTS\VCC_QuanLyTaiSan\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\3.Dự án\14. VCC QLTS\VCC_QuanLyTaiSan\bin\Debug\System.Threading.Tasks.Extensions.dll
+D:\3.Dự án\14. VCC QLTS\VCC_QuanLyTaiSan\bin\Debug\ZstdSharp.dll
+D:\3.Dự án\14. VCC QLTS\VCC_QuanLyTaiSan\bin\Debug\BouncyCastle.Cryptography.xml
+D:\3.Dự án\14. VCC QLTS\VCC_QuanLyTaiSan\bin\Debug\EntityFramework.xml
+D:\3.Dự án\14. VCC QLTS\VCC_QuanLyTaiSan\bin\Debug\EntityFramework.SqlServer.xml
+D:\3.Dự án\14. VCC QLTS\VCC_QuanLyTaiSan\bin\Debug\Google.Protobuf.pdb
+D:\3.Dự án\14. VCC QLTS\VCC_QuanLyTaiSan\bin\Debug\Google.Protobuf.xml
+D:\3.Dự án\14. VCC QLTS\VCC_QuanLyTaiSan\bin\Debug\K4os.Compression.LZ4.xml
+D:\3.Dự án\14. VCC QLTS\VCC_QuanLyTaiSan\bin\Debug\K4os.Compression.LZ4.Streams.xml
+D:\3.Dự án\14. VCC QLTS\VCC_QuanLyTaiSan\bin\Debug\K4os.Hash.xxHash.xml
+D:\3.Dự án\14. VCC QLTS\VCC_QuanLyTaiSan\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+D:\3.Dự án\14. VCC QLTS\VCC_QuanLyTaiSan\bin\Debug\MySql.Data.xml
+D:\3.Dự án\14. VCC QLTS\VCC_QuanLyTaiSan\bin\Debug\MySql.Data.EntityFramework.xml
+D:\3.Dự án\14. VCC QLTS\VCC_QuanLyTaiSan\bin\Debug\System.Buffers.xml
+D:\3.Dự án\14. VCC QLTS\VCC_QuanLyTaiSan\bin\Debug\System.Configuration.ConfigurationManager.xml
+D:\3.Dự án\14. VCC QLTS\VCC_QuanLyTaiSan\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+D:\3.Dự án\14. VCC QLTS\VCC_QuanLyTaiSan\bin\Debug\System.IO.Pipelines.xml
+D:\3.Dự án\14. VCC QLTS\VCC_QuanLyTaiSan\bin\Debug\System.Memory.xml
+D:\3.Dự án\14. VCC QLTS\VCC_QuanLyTaiSan\bin\Debug\System.Numerics.Vectors.xml
+D:\3.Dự án\14. VCC QLTS\VCC_QuanLyTaiSan\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\3.Dự án\14. VCC QLTS\VCC_QuanLyTaiSan\bin\Debug\System.Threading.Tasks.Extensions.xml
+D:\3.Dự án\14. VCC QLTS\VCC_QuanLyTaiSan\obj\Debug\Controls\SubMenuItem.g.cs
+D:\3.Dự án\14. VCC QLTS\VCC_QuanLyTaiSan\obj\Debug\Controls\SubMenuItem.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\VCC_QuanLyTaiSan\bin\Debug\VCC_QuanLyTaiSan.exe.config
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\VCC_QuanLyTaiSan\bin\Debug\VCC_QuanLyTaiSan.exe
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\VCC_QuanLyTaiSan\bin\Debug\VCC_QuanLyTaiSan.pdb
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\VCC_QuanLyTaiSan\bin\Debug\BouncyCastle.Cryptography.dll
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\VCC_QuanLyTaiSan\bin\Debug\EntityFramework.dll
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\VCC_QuanLyTaiSan\bin\Debug\EntityFramework.SqlServer.dll
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\VCC_QuanLyTaiSan\bin\Debug\Google.Protobuf.dll
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\VCC_QuanLyTaiSan\bin\Debug\K4os.Compression.LZ4.dll
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\VCC_QuanLyTaiSan\bin\Debug\K4os.Compression.LZ4.Streams.dll
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\VCC_QuanLyTaiSan\bin\Debug\K4os.Hash.xxHash.dll
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\VCC_QuanLyTaiSan\bin\Debug\MaterialDesignColors.dll
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\VCC_QuanLyTaiSan\bin\Debug\MaterialDesignThemes.Wpf.dll
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\VCC_QuanLyTaiSan\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\VCC_QuanLyTaiSan\bin\Debug\Microsoft.Xaml.Behaviors.dll
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\VCC_QuanLyTaiSan\bin\Debug\MySql.Data.dll
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\VCC_QuanLyTaiSan\bin\Debug\MySql.Data.EntityFramework.dll
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\VCC_QuanLyTaiSan\bin\Debug\System.Buffers.dll
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\VCC_QuanLyTaiSan\bin\Debug\System.Configuration.ConfigurationManager.dll
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\VCC_QuanLyTaiSan\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\VCC_QuanLyTaiSan\bin\Debug\System.IO.Pipelines.dll
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\VCC_QuanLyTaiSan\bin\Debug\System.Memory.dll
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\VCC_QuanLyTaiSan\bin\Debug\System.Numerics.Vectors.dll
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\VCC_QuanLyTaiSan\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\VCC_QuanLyTaiSan\bin\Debug\System.Threading.Tasks.Extensions.dll
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\VCC_QuanLyTaiSan\bin\Debug\ZstdSharp.dll
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\VCC_QuanLyTaiSan\bin\Debug\BouncyCastle.Cryptography.xml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\VCC_QuanLyTaiSan\bin\Debug\EntityFramework.xml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\VCC_QuanLyTaiSan\bin\Debug\EntityFramework.SqlServer.xml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\VCC_QuanLyTaiSan\bin\Debug\Google.Protobuf.pdb
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\VCC_QuanLyTaiSan\bin\Debug\Google.Protobuf.xml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\VCC_QuanLyTaiSan\bin\Debug\K4os.Compression.LZ4.xml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\VCC_QuanLyTaiSan\bin\Debug\K4os.Compression.LZ4.Streams.xml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\VCC_QuanLyTaiSan\bin\Debug\K4os.Hash.xxHash.xml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\VCC_QuanLyTaiSan\bin\Debug\MaterialDesignColors.pdb
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\VCC_QuanLyTaiSan\bin\Debug\MaterialDesignThemes.Wpf.pdb
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\VCC_QuanLyTaiSan\bin\Debug\MaterialDesignThemes.Wpf.xml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\VCC_QuanLyTaiSan\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\VCC_QuanLyTaiSan\bin\Debug\Microsoft.Xaml.Behaviors.pdb
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\VCC_QuanLyTaiSan\bin\Debug\Microsoft.Xaml.Behaviors.xml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\VCC_QuanLyTaiSan\bin\Debug\MySql.Data.xml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\VCC_QuanLyTaiSan\bin\Debug\MySql.Data.EntityFramework.xml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\VCC_QuanLyTaiSan\bin\Debug\System.Buffers.xml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\VCC_QuanLyTaiSan\bin\Debug\System.Configuration.ConfigurationManager.xml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\VCC_QuanLyTaiSan\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\VCC_QuanLyTaiSan\bin\Debug\System.IO.Pipelines.xml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\VCC_QuanLyTaiSan\bin\Debug\System.Memory.xml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\VCC_QuanLyTaiSan\bin\Debug\System.Numerics.Vectors.xml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\VCC_QuanLyTaiSan\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\VCC_QuanLyTaiSan\bin\Debug\System.Threading.Tasks.Extensions.xml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\VCC_QuanLyTaiSan\obj\Debug\VCC_QuanLyTaiSan.csproj.AssemblyReference.cache
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\VCC_QuanLyTaiSan\obj\Debug\Controls\CardWithIcon.g.cs
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\VCC_QuanLyTaiSan\obj\Debug\Controls\MenuItem.g.cs
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\VCC_QuanLyTaiSan\obj\Debug\Controls\SubMenuItem.g.cs
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\VCC_QuanLyTaiSan\obj\Debug\Controls\UserPopup.g.cs
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\VCC_QuanLyTaiSan\obj\Debug\MainWindow.g.cs
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\VCC_QuanLyTaiSan\obj\Debug\Pages\BaoCao.g.cs
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\VCC_QuanLyTaiSan\obj\Debug\Pages\BaoDuong.g.cs
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\VCC_QuanLyTaiSan\obj\Debug\Pages\CapPhat.g.cs
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\VCC_QuanLyTaiSan\obj\Debug\Pages\Dashboard.g.cs
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\VCC_QuanLyTaiSan\obj\Debug\Pages\DieuChuyen.g.cs
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\VCC_QuanLyTaiSan\obj\Debug\Pages\HeThong.g.cs
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\VCC_QuanLyTaiSan\obj\Debug\Pages\Home.g.cs
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\VCC_QuanLyTaiSan\obj\Debug\Pages\KhauHao.g.cs
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\VCC_QuanLyTaiSan\obj\Debug\Pages\KiemKe.g.cs
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\VCC_QuanLyTaiSan\obj\Debug\Pages\Login\Login.g.cs
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\VCC_QuanLyTaiSan\obj\Debug\Pages\MatHuyThanhLy.g.cs
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\VCC_QuanLyTaiSan\obj\Debug\Pages\QuaTrinhSuDung.g.cs
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\VCC_QuanLyTaiSan\obj\Debug\Pages\SuaChua.g.cs
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\VCC_QuanLyTaiSan\obj\Debug\Pages\Vattu_Linhkien.g.cs
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\VCC_QuanLyTaiSan\obj\Debug\Pages\ViecCanLam.g.cs
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\VCC_QuanLyTaiSan\obj\Debug\App.g.cs
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\VCC_QuanLyTaiSan\obj\Debug\GeneratedInternalTypeHelper.g.cs
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\VCC_QuanLyTaiSan\obj\Debug\VCC_QuanLyTaiSan_MarkupCompile.cache
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\VCC_QuanLyTaiSan\obj\Debug\VCC_QuanLyTaiSan_MarkupCompile.lref
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\VCC_QuanLyTaiSan\obj\Debug\App.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\VCC_QuanLyTaiSan\obj\Debug\Assets\Icons.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\VCC_QuanLyTaiSan\obj\Debug\Controls\CardWithIcon.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\VCC_QuanLyTaiSan\obj\Debug\Controls\MenuItem.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\VCC_QuanLyTaiSan\obj\Debug\Controls\SubMenuItem.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\VCC_QuanLyTaiSan\obj\Debug\Controls\UserPopup.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\VCC_QuanLyTaiSan\obj\Debug\MainWindow.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\VCC_QuanLyTaiSan\obj\Debug\Pages\BaoCao.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\VCC_QuanLyTaiSan\obj\Debug\Pages\BaoDuong.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\VCC_QuanLyTaiSan\obj\Debug\Pages\CapPhat.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\VCC_QuanLyTaiSan\obj\Debug\Pages\Dashboard.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\VCC_QuanLyTaiSan\obj\Debug\Pages\DieuChuyen.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\VCC_QuanLyTaiSan\obj\Debug\Pages\HeThong.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\VCC_QuanLyTaiSan\obj\Debug\Pages\Home.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\VCC_QuanLyTaiSan\obj\Debug\Pages\KhauHao.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\VCC_QuanLyTaiSan\obj\Debug\Pages\KiemKe.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\VCC_QuanLyTaiSan\obj\Debug\Pages\Login\Login.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\VCC_QuanLyTaiSan\obj\Debug\Pages\MatHuyThanhLy.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\VCC_QuanLyTaiSan\obj\Debug\Pages\QuaTrinhSuDung.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\VCC_QuanLyTaiSan\obj\Debug\Pages\SuaChua.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\VCC_QuanLyTaiSan\obj\Debug\Pages\Vattu_Linhkien.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\VCC_QuanLyTaiSan\obj\Debug\Pages\ViecCanLam.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\VCC_QuanLyTaiSan\obj\Debug\Styles\MainStyle.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\VCC_QuanLyTaiSan\obj\Debug\Themes\DarkTheme.baml
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\VCC_QuanLyTaiSan\obj\Debug\VCC_QuanLyTaiSan.g.resources
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\VCC_QuanLyTaiSan\obj\Debug\VCC_QuanLyTaiSan.Properties.Resources.resources
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\VCC_QuanLyTaiSan\obj\Debug\VCC_QuanLyTaiSan.csproj.GenerateResource.cache
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\VCC_QuanLyTaiSan\obj\Debug\VCC_QuanLyTaiSan.csproj.CoreCompileInputs.cache
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\VCC_QuanLyTaiSan\obj\Debug\VCC_Quan.6FEC5B4D.Up2Date
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\VCC_QuanLyTaiSan\obj\Debug\VCC_QuanLyTaiSan.exe
+D:\3.Dự án\16.Sumidenso\1.IoT xưởng cao áp\2.Software\VCC_QuanLyTaiSan\obj\Debug\VCC_QuanLyTaiSan.pdb

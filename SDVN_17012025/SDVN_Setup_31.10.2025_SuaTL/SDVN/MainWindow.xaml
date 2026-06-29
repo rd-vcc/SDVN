@@ -1,0 +1,2055 @@
+﻿<Window x:Class="SDVN.MainWindow"
+        xmlns:ctls="clr-namespace:SDVN.Controls"
+        
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:SDVN"
+        
+        xmlns:i="http://schemas.microsoft.com/expression/2010/interactivity"
+        xmlns:materialDesign="http://materialdesigninxaml.net/winfx/xaml/themes"
+        Title="Home" Height="650" Width="900"
+        WindowStartupLocation="CenterScreen" WindowStyle="None"
+        Background="Transparent" AllowsTransparency="False"
+        WindowState="Maximized"
+        MaxHeight="1040"
+        xmlns:uc="clr-namespace:SDVN.View"
+        ResizeMode="NoResize" FontFamily="Poppins"
+        DataContext="{StaticResource MainVM}"
+        Name="mainWindow"
+        mc:Ignorable="d">
+    <i:Interaction.Triggers>
+        <i:EventTrigger EventName="Loaded">
+            <i:InvokeCommandAction Command="{Binding LoadedWindowCommand}" 
+                               CommandParameter="{Binding ElementName=mainWindow}"/>
+        </i:EventTrigger>
+    </i:Interaction.Triggers>
+    <!-- By Jeyderht 
+        Subscribe: https://www.youtube.com/channel/UC9di50E_9m9pQcZPxzFqYUA/about
+        -->
+    <Window.Resources>
+        <!-- Storyboard để mở rộng Width của SubNavBar -->
+        <Storyboard x:Key="ExpandNavBarStoryboard">
+            <DoubleAnimation Storyboard.TargetName="SubNavBar"
+                             Storyboard.TargetProperty="Width"
+                             From="0" To="150" Duration="0:0:0.3" />
+        </Storyboard>
+
+        <!-- Storyboard để thu gọn Width của SubNavBar -->
+        <Storyboard x:Key="CollapseNavBarStoryboard">
+            <DoubleAnimation Storyboard.TargetName="SubNavBar"
+                             Storyboard.TargetProperty="Width"
+                             From="150" To="0" Duration="0:0:0.3" />
+        </Storyboard>
+        <!-- Storyboard để mở rộng Width của SubNavBar -->
+        <Storyboard x:Key="ExpandNavBarBaoCaoStoryboard">
+            <DoubleAnimation Storyboard.TargetName="SubBaoCaoNavBar"
+                     Storyboard.TargetProperty="Width"
+                     From="0" To="150" Duration="0:0:0.3" />
+        </Storyboard>
+
+        <!-- Storyboard để thu gọn Width của SubNavBar -->
+        <Storyboard x:Key="CollapseNavBarBaoCaoStoryboard">
+            <DoubleAnimation Storyboard.TargetName="SubBaoCaoNavBar"
+                     Storyboard.TargetProperty="Width"
+                     From="150" To="0" Duration="0:0:0.3" />
+        </Storyboard>
+        <ResourceDictionary Source="\Resources\ButtonResource.xaml" x:Key="ButtonResource"/>
+    </Window.Resources>
+    <Border Background="{DynamicResource PrimaryBackgroundColor}"
+            CornerRadius="8">
+        <Grid>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="Auto"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+
+            <Border Grid.Column="0"
+                    Background="{DynamicResource SecundaryBackgroundColor}"
+                    CornerRadius="8 0 0 8">
+                <Grid x:Name="GridNav" Width="60">
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="65"/>
+                        <RowDefinition Height="*"/>
+                    </Grid.RowDefinitions>
+                    <Grid Grid.Row="0">
+                        <Border 
+                              Margin="3 -3 1 1"
+                              Width="55" Height="45"
+                              HorizontalAlignment="Left"
+                            Background="White"
+                            CornerRadius="2">
+                            <!--<Image Source="/Resources/VCC GROUP (RGB).png" Width="55"/>-->
+                            <!--<Image Source="/Resources/VCC_NoSlogan.jpg" Width="52"/>-->
+                            <Image Source="/Image/images.png" Width="52"/>
+
+                        </Border>
+
+                        <Label Content="IoT Xưởng cao áp"
+                               Foreground="{DynamicResource PrimaryTextColor}"
+                               FontWeight="Bold"
+                               FontSize="16"
+                               VerticalAlignment="Center"
+                               HorizontalAlignment="Left"
+                               Margin="60 0 0 0"/>
+                    </Grid>
+
+                    <!-- Start: MenuItem -->
+                    <StackPanel Grid.Row="1" Margin="-1 10 0 20">
+                        
+                        <!--btnHome-->
+                        <Button x:Name="btnHome" Style="{DynamicResource PopupButtonStyle}">
+                            <i:Interaction.Triggers>
+                                <!-- MouseEnter Event -->
+                                <i:EventTrigger EventName="MouseEnter">
+                                    <i:InvokeCommandAction Command="{Binding MouseEnterHomeCommand}"
+                                                            CommandParameter="{Binding ElementName=btnHome}"/>
+                                </i:EventTrigger>
+
+                                <!-- MouseLeave Event -->
+                                <i:EventTrigger EventName="MouseLeave">
+                                    <i:InvokeCommandAction Command="{Binding MouseLeaveCommand}"/>
+                                </i:EventTrigger>
+                            </i:Interaction.Triggers>
+                            <ctls:MenuItem GroupName="MenuItem" IndicatorBrush="{DynamicResource PrimaryBlueColor}" Icon="{DynamicResource home}" IconWidth="16" Text="Home" VerticalAlignment="Center" Command="{Binding HomeWindowCommand}"/>
+                        </Button>
+                        
+                        <!--btnLine550B-->
+                        <Button x:Name="btnLine550B" Style="{DynamicResource PopupButtonStyle}">
+                            <i:Interaction.Triggers>
+                                <!-- MouseEnter Event -->
+                                <i:EventTrigger EventName="MouseEnter">
+                                    <i:InvokeCommandAction Command="{Binding MouseEnterLine550BCommand}"
+                                                           CommandParameter="{Binding ElementName=btnLine550B}"/>
+                                </i:EventTrigger>
+
+                                <!-- MouseLeave Event -->
+                                <i:EventTrigger EventName="MouseLeave">
+                                    <i:InvokeCommandAction Command="{Binding MouseLeaveCommand}"/>
+                                </i:EventTrigger>
+                            </i:Interaction.Triggers>
+                            <ctls:MenuItem GroupName="MenuItem" IndicatorBrush="{DynamicResource PrimaryBlueColor}" Icon="{DynamicResource 550B}" IconWidth="29" Text="Line 550B" VerticalAlignment="Center" Command="{Binding AsyncLine550BWindowCommand}"/>
+                        </Button>
+                        
+                        <!--btnLine960B-->
+                        <Button x:Name="btnLine960B" Style="{DynamicResource PopupButtonStyle}">
+                            <i:Interaction.Triggers>
+                                <!-- MouseEnter Event -->
+                                <i:EventTrigger EventName="MouseEnter">
+                                    <i:InvokeCommandAction Command="{Binding MouseEnterLine960BCommand}"
+                                                           CommandParameter="{Binding ElementName=btnLine960B}"/>
+                                </i:EventTrigger>
+
+                                <!-- MouseLeave Event -->
+                                <i:EventTrigger EventName="MouseLeave">
+                                    <i:InvokeCommandAction Command="{Binding MouseLeaveCommand}"/>
+                                </i:EventTrigger>
+                            </i:Interaction.Triggers>
+                            <ctls:MenuItem GroupName="MenuItem" IndicatorBrush="{DynamicResource PrimaryBlueColor}" Icon="{DynamicResource 960B}" IconWidth="29" Text="Line 960B" VerticalAlignment="Center" Command="{Binding AsyncLine960BWindowCommand}"/>
+                        </Button>
+                        <!--btnLineSTL-->
+                        <Button x:Name="btnLineSTL" Style="{DynamicResource PopupButtonStyle}">
+                            <i:Interaction.Triggers>
+                                <!-- MouseEnter Event -->
+                                <i:EventTrigger EventName="MouseEnter">
+                                    <i:InvokeCommandAction Command="{Binding MouseEnterLineSTLCommand}"
+                                   CommandParameter="{Binding ElementName=btnLineSTL}"/>
+                                </i:EventTrigger>
+
+                                <!-- MouseLeave Event -->
+                                <i:EventTrigger EventName="MouseLeave">
+                                    <i:InvokeCommandAction Command="{Binding MouseLeaveCommand}"/>
+                                </i:EventTrigger>
+                            </i:Interaction.Triggers>
+                            <ctls:MenuItem GroupName="MenuItem" IndicatorBrush="{DynamicResource PrimaryBlueColor}" Icon="{DynamicResource STL}" IconWidth="25" Text="Line STL" VerticalAlignment="Center"  Command="{Binding AsyncLineSTLWindowCommand}"/>
+                        </Button>
+                        <!--btnLine400B-->
+                        <Button x:Name="btnLine400B" Style="{DynamicResource PopupButtonStyle}">
+                            <i:Interaction.Triggers>
+                                <!-- MouseEnter Event -->
+                                <i:EventTrigger EventName="MouseEnter">
+                                    <i:InvokeCommandAction Command="{Binding MouseEnterLine400BCommand}"
+                                                           CommandParameter="{Binding ElementName=btnLine400B}"/>
+                                </i:EventTrigger>
+
+                                <!-- MouseLeave Event -->
+                                <i:EventTrigger EventName="MouseLeave">
+                                    <i:InvokeCommandAction Command="{Binding MouseLeaveCommand}"/>
+                                </i:EventTrigger>
+                            </i:Interaction.Triggers>
+                            <ctls:MenuItem GroupName="MenuItem" IndicatorBrush="{DynamicResource PrimaryBlueColor}" Icon="{DynamicResource 400B}" IconWidth="29" Text="Line 400B" VerticalAlignment="Center" Command="{Binding AsyncLine400BWindowCommand}"/>
+                        </Button>
+                        
+                        
+
+                        <!--DailyTimeChart-->
+                        <!--<Button x:Name="btnDailyTimeChart" Style="{DynamicResource PopupButtonStyle}" >
+                            <i:Interaction.Triggers>
+                                --><!-- MouseEnter Event --><!--
+                                <i:EventTrigger EventName="MouseEnter">
+                                    <i:InvokeCommandAction Command="{Binding MouseEnterDailyCommand}"
+                                                           CommandParameter="{Binding ElementName=btnDailyTimeChart}"/>
+                                </i:EventTrigger>
+
+                                --><!-- MouseLeave Event --><!--
+                                <i:EventTrigger EventName="MouseLeave">
+                                    <i:InvokeCommandAction Command="{Binding MouseLeaveCommand}"/>
+                                </i:EventTrigger>
+                            </i:Interaction.Triggers>
+                            <ctls:MenuItem GroupName="MenuItem" IndicatorBrush="{DynamicResource PrimaryBlueColor}" Icon="{DynamicResource baocao}" IconWidth="16" Text="Daily Time Chart" VerticalAlignment="Center"/>
+                        </Button>-->
+                        
+                        <!--btnTroubleList-->
+                        <Button x:Name="btnPlan" Style="{DynamicResource PopupButtonStyle}">
+                            <i:Interaction.Triggers>
+                                <!-- MouseEnter Event -->
+                                <i:EventTrigger EventName="MouseEnter">
+                                    <i:InvokeCommandAction Command="{Binding MouseEnterPlanCommand}"
+                                   CommandParameter="{Binding ElementName=btnPlan}"/>
+                                </i:EventTrigger>
+
+                                <!-- MouseLeave Event -->
+                                <i:EventTrigger EventName="MouseLeave">
+                                    <i:InvokeCommandAction Command="{Binding MouseLeaveCommand}"/>
+                                </i:EventTrigger>
+                            </i:Interaction.Triggers>
+                            <ctls:MenuItem GroupName="MenuItem" IndicatorBrush="{DynamicResource PrimaryBlueColor}" Icon="{DynamicResource taisan}" IconWidth="16" Text="Plan and Product" VerticalAlignment="Center" Command="{Binding SettingWindowCommand}"/>
+                        </Button>
+                        <Button x:Name="btnTroubleList" Style="{DynamicResource PopupButtonStyle}">
+                            <i:Interaction.Triggers>
+                                <!-- MouseEnter Event -->
+                                <i:EventTrigger EventName="MouseEnter">
+                                    <i:InvokeCommandAction Command="{Binding MouseEnterTroubleCommand}"
+                                                           CommandParameter="{Binding ElementName=btnTroubleList}"/>
+                                </i:EventTrigger>
+
+                                <!-- MouseLeave Event -->
+                                <i:EventTrigger EventName="MouseLeave">
+                                    <i:InvokeCommandAction Command="{Binding MouseLeaveCommand}"/>
+                                </i:EventTrigger>
+                            </i:Interaction.Triggers>
+                            <ctls:MenuItem GroupName="MenuItem" IndicatorBrush="{DynamicResource PrimaryBlueColor}" Icon="{DynamicResource error}" IconWidth="16" Text="Trouble List" VerticalAlignment="Center" Command="{Binding TroubleWindowCommand}"/>
+                        </Button>
+                        
+                        <!--btnSetting-->
+                        <!--<Button x:Name="btnSetting" Style="{DynamicResource PopupButtonStyle}">
+                            <i:Interaction.Triggers>
+                                --><!-- MouseEnter Event --><!--
+                                <i:EventTrigger EventName="MouseEnter">
+                                    <i:InvokeCommandAction Command="{Binding MouseEnterSettingCommand}"
+                                                           CommandParameter="{Binding ElementName=btnSetting}"/>
+                                </i:EventTrigger>
+
+                                --><!-- MouseLeave Event --><!--
+                                <i:EventTrigger EventName="MouseLeave">
+                                    <i:InvokeCommandAction Command="{Binding MouseLeaveCommand}"/>
+                                </i:EventTrigger>
+                            </i:Interaction.Triggers>
+                            <ctls:MenuItem GroupName="MenuItem" IndicatorBrush="{DynamicResource PrimaryBlueColor}" Icon="{DynamicResource settings}" IconWidth="16" Text="Setting" VerticalAlignment="Center" Command="{Binding SettingWindowCommand}"/>
+                        </Button>-->
+                        
+                    </StackPanel>
+                    <StackPanel Grid.Row="3" VerticalAlignment="Bottom" Margin="0 0 0 20">
+                        <TextBlock FontWeight="Bold" FontSize="14" Foreground="White" Text="PLC" HorizontalAlignment="Center" Margin="0 0 0 5"/>
+                        <Canvas Height="30" Width="30">
+                            <Ellipse Canvas.Left="0" Canvas.Top="0" Width="30" Height="30" StrokeThickness="0.5" Stroke="Gray">
+                                <Ellipse.Fill>
+                                    <LinearGradientBrush StartPoint="0.5,1" EndPoint="1,0" SpreadMethod="Pad">
+                                        <GradientStop Color="#FF071923" Offset="0"></GradientStop>
+                                        <GradientStop Color="White" Offset="1"></GradientStop>
+                                    </LinearGradientBrush>
+                                </Ellipse.Fill>
+                            </Ellipse>
+                            <Ellipse Canvas.Left="2.75" Canvas.Top="2.75" Width="25" Height="25" StrokeThickness="0.5" Stroke="Gray">
+                                <Ellipse.Fill>
+                                    <LinearGradientBrush StartPoint="1.5,1" EndPoint="0,1" SpreadMethod="Pad">
+                                        <GradientStop Color="#FF071923" Offset="0"></GradientStop>
+                                        <GradientStop Color="White" Offset="1"></GradientStop>
+                                    </LinearGradientBrush>
+                                </Ellipse.Fill>
+                            </Ellipse>
+                            <Ellipse Canvas.Left="4.75" Canvas.Top="4.75" Width="21" Height="21" StrokeThickness="0.5" Stroke="Black">
+                                <Ellipse.Fill>
+                                    <RadialGradientBrush Center="0.6,0.35" GradientOrigin="0.6,0.35" RadiusX="0.67" RadiusY="0.67">
+                                        <RadialGradientBrush.RelativeTransform>
+                                            <TransformGroup>
+                                                <ScaleTransform CenterX="0.6" CenterY="0.35" ScaleX="1" ScaleY="1"></ScaleTransform>
+                                                <SkewTransform AngleX="0" AngleY="0" CenterX="0.6" CenterY="0.35" ></SkewTransform>
+                                                <RotateTransform Angle="4.447" CenterX="0.6" CenterY="0.35" ></RotateTransform>
+                                                <TranslateTransform X="0" Y="0"></TranslateTransform>
+                                            </TransformGroup>
+                                        </RadialGradientBrush.RelativeTransform>
+                                        <GradientStop Color="White" Offset="0"></GradientStop>
+                                        <GradientStop Color="{Binding PLCStatusColor}" Offset="1"></GradientStop>
+                                    </RadialGradientBrush>
+                                </Ellipse.Fill>
+                            </Ellipse>
+                        </Canvas>
+                    </StackPanel>
+                    
+                    <!-- End: MenuItem -->
+                    
+                    <!-- Start: Popup User Control -->
+                    <Popup x:Name="Popup" AllowsTransparency="True" Placement="Right" 
+               PlacementTarget="{Binding CurrentPlacementTarget}"  HorizontalOffset="0" VerticalOffset="10" IsOpen="{Binding IsPopupOpen, Mode=TwoWay}">
+                        <ctls:UserPopup DataContext="{Binding}" PopupText="{Binding PopupText}" Foreground="{DynamicResource PrimaryTextColor}"/>
+                    </Popup>
+                    <!-- End: Popup User Control -->
+                    
+                </Grid>
+            </Border>
+
+            <Grid Grid.Column="1">
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="40"/>
+                    <RowDefinition Height="*"/>
+                </Grid.RowDefinitions>
+                <!--SubNav550B-->
+                <Border Grid.Row="2" x:Name="SubLine550BNavBar" 
+                        Background="{DynamicResource SecundaryBackgroundColor}" 
+                        Width="{Binding SubLine550BNavBarWidth}" Height="460" 
+                        HorizontalAlignment="Left" 
+                        VerticalAlignment="Top"
+                        Margin="0 90 0 0"
+                        BorderBrush="White"
+                        BorderThickness="1"
+                        Panel.ZIndex="99">
+                    <!--<Border Grid.Row="2" x:Name="SubLine550BNavBar" 
+        Background="{DynamicResource SecundaryBackgroundColor}" 
+        Width="200" Height="520" 
+        HorizontalAlignment="Left" 
+        VerticalAlignment="Top"
+        Margin="0 90 0 0"
+        BorderBrush="White"
+        BorderThickness="1"
+        Panel.ZIndex="99">-->
+                    <i:Interaction.Triggers>
+                        <!-- MouseEnter Event -->
+                        <i:EventTrigger EventName="MouseEnter">
+                            <i:InvokeCommandAction Command="{Binding ShowSubNavBarCommand}"
+                               CommandParameter="{Binding ElementName=SubLine550BNavBar}"/>
+                        </i:EventTrigger>
+
+                        <!-- MouseLeave Event -->
+                        <i:EventTrigger EventName="MouseLeave">
+                            <i:InvokeCommandAction Command="{Binding HideSubNavBarCommand}"/>
+                        </i:EventTrigger>
+                    </i:Interaction.Triggers>
+                    <StackPanel>
+                        <TextBlock FontWeight="Bold" FontSize="14" Foreground="White" Text="LINE 550B" Margin="4,5,0,5"/>
+                        <StackPanel Orientation="Horizontal">
+                            <Button Style="{DynamicResource SuvNavButtonsStyle}">
+                                <ctls:SubMenuItem GroupName="MenuItem" IndicatorBrush="{DynamicResource PrimaryBlueColor}" Text="Máy Cắt Dây" VerticalAlignment="Center" Command="{Binding AsyncbtnMayCatDay_550BCommand}"/>
+                            </Button>
+                            <Ellipse Canvas.Left="4.75" Canvas.Top="4.75" Width="13" Height="13" StrokeThickness="0.5" Stroke="Black">
+                                <Ellipse.Fill>
+                                    <RadialGradientBrush Center="0.6,0.35" GradientOrigin="0.6,0.35" RadiusX="0.67" RadiusY="0.67">
+                                        <RadialGradientBrush.RelativeTransform>
+                                            <TransformGroup>
+                                                <ScaleTransform CenterX="0.6" CenterY="0.35" ScaleX="1" ScaleY="1"></ScaleTransform>
+                                                <SkewTransform AngleX="0" AngleY="0" CenterX="0.6" CenterY="0.35" ></SkewTransform>
+                                                <RotateTransform Angle="4.447" CenterX="0.6" CenterY="0.35" ></RotateTransform>
+                                                <TranslateTransform X="0" Y="0"></TranslateTransform>
+                                            </TransformGroup>
+                                        </RadialGradientBrush.RelativeTransform>
+                                        <GradientStop Color="White" Offset="0"></GradientStop>
+                                        <GradientStop Color="{Binding Light_550BMayCatDay}" Offset="1"></GradientStop>
+                                    </RadialGradientBrush>
+                                </Ellipse.Fill>
+                            </Ellipse>
+                        </StackPanel>
+                        <StackPanel Orientation="Horizontal">
+                            <Button Style="{DynamicResource SuvNavButtonsStyle}">
+                                <ctls:SubMenuItem GroupName="MenuItem" IndicatorBrush="{DynamicResource PrimaryBlueColor}" Text="Máy Luồn Ống 1" VerticalAlignment="Center" Command="{Binding AsyncbtnMayLuonOng1_550BCommand}"/>
+                            </Button>
+                            <Ellipse Canvas.Left="4.75" Canvas.Top="4.75" Width="13" Height="13" StrokeThickness="0.5" Stroke="Black">
+                                <Ellipse.Fill>
+                                    <RadialGradientBrush Center="0.6,0.35" GradientOrigin="0.6,0.35" RadiusX="0.67" RadiusY="0.67">
+                                        <RadialGradientBrush.RelativeTransform>
+                                            <TransformGroup>
+                                                <ScaleTransform CenterX="0.6" CenterY="0.35" ScaleX="1" ScaleY="1"></ScaleTransform>
+                                                <SkewTransform AngleX="0" AngleY="0" CenterX="0.6" CenterY="0.35" ></SkewTransform>
+                                                <RotateTransform Angle="4.447" CenterX="0.6" CenterY="0.35" ></RotateTransform>
+                                                <TranslateTransform X="0" Y="0"></TranslateTransform>
+                                            </TransformGroup>
+                                        </RadialGradientBrush.RelativeTransform>
+                                        <GradientStop Color="White" Offset="0"></GradientStop>
+                                        <GradientStop Color="{Binding Light_550BMayLuonOng1}" Offset="1"></GradientStop>
+                                    </RadialGradientBrush>
+                                </Ellipse.Fill>
+                            </Ellipse>
+                        </StackPanel>
+                        
+                        <StackPanel Orientation="Horizontal">
+                        <Button Style="{DynamicResource SuvNavButtonsStyle}">
+                                <ctls:SubMenuItem GroupName="MenuItem" IndicatorBrush="{DynamicResource PrimaryBlueColor}" Text="Máy Luồn Ống 2" VerticalAlignment="Center" Command="{Binding AsyncbtnMayLuonOng2_550BCommand}"/>
+                        </Button>
+                        <Ellipse Canvas.Left="4.75" Canvas.Top="4.75" Width="13" Height="13" StrokeThickness="0.5" Stroke="Black">
+                            <Ellipse.Fill>
+                                <RadialGradientBrush Center="0.6,0.35" GradientOrigin="0.6,0.35" RadiusX="0.67" RadiusY="0.67">
+                                    <RadialGradientBrush.RelativeTransform>
+                                        <TransformGroup>
+                                            <ScaleTransform CenterX="0.6" CenterY="0.35" ScaleX="1" ScaleY="1"></ScaleTransform>
+                                            <SkewTransform AngleX="0" AngleY="0" CenterX="0.6" CenterY="0.35" ></SkewTransform>
+                                            <RotateTransform Angle="4.447" CenterX="0.6" CenterY="0.35" ></RotateTransform>
+                                            <TranslateTransform X="0" Y="0"></TranslateTransform>
+                                        </TransformGroup>
+                                    </RadialGradientBrush.RelativeTransform>
+                                    <GradientStop Color="White" Offset="0"></GradientStop>
+                                        <GradientStop Color="{Binding Light_550BMayLuonOng2}" Offset="1"></GradientStop>
+                                </RadialGradientBrush>
+                            </Ellipse.Fill>
+                        </Ellipse>
+                    </StackPanel>
+                        <StackPanel Orientation="Horizontal">
+                            <Button Style="{DynamicResource SuvNavButtonsStyle}">
+                                <ctls:SubMenuItem GroupName="MenuItem" IndicatorBrush="{DynamicResource PrimaryBlueColor}" Text="Máy Chọn Tuyp 1" VerticalAlignment="Center" Command="{Binding AsyncbtnMayChonTuyp1_550BCommand}"/>
+                            </Button>
+                            <Ellipse Canvas.Left="4.75" Canvas.Top="4.75" Width="13" Height="13" StrokeThickness="0.5" Stroke="Black">
+                                <Ellipse.Fill>
+                                    <RadialGradientBrush Center="0.6,0.35" GradientOrigin="0.6,0.35" RadiusX="0.67" RadiusY="0.67">
+                                        <RadialGradientBrush.RelativeTransform>
+                                            <TransformGroup>
+                                                <ScaleTransform CenterX="0.6" CenterY="0.35" ScaleX="1" ScaleY="1"></ScaleTransform>
+                                                <SkewTransform AngleX="0" AngleY="0" CenterX="0.6" CenterY="0.35" ></SkewTransform>
+                                                <RotateTransform Angle="4.447" CenterX="0.6" CenterY="0.35" ></RotateTransform>
+                                                <TranslateTransform X="0" Y="0"></TranslateTransform>
+                                            </TransformGroup>
+                                        </RadialGradientBrush.RelativeTransform>
+                                        <GradientStop Color="White" Offset="0"></GradientStop>
+                                        <GradientStop Color="{Binding Light_550BMayChonTuyp1}" Offset="1"></GradientStop>
+                                    </RadialGradientBrush>
+                                </Ellipse.Fill>
+                            </Ellipse>
+                        </StackPanel>
+                        
+                        <StackPanel Orientation="Horizontal">
+                            <Button Style="{DynamicResource SuvNavButtonsStyle}">
+                                <ctls:SubMenuItem GroupName="MenuItem" IndicatorBrush="{DynamicResource PrimaryBlueColor}" Text="Máy Chọn Tuyp 2" VerticalAlignment="Center" Command="{Binding AsyncbtnMayChonTuyp2_550BCommand}"/>
+                            </Button>
+                            <Ellipse Canvas.Left="4.75" Canvas.Top="4.75" Width="13" Height="13" StrokeThickness="0.5" Stroke="Black">
+                                <Ellipse.Fill>
+                                    <RadialGradientBrush Center="0.6,0.35" GradientOrigin="0.6,0.35" RadiusX="0.67" RadiusY="0.67">
+                                        <RadialGradientBrush.RelativeTransform>
+                                            <TransformGroup>
+                                                <ScaleTransform CenterX="0.6" CenterY="0.35" ScaleX="1" ScaleY="1"></ScaleTransform>
+                                                <SkewTransform AngleX="0" AngleY="0" CenterX="0.6" CenterY="0.35" ></SkewTransform>
+                                                <RotateTransform Angle="4.447" CenterX="0.6" CenterY="0.35" ></RotateTransform>
+                                                <TranslateTransform X="0" Y="0"></TranslateTransform>
+                                            </TransformGroup>
+                                        </RadialGradientBrush.RelativeTransform>
+                                        <GradientStop Color="White" Offset="0"></GradientStop>
+                                        <GradientStop Color="{Binding Light_550BMayChonTuyp2}" Offset="1"></GradientStop>
+                                    </RadialGradientBrush>
+                                </Ellipse.Fill>
+                            </Ellipse>
+                        </StackPanel>
+                        <!--<StackPanel Orientation="Horizontal">
+                            <Button Style="{DynamicResource SuvNavButtonsStyle}">
+                                <ctls:SubMenuItem GroupName="MenuItem" IndicatorBrush="{DynamicResource PrimaryBlueColor}" Text="Máy Bao Ép INV 2" VerticalAlignment="Center" Command="{Binding AsyncbtnMayBaoEpINV2_550BCommand}"/>
+                            </Button>
+                            <Ellipse Canvas.Left="4.75" Canvas.Top="4.75" Width="13" Height="13" StrokeThickness="0.5" Stroke="Black">
+                                <Ellipse.Fill>
+                                    <RadialGradientBrush Center="0.6,0.35" GradientOrigin="0.6,0.35" RadiusX="0.67" RadiusY="0.67">
+                                        <RadialGradientBrush.RelativeTransform>
+                                            <TransformGroup>
+                                                <ScaleTransform CenterX="0.6" CenterY="0.35" ScaleX="1" ScaleY="1"></ScaleTransform>
+                                                <SkewTransform AngleX="0" AngleY="0" CenterX="0.6" CenterY="0.35" ></SkewTransform>
+                                                <RotateTransform Angle="4.447" CenterX="0.6" CenterY="0.35" ></RotateTransform>
+                                                <TranslateTransform X="0" Y="0"></TranslateTransform>
+                                            </TransformGroup>
+                                        </RadialGradientBrush.RelativeTransform>
+                                        <GradientStop Color="White" Offset="0"></GradientStop>
+                                        <GradientStop Color="{Binding Light_550BMayBaoEpINV2}" Offset="1"></GradientStop>
+                                    </RadialGradientBrush>
+                                </Ellipse.Fill>
+                            </Ellipse>
+                        </StackPanel>
+                        <StackPanel Orientation="Horizontal">
+                            <Button Style="{DynamicResource SuvNavButtonsStyle}">
+                                <ctls:SubMenuItem GroupName="MenuItem" IndicatorBrush="{DynamicResource PrimaryBlueColor}" Text="Máy Bao Ép MG 2" VerticalAlignment="Center" Command="{Binding AsyncbtnMayBaoEpMG2_550BCommand}"/>
+                            </Button>
+                            <Ellipse Canvas.Left="4.75" Canvas.Top="4.75" Width="13" Height="13" StrokeThickness="0.5" Stroke="Black">
+                                <Ellipse.Fill>
+                                    <RadialGradientBrush Center="0.6,0.35" GradientOrigin="0.6,0.35" RadiusX="0.67" RadiusY="0.67">
+                                        <RadialGradientBrush.RelativeTransform>
+                                            <TransformGroup>
+                                                <ScaleTransform CenterX="0.6" CenterY="0.35" ScaleX="1" ScaleY="1"></ScaleTransform>
+                                                <SkewTransform AngleX="0" AngleY="0" CenterX="0.6" CenterY="0.35" ></SkewTransform>
+                                                <RotateTransform Angle="4.447" CenterX="0.6" CenterY="0.35" ></RotateTransform>
+                                                <TranslateTransform X="0" Y="0"></TranslateTransform>
+                                            </TransformGroup>
+                                        </RadialGradientBrush.RelativeTransform>
+                                        <GradientStop Color="White" Offset="0"></GradientStop>
+                                        <GradientStop Color="{Binding Light_550BMayBaoEpMG2}" Offset="1"></GradientStop>
+                                    </RadialGradientBrush>
+                                </Ellipse.Fill>
+                            </Ellipse>
+                        </StackPanel>-->
+                        
+                       
+                        
+                        
+                        
+                        <StackPanel Orientation="Horizontal">
+                            <Button Style="{DynamicResource SuvNavButtonsStyle}">
+                                <ctls:SubMenuItem GroupName="MenuItem" IndicatorBrush="{DynamicResource PrimaryBlueColor}" Text="Máy Co Ống 1" VerticalAlignment="Center" Command="{Binding AsyncbtnMayCoOng1_550BCommand}"/>
+                            </Button>
+                            <Ellipse Canvas.Left="4.75" Canvas.Top="4.75" Width="13" Height="13" StrokeThickness="0.5" Stroke="Black">
+                                <Ellipse.Fill>
+                                    <RadialGradientBrush Center="0.6,0.35" GradientOrigin="0.6,0.35" RadiusX="0.67" RadiusY="0.67">
+                                        <RadialGradientBrush.RelativeTransform>
+                                            <TransformGroup>
+                                                <ScaleTransform CenterX="0.6" CenterY="0.35" ScaleX="1" ScaleY="1"></ScaleTransform>
+                                                <SkewTransform AngleX="0" AngleY="0" CenterX="0.6" CenterY="0.35" ></SkewTransform>
+                                                <RotateTransform Angle="4.447" CenterX="0.6" CenterY="0.35" ></RotateTransform>
+                                                <TranslateTransform X="0" Y="0"></TranslateTransform>
+                                            </TransformGroup>
+                                        </RadialGradientBrush.RelativeTransform>
+                                        <GradientStop Color="White" Offset="0"></GradientStop>
+                                        <GradientStop Color="{Binding Light_550BMayCoOng1}" Offset="1"></GradientStop>
+                                    </RadialGradientBrush>
+                                </Ellipse.Fill>
+                            </Ellipse>
+                        </StackPanel>
+                        
+                        <StackPanel Orientation="Horizontal">
+                            <Button Style="{DynamicResource SuvNavButtonsStyle}">
+                                <ctls:SubMenuItem GroupName="MenuItem" IndicatorBrush="{DynamicResource PrimaryBlueColor}" Text="Máy Co Ống 2" VerticalAlignment="Center" Command="{Binding AsyncbtnMayCoOng2_550BCommand}"/>
+                            </Button>
+                            <Ellipse Canvas.Left="4.75" Canvas.Top="4.75" Width="13" Height="13" StrokeThickness="0.5" Stroke="Black">
+                                <Ellipse.Fill>
+                                    <RadialGradientBrush Center="0.6,0.35" GradientOrigin="0.6,0.35" RadiusX="0.67" RadiusY="0.67">
+                                        <RadialGradientBrush.RelativeTransform>
+                                            <TransformGroup>
+                                                <ScaleTransform CenterX="0.6" CenterY="0.35" ScaleX="1" ScaleY="1"></ScaleTransform>
+                                                <SkewTransform AngleX="0" AngleY="0" CenterX="0.6" CenterY="0.35" ></SkewTransform>
+                                                <RotateTransform Angle="4.447" CenterX="0.6" CenterY="0.35" ></RotateTransform>
+                                                <TranslateTransform X="0" Y="0"></TranslateTransform>
+                                            </TransformGroup>
+                                        </RadialGradientBrush.RelativeTransform>
+                                        <GradientStop Color="White" Offset="0"></GradientStop>
+                                        <GradientStop Color="{Binding Light_550BMayCoOng2}" Offset="1"></GradientStop>
+                                    </RadialGradientBrush>
+                                </Ellipse.Fill>
+                            </Ellipse>
+                        </StackPanel>
+                        
+                        <StackPanel Orientation="Horizontal">
+                            <Button Style="{DynamicResource SuvNavButtonsStyle}">
+                                <ctls:SubMenuItem GroupName="MenuItem" IndicatorBrush="{DynamicResource PrimaryBlueColor}" Text="Máy Bôi Keo 1" VerticalAlignment="Center" Command="{Binding AsyncbtnMayBoiKeo1_550BCommand}"/>
+                            </Button>
+                            <Ellipse Canvas.Left="4.75" Canvas.Top="4.75" Width="13" Height="13" StrokeThickness="0.5" Stroke="Black">
+                                <Ellipse.Fill>
+                                    <RadialGradientBrush Center="0.6,0.35" GradientOrigin="0.6,0.35" RadiusX="0.67" RadiusY="0.67">
+                                        <RadialGradientBrush.RelativeTransform>
+                                            <TransformGroup>
+                                                <ScaleTransform CenterX="0.6" CenterY="0.35" ScaleX="1" ScaleY="1"></ScaleTransform>
+                                                <SkewTransform AngleX="0" AngleY="0" CenterX="0.6" CenterY="0.35" ></SkewTransform>
+                                                <RotateTransform Angle="4.447" CenterX="0.6" CenterY="0.35" ></RotateTransform>
+                                                <TranslateTransform X="0" Y="0"></TranslateTransform>
+                                            </TransformGroup>
+                                        </RadialGradientBrush.RelativeTransform>
+                                        <GradientStop Color="White" Offset="0"></GradientStop>
+                                        <GradientStop Color="{Binding Light_550BMayBoiKeo1}" Offset="1"></GradientStop>
+                                    </RadialGradientBrush>
+                                </Ellipse.Fill>
+                            </Ellipse>
+                        </StackPanel>
+                        
+                        <StackPanel Orientation="Horizontal">
+                            <Button Style="{DynamicResource SuvNavButtonsStyle}">
+                                <ctls:SubMenuItem GroupName="MenuItem" IndicatorBrush="{DynamicResource PrimaryBlueColor}" Text="Máy Bôi Keo 2" VerticalAlignment="Center" Command="{Binding AsyncbtnMayBoiKeo2_550BCommand}"/>
+                            </Button>
+                            <Ellipse Canvas.Left="4.75" Canvas.Top="4.75" Width="13" Height="13" StrokeThickness="0.5" Stroke="Black">
+                                <Ellipse.Fill>
+                                    <RadialGradientBrush Center="0.6,0.35" GradientOrigin="0.6,0.35" RadiusX="0.67" RadiusY="0.67">
+                                        <RadialGradientBrush.RelativeTransform>
+                                            <TransformGroup>
+                                                <ScaleTransform CenterX="0.6" CenterY="0.35" ScaleX="1" ScaleY="1"></ScaleTransform>
+                                                <SkewTransform AngleX="0" AngleY="0" CenterX="0.6" CenterY="0.35" ></SkewTransform>
+                                                <RotateTransform Angle="4.447" CenterX="0.6" CenterY="0.35" ></RotateTransform>
+                                                <TranslateTransform X="0" Y="0"></TranslateTransform>
+                                            </TransformGroup>
+                                        </RadialGradientBrush.RelativeTransform>
+                                        <GradientStop Color="White" Offset="0"></GradientStop>
+                                        <GradientStop Color="{Binding Light_550BMayBoiKeo2}" Offset="1"></GradientStop>
+                                    </RadialGradientBrush>
+                                </Ellipse.Fill>
+                            </Ellipse>
+                        </StackPanel>
+                        
+                        <StackPanel Orientation="Horizontal">
+                            <Button Style="{DynamicResource SuvNavButtonsStyle}">
+                                <ctls:SubMenuItem GroupName="MenuItem" IndicatorBrush="{DynamicResource PrimaryBlueColor}" Text="Máy Cắt Lưới" VerticalAlignment="Center" Command="{Binding AsyncbtnMayCatLuoi_550BCommand}"/>
+                            </Button>
+                            <Ellipse Canvas.Left="4.75" Canvas.Top="4.75" Width="13" Height="13" StrokeThickness="0.5" Stroke="Black">
+                                <Ellipse.Fill>
+                                    <RadialGradientBrush Center="0.6,0.35" GradientOrigin="0.6,0.35" RadiusX="0.67" RadiusY="0.67">
+                                        <RadialGradientBrush.RelativeTransform>
+                                            <TransformGroup>
+                                                <ScaleTransform CenterX="0.6" CenterY="0.35" ScaleX="1" ScaleY="1"></ScaleTransform>
+                                                <SkewTransform AngleX="0" AngleY="0" CenterX="0.6" CenterY="0.35" ></SkewTransform>
+                                                <RotateTransform Angle="4.447" CenterX="0.6" CenterY="0.35" ></RotateTransform>
+                                                <TranslateTransform X="0" Y="0"></TranslateTransform>
+                                            </TransformGroup>
+                                        </RadialGradientBrush.RelativeTransform>
+                                        <GradientStop Color="White" Offset="0"></GradientStop>
+                                        <GradientStop Color="{Binding Light_550BMayCatLuoi}" Offset="1"></GradientStop>
+                                    </RadialGradientBrush>
+                                </Ellipse.Fill>
+                            </Ellipse>
+                        </StackPanel>
+                        
+                        <StackPanel Orientation="Horizontal">
+                            <Button Style="{DynamicResource SuvNavButtonsStyle}">
+                                <ctls:SubMenuItem GroupName="MenuItem" IndicatorBrush="{DynamicResource PrimaryBlueColor}" Text="Máy Dập Bracket" VerticalAlignment="Center" Command="{Binding AsyncbtnDapBRK_550BCommand}"/>
+                            </Button>
+                            <Ellipse Canvas.Left="4.75" Canvas.Top="4.75" Width="13" Height="13" StrokeThickness="0.5" Stroke="Black">
+                                <Ellipse.Fill>
+                                    <RadialGradientBrush Center="0.6,0.35" GradientOrigin="0.6,0.35" RadiusX="0.67" RadiusY="0.67">
+                                        <RadialGradientBrush.RelativeTransform>
+                                            <TransformGroup>
+                                                <ScaleTransform CenterX="0.6" CenterY="0.35" ScaleX="1" ScaleY="1"></ScaleTransform>
+                                                <SkewTransform AngleX="0" AngleY="0" CenterX="0.6" CenterY="0.35" ></SkewTransform>
+                                                <RotateTransform Angle="4.447" CenterX="0.6" CenterY="0.35" ></RotateTransform>
+                                                <TranslateTransform X="0" Y="0"></TranslateTransform>
+                                            </TransformGroup>
+                                        </RadialGradientBrush.RelativeTransform>
+                                        <GradientStop Color="White" Offset="0"></GradientStop>
+                                        <GradientStop Color="{Binding Light_550BMayDapBRK}" Offset="1"></GradientStop>
+                                    </RadialGradientBrush>
+                                </Ellipse.Fill>
+                            </Ellipse>
+                        </StackPanel>
+                        
+                        <StackPanel Orientation="Horizontal">
+                            <Button Style="{DynamicResource SuvNavButtonsStyle}">
+                                <ctls:SubMenuItem GroupName="MenuItem" IndicatorBrush="{DynamicResource PrimaryBlueColor}" Text="Máy Siết Ốc" VerticalAlignment="Center" Command="{Binding AsyncbtnMaySietOc_550BCommand}"/>
+                            </Button>
+                            <Ellipse Canvas.Left="4.75" Canvas.Top="4.75" Width="13" Height="13" StrokeThickness="0.5" Stroke="Black">
+                                <Ellipse.Fill>
+                                    <RadialGradientBrush Center="0.6,0.35" GradientOrigin="0.6,0.35" RadiusX="0.67" RadiusY="0.67">
+                                        <RadialGradientBrush.RelativeTransform>
+                                            <TransformGroup>
+                                                <ScaleTransform CenterX="0.6" CenterY="0.35" ScaleX="1" ScaleY="1"></ScaleTransform>
+                                                <SkewTransform AngleX="0" AngleY="0" CenterX="0.6" CenterY="0.35" ></SkewTransform>
+                                                <RotateTransform Angle="4.447" CenterX="0.6" CenterY="0.35" ></RotateTransform>
+                                                <TranslateTransform X="0" Y="0"></TranslateTransform>
+                                            </TransformGroup>
+                                        </RadialGradientBrush.RelativeTransform>
+                                        <GradientStop Color="White" Offset="0"></GradientStop>
+                                        <GradientStop Color="{Binding Light_550BMaySietOc}" Offset="1"></GradientStop>
+                                    </RadialGradientBrush>
+                                </Ellipse.Fill>
+                            </Ellipse>
+                        </StackPanel>
+                        
+                        <StackPanel Orientation="Horizontal">
+                            <Button Style="{DynamicResource SuvNavButtonsStyle}">
+                                <ctls:SubMenuItem GroupName="MenuItem" IndicatorBrush="{DynamicResource PrimaryBlueColor}" Text="Máy Gắn Gioăng" VerticalAlignment="Center" Command="{Binding AsyncbtnMayGanGioang_550BCommand}"/>
+                            </Button>
+                            <Ellipse Canvas.Left="4.75" Canvas.Top="4.75" Width="13" Height="13" StrokeThickness="0.5" Stroke="Black">
+                                <Ellipse.Fill>
+                                    <RadialGradientBrush Center="0.6,0.35" GradientOrigin="0.6,0.35" RadiusX="0.67" RadiusY="0.67">
+                                        <RadialGradientBrush.RelativeTransform>
+                                            <TransformGroup>
+                                                <ScaleTransform CenterX="0.6" CenterY="0.35" ScaleX="1" ScaleY="1"></ScaleTransform>
+                                                <SkewTransform AngleX="0" AngleY="0" CenterX="0.6" CenterY="0.35" ></SkewTransform>
+                                                <RotateTransform Angle="4.447" CenterX="0.6" CenterY="0.35" ></RotateTransform>
+                                                <TranslateTransform X="0" Y="0"></TranslateTransform>
+                                            </TransformGroup>
+                                        </RadialGradientBrush.RelativeTransform>
+                                        <GradientStop Color="White" Offset="0"></GradientStop>
+                                        <GradientStop Color="{Binding Light_550BMayGanGioang}" Offset="1"></GradientStop>
+                                    </RadialGradientBrush>
+                                </Ellipse.Fill>
+                            </Ellipse>
+                        </StackPanel>
+                        
+                        <StackPanel Orientation="Horizontal">
+                            <Button Style="{DynamicResource SuvNavButtonsStyle}">
+                                <ctls:SubMenuItem GroupName="MenuItem" IndicatorBrush="{DynamicResource PrimaryBlueColor}" Text="Máy Kiểm Tra Tự Động" VerticalAlignment="Center" Command="{Binding AsyncbtnMayKTAuto_550BCommand}"/>
+                            </Button>
+                            <Ellipse Canvas.Left="4.75" Canvas.Top="4.75" Width="13" Height="13" StrokeThickness="0.5" Stroke="Black">
+                                <Ellipse.Fill>
+                                    <RadialGradientBrush Center="0.6,0.35" GradientOrigin="0.6,0.35" RadiusX="0.67" RadiusY="0.67">
+                                        <RadialGradientBrush.RelativeTransform>
+                                            <TransformGroup>
+                                                <ScaleTransform CenterX="0.6" CenterY="0.35" ScaleX="1" ScaleY="1"></ScaleTransform>
+                                                <SkewTransform AngleX="0" AngleY="0" CenterX="0.6" CenterY="0.35" ></SkewTransform>
+                                                <RotateTransform Angle="4.447" CenterX="0.6" CenterY="0.35" ></RotateTransform>
+                                                <TranslateTransform X="0" Y="0"></TranslateTransform>
+                                            </TransformGroup>
+                                        </RadialGradientBrush.RelativeTransform>
+                                        <GradientStop Color="White" Offset="0"></GradientStop>
+                                        <GradientStop Color="{Binding Light_550BMayKTAuto}" Offset="1"></GradientStop>
+                                    </RadialGradientBrush>
+                                </Ellipse.Fill>
+                            </Ellipse>
+                        </StackPanel>
+                        
+                    </StackPanel>
+                </Border>
+                <!--SubNav960B-->
+                <Border Grid.Row="2" x:Name="SubLine960BNavBar" 
+                        Background="{DynamicResource SecundaryBackgroundColor}" 
+                        Width="{Binding SubLine960BNavBarWidth}" Height="420" 
+                        HorizontalAlignment="Left" 
+                        VerticalAlignment="Top"
+                        Margin="0 140 0 0"
+                        BorderBrush="White"
+                        BorderThickness="1"
+                        Panel.ZIndex="99">
+                <!--<Border Grid.Row="2" x:Name="SubLine960BNavBar" 
+        Background="{DynamicResource SecundaryBackgroundColor}" 
+        Width="200" Height="420" 
+        HorizontalAlignment="Left" 
+        VerticalAlignment="Top"
+        Margin="0 140 0 0"
+        BorderBrush="White"
+        BorderThickness="1"
+        Panel.ZIndex="99">-->
+                    <i:Interaction.Triggers>
+                        <!-- MouseEnter Event -->
+                        <i:EventTrigger EventName="MouseEnter">
+                            <i:InvokeCommandAction Command="{Binding ShowSubLine960BNavBarCommand}"
+       CommandParameter="{Binding ElementName=SubLine400BNavBar}"/>
+                        </i:EventTrigger>
+
+                        <!-- MouseLeave Event -->
+                        <i:EventTrigger EventName="MouseLeave">
+                            <i:InvokeCommandAction Command="{Binding HideSubLine960BNavBarCommand}"/>
+                        </i:EventTrigger>
+                    </i:Interaction.Triggers>
+                    <StackPanel>
+                        <TextBlock FontWeight="Bold" FontSize="14" Foreground="White" Text="LINE 960B" Margin="4,5,0,5"/>
+                        
+                        <StackPanel Orientation="Horizontal">
+                            <Button Style="{DynamicResource SuvNavButtonsStyle}">
+                                <ctls:SubMenuItem GroupName="MenuItem" IndicatorBrush="{DynamicResource PrimaryBlueColor}" Text="Máy Cắt Dây" VerticalAlignment="Center" Command="{Binding AsyncbtnMayCatDay_960BCommand}"/>
+                            </Button>
+                            <Ellipse Canvas.Left="4.75" Canvas.Top="4.75" Width="13" Height="13" StrokeThickness="0.5" Stroke="Black">
+                                <Ellipse.Fill>
+                                    <RadialGradientBrush Center="0.6,0.35" GradientOrigin="0.6,0.35" RadiusX="0.67" RadiusY="0.67">
+                                        <RadialGradientBrush.RelativeTransform>
+                                            <TransformGroup>
+                                                <ScaleTransform CenterX="0.6" CenterY="0.35" ScaleX="1" ScaleY="1"></ScaleTransform>
+                                                <SkewTransform AngleX="0" AngleY="0" CenterX="0.6" CenterY="0.35" ></SkewTransform>
+                                                <RotateTransform Angle="4.447" CenterX="0.6" CenterY="0.35" ></RotateTransform>
+                                                <TranslateTransform X="0" Y="0"></TranslateTransform>
+                                            </TransformGroup>
+                                        </RadialGradientBrush.RelativeTransform>
+                                        <GradientStop Color="White" Offset="0"></GradientStop>
+                                        <GradientStop Color="{Binding Light_960BMayCatDay}" Offset="1"></GradientStop>
+                                    </RadialGradientBrush>
+                                </Ellipse.Fill>
+                            </Ellipse>
+                        </StackPanel>
+
+                        <StackPanel Orientation="Horizontal">
+                            <Button Style="{DynamicResource SuvNavButtonsStyle}">
+                                <ctls:SubMenuItem GroupName="MenuItem" IndicatorBrush="{DynamicResource PrimaryBlueColor}" Text="Máy Lột Vỏ" VerticalAlignment="Center" Command="{Binding AsyncbtnMayLotVo_960BCommand}"/>
+                            </Button>
+                            <Ellipse Canvas.Left="4.75" Canvas.Top="4.75" Width="13" Height="13" StrokeThickness="0.5" Stroke="Black">
+                                <Ellipse.Fill>
+                                    <RadialGradientBrush Center="0.6,0.35" GradientOrigin="0.6,0.35" RadiusX="0.67" RadiusY="0.67">
+                                        <RadialGradientBrush.RelativeTransform>
+                                            <TransformGroup>
+                                                <ScaleTransform CenterX="0.6" CenterY="0.35" ScaleX="1" ScaleY="1"></ScaleTransform>
+                                                <SkewTransform AngleX="0" AngleY="0" CenterX="0.6" CenterY="0.35" ></SkewTransform>
+                                                <RotateTransform Angle="4.447" CenterX="0.6" CenterY="0.35" ></RotateTransform>
+                                                <TranslateTransform X="0" Y="0"></TranslateTransform>
+                                            </TransformGroup>
+                                        </RadialGradientBrush.RelativeTransform>
+                                        <GradientStop Color="White" Offset="0"></GradientStop>
+                                        <GradientStop Color="{Binding Light_960BMayLotVo}" Offset="1"></GradientStop>
+                                    </RadialGradientBrush>
+                                </Ellipse.Fill>
+                            </Ellipse>
+                        </StackPanel>
+                        
+                        <StackPanel Orientation="Horizontal">
+                            <Button Style="{DynamicResource SuvNavButtonsStyle}">
+                                <ctls:SubMenuItem GroupName="MenuItem" IndicatorBrush="{DynamicResource PrimaryBlueColor}" Text="Máy Chọn Tuyp 1" VerticalAlignment="Center" Command="{Binding AsyncbtnMayChonTuyp1_960BCommand}"/>
+                            </Button>
+                            <Ellipse Canvas.Left="4.75" Canvas.Top="4.75" Width="13" Height="13" StrokeThickness="0.5" Stroke="Black">
+                                <Ellipse.Fill>
+                                    <RadialGradientBrush Center="0.6,0.35" GradientOrigin="0.6,0.35" RadiusX="0.67" RadiusY="0.67">
+                                        <RadialGradientBrush.RelativeTransform>
+                                            <TransformGroup>
+                                                <ScaleTransform CenterX="0.6" CenterY="0.35" ScaleX="1" ScaleY="1"></ScaleTransform>
+                                                <SkewTransform AngleX="0" AngleY="0" CenterX="0.6" CenterY="0.35" ></SkewTransform>
+                                                <RotateTransform Angle="4.447" CenterX="0.6" CenterY="0.35" ></RotateTransform>
+                                                <TranslateTransform X="0" Y="0"></TranslateTransform>
+                                            </TransformGroup>
+                                        </RadialGradientBrush.RelativeTransform>
+                                        <GradientStop Color="White" Offset="0"></GradientStop>
+                                        <GradientStop Color="{Binding Light_960BMayChonTuyp}" Offset="1"></GradientStop>
+                                    </RadialGradientBrush>
+                                </Ellipse.Fill>
+                            </Ellipse>
+                        </StackPanel>
+                        
+                        <!--<Button Style="{DynamicResource SuvNavButtonsStyle}">
+                            <ctls:SubMenuItem GroupName="MenuItem" IndicatorBrush="{DynamicResource PrimaryBlueColor}" Text="Máy Bao Ép INV 1" VerticalAlignment="Center" Command="{Binding btnMayBaoEpINV1_960BCommand}"/>
+                        </Button>-->
+                        <!--<Button Style="{DynamicResource SuvNavButtonsStyle}">
+                            <ctls:SubMenuItem GroupName="MenuItem" IndicatorBrush="{DynamicResource PrimaryBlueColor}" Text="Máy Bao Ép MG 1" VerticalAlignment="Center" Command="{Binding btnMayBaoEpMG1_960BCommand}"/>
+                        </Button>-->
+                        <StackPanel Orientation="Horizontal">
+                            <Button Style="{DynamicResource SuvNavButtonsStyle}">
+                                <ctls:SubMenuItem GroupName="MenuItem" IndicatorBrush="{DynamicResource PrimaryBlueColor}" Text="Máy Co Ống 1" VerticalAlignment="Center" Command="{Binding AsyncbtnMayCoOng1_960BCommand}"/>
+                            </Button>
+                            <Ellipse Canvas.Left="4.75" Canvas.Top="4.75" Width="13" Height="13" StrokeThickness="0.5" Stroke="Black">
+                                <Ellipse.Fill>
+                                    <RadialGradientBrush Center="0.6,0.35" GradientOrigin="0.6,0.35" RadiusX="0.67" RadiusY="0.67">
+                                        <RadialGradientBrush.RelativeTransform>
+                                            <TransformGroup>
+                                                <ScaleTransform CenterX="0.6" CenterY="0.35" ScaleX="1" ScaleY="1"></ScaleTransform>
+                                                <SkewTransform AngleX="0" AngleY="0" CenterX="0.6" CenterY="0.35" ></SkewTransform>
+                                                <RotateTransform Angle="4.447" CenterX="0.6" CenterY="0.35" ></RotateTransform>
+                                                <TranslateTransform X="0" Y="0"></TranslateTransform>
+                                            </TransformGroup>
+                                        </RadialGradientBrush.RelativeTransform>
+                                        <GradientStop Color="White" Offset="0"></GradientStop>
+                                        <GradientStop Color="{Binding Light_960BMayCoOng}" Offset="1"></GradientStop>
+                                    </RadialGradientBrush>
+                                </Ellipse.Fill>
+                            </Ellipse>
+                        </StackPanel>
+                        
+                        <StackPanel Orientation="Horizontal">
+                            <Button Style="{DynamicResource SuvNavButtonsStyle}">
+                                <ctls:SubMenuItem GroupName="MenuItem" IndicatorBrush="{DynamicResource PrimaryBlueColor}" Text="Máy Làm Sạch" VerticalAlignment="Center" Command="{Binding AsyncbtnMayLamSach_960BCommand}"/>
+                            </Button>
+                            <Ellipse Canvas.Left="4.75" Canvas.Top="4.75" Width="13" Height="13" StrokeThickness="0.5" Stroke="Black">
+                                <Ellipse.Fill>
+                                    <RadialGradientBrush Center="0.6,0.35" GradientOrigin="0.6,0.35" RadiusX="0.67" RadiusY="0.67">
+                                        <RadialGradientBrush.RelativeTransform>
+                                            <TransformGroup>
+                                                <ScaleTransform CenterX="0.6" CenterY="0.35" ScaleX="1" ScaleY="1"></ScaleTransform>
+                                                <SkewTransform AngleX="0" AngleY="0" CenterX="0.6" CenterY="0.35" ></SkewTransform>
+                                                <RotateTransform Angle="4.447" CenterX="0.6" CenterY="0.35" ></RotateTransform>
+                                                <TranslateTransform X="0" Y="0"></TranslateTransform>
+                                            </TransformGroup>
+                                        </RadialGradientBrush.RelativeTransform>
+                                        <GradientStop Color="White" Offset="0"></GradientStop>
+                                        <GradientStop Color="{Binding Light_960BMayLamSach}" Offset="1"></GradientStop>
+                                    </RadialGradientBrush>
+                                </Ellipse.Fill>
+                            </Ellipse>
+                        </StackPanel>
+                        
+                        <StackPanel Orientation="Horizontal">
+                            <Button Style="{DynamicResource SuvNavButtonsStyle}">
+                                <ctls:SubMenuItem GroupName="MenuItem" IndicatorBrush="{DynamicResource PrimaryBlueColor}" Text="Máy Bôi Keo 1" VerticalAlignment="Center" Command="{Binding AsyncbtnMayBoiKeo1_960BCommand}"/>
+                            </Button>
+                            <Ellipse Canvas.Left="4.75" Canvas.Top="4.75" Width="13" Height="13" StrokeThickness="0.5" Stroke="Black">
+                                <Ellipse.Fill>
+                                    <RadialGradientBrush Center="0.6,0.35" GradientOrigin="0.6,0.35" RadiusX="0.67" RadiusY="0.67">
+                                        <RadialGradientBrush.RelativeTransform>
+                                            <TransformGroup>
+                                                <ScaleTransform CenterX="0.6" CenterY="0.35" ScaleX="1" ScaleY="1"></ScaleTransform>
+                                                <SkewTransform AngleX="0" AngleY="0" CenterX="0.6" CenterY="0.35" ></SkewTransform>
+                                                <RotateTransform Angle="4.447" CenterX="0.6" CenterY="0.35" ></RotateTransform>
+                                                <TranslateTransform X="0" Y="0"></TranslateTransform>
+                                            </TransformGroup>
+                                        </RadialGradientBrush.RelativeTransform>
+                                        <GradientStop Color="White" Offset="0"></GradientStop>
+                                        <GradientStop Color="{Binding Light_960BMayBoiKeo}" Offset="1"></GradientStop>
+                                    </RadialGradientBrush>
+                                </Ellipse.Fill>
+                            </Ellipse>
+                        </StackPanel>
+                        
+                        <StackPanel Orientation="Horizontal">
+                            <Button Style="{DynamicResource SuvNavButtonsStyle}">
+                                <ctls:SubMenuItem GroupName="MenuItem" IndicatorBrush="{DynamicResource PrimaryBlueColor}" Text="Máy Gắn Gioăng" VerticalAlignment="Center" Command="{Binding AsyncbtnMayGanGioang_960BCommand}"/>
+                            </Button>
+                            <Ellipse Canvas.Left="4.75" Canvas.Top="4.75" Width="13" Height="13" StrokeThickness="0.5" Stroke="Black">
+                                <Ellipse.Fill>
+                                    <RadialGradientBrush Center="0.6,0.35" GradientOrigin="0.6,0.35" RadiusX="0.67" RadiusY="0.67">
+                                        <RadialGradientBrush.RelativeTransform>
+                                            <TransformGroup>
+                                                <ScaleTransform CenterX="0.6" CenterY="0.35" ScaleX="1" ScaleY="1"></ScaleTransform>
+                                                <SkewTransform AngleX="0" AngleY="0" CenterX="0.6" CenterY="0.35" ></SkewTransform>
+                                                <RotateTransform Angle="4.447" CenterX="0.6" CenterY="0.35" ></RotateTransform>
+                                                <TranslateTransform X="0" Y="0"></TranslateTransform>
+                                            </TransformGroup>
+                                        </RadialGradientBrush.RelativeTransform>
+                                        <GradientStop Color="White" Offset="0"></GradientStop>
+                                        <GradientStop Color="{Binding Light_960BMayGanGioang}" Offset="1"></GradientStop>
+                                    </RadialGradientBrush>
+                                </Ellipse.Fill>
+                            </Ellipse>
+                        </StackPanel>
+                        <!--Các máy cần sửa tên-->
+                        <StackPanel Orientation="Horizontal">
+                            
+                            <Button Style="{DynamicResource SuvNavButtonsStyle}">
+                                <ctls:SubMenuItem GroupName="MenuItem" IndicatorBrush="{DynamicResource PrimaryBlueColor}" Text="Máy Kiểm tra Dò Khí 1" VerticalAlignment="Center" Command="{Binding AsyncbtnMayChonTuyp2_960BCommand }"/>
+                            </Button>
+                            <Ellipse Canvas.Left="4.75" Canvas.Top="4.75" Width="13" Height="13" StrokeThickness="0.5" Stroke="Black">
+                                <Ellipse.Fill>
+                                    <RadialGradientBrush Center="0.6,0.35" GradientOrigin="0.6,0.35" RadiusX="0.67" RadiusY="0.67">
+                                        <RadialGradientBrush.RelativeTransform>
+                                            <TransformGroup>
+                                                <ScaleTransform CenterX="0.6" CenterY="0.35" ScaleX="1" ScaleY="1"></ScaleTransform>
+                                                <SkewTransform AngleX="0" AngleY="0" CenterX="0.6" CenterY="0.35" ></SkewTransform>
+                                                <RotateTransform Angle="4.447" CenterX="0.6" CenterY="0.35" ></RotateTransform>
+                                                <TranslateTransform X="0" Y="0"></TranslateTransform>
+                                            </TransformGroup>
+                                        </RadialGradientBrush.RelativeTransform>
+                                        <GradientStop Color="White" Offset="0"></GradientStop>
+                                        <GradientStop Color="{Binding Light_960BMayKTDoKhi1}" Offset="1"></GradientStop>
+                                    </RadialGradientBrush>
+                                </Ellipse.Fill>
+                            </Ellipse>
+                        </StackPanel>
+                        
+                        <StackPanel Orientation="Horizontal">
+                            <Button Style="{DynamicResource SuvNavButtonsStyle}">
+                                <ctls:SubMenuItem GroupName="MenuItem" IndicatorBrush="{DynamicResource PrimaryBlueColor}" Text="Máy Kiểm tra Dò Khí 2" VerticalAlignment="Center" Command="{Binding AsyncbtnMayBaoEpMG2_960BCommand}"/>
+                            </Button>
+                            <Ellipse Canvas.Left="4.75" Canvas.Top="4.75" Width="13" Height="13" StrokeThickness="0.5" Stroke="Black">
+                                <Ellipse.Fill>
+                                    <RadialGradientBrush Center="0.6,0.35" GradientOrigin="0.6,0.35" RadiusX="0.67" RadiusY="0.67">
+                                        <RadialGradientBrush.RelativeTransform>
+                                            <TransformGroup>
+                                                <ScaleTransform CenterX="0.6" CenterY="0.35" ScaleX="1" ScaleY="1"></ScaleTransform>
+                                                <SkewTransform AngleX="0" AngleY="0" CenterX="0.6" CenterY="0.35" ></SkewTransform>
+                                                <RotateTransform Angle="4.447" CenterX="0.6" CenterY="0.35" ></RotateTransform>
+                                                <TranslateTransform X="0" Y="0"></TranslateTransform>
+                                            </TransformGroup>
+                                        </RadialGradientBrush.RelativeTransform>
+                                        <GradientStop Color="White" Offset="0"></GradientStop>
+                                        <GradientStop Color="{Binding Light_960BMayKTDoKhi2}" Offset="1"></GradientStop>
+                                    </RadialGradientBrush>
+                                </Ellipse.Fill>
+                            </Ellipse>
+                        </StackPanel>
+                        
+                        <StackPanel Orientation="Horizontal">
+                            <Button Style="{DynamicResource SuvNavButtonsStyle}">
+                                <ctls:SubMenuItem GroupName="MenuItem" IndicatorBrush="{DynamicResource PrimaryBlueColor}" Text="Máy Kiểm tra Điện" VerticalAlignment="Center" Command="{Binding AsyncbtnMayBaoEpINV2_960BCommand}"/>
+                            </Button>
+                            <Ellipse Canvas.Left="4.75" Canvas.Top="4.75" Width="13" Height="13" StrokeThickness="0.5" Stroke="Black">
+                                <Ellipse.Fill>
+                                    <RadialGradientBrush Center="0.6,0.35" GradientOrigin="0.6,0.35" RadiusX="0.67" RadiusY="0.67">
+                                        <RadialGradientBrush.RelativeTransform>
+                                            <TransformGroup>
+                                                <ScaleTransform CenterX="0.6" CenterY="0.35" ScaleX="1" ScaleY="1"></ScaleTransform>
+                                                <SkewTransform AngleX="0" AngleY="0" CenterX="0.6" CenterY="0.35" ></SkewTransform>
+                                                <RotateTransform Angle="4.447" CenterX="0.6" CenterY="0.35" ></RotateTransform>
+                                                <TranslateTransform X="0" Y="0"></TranslateTransform>
+                                            </TransformGroup>
+                                        </RadialGradientBrush.RelativeTransform>
+                                        <GradientStop Color="White" Offset="0"></GradientStop>
+                                        <GradientStop Color="{Binding Light_960BMayKTDien}" Offset="1"></GradientStop>
+                                    </RadialGradientBrush>
+                                </Ellipse.Fill>
+                            </Ellipse>
+                        </StackPanel>
+                        
+                        <StackPanel Orientation="Horizontal">
+                            <Button Style="{DynamicResource SuvNavButtonsStyle}">
+                                <ctls:SubMenuItem GroupName="MenuItem" IndicatorBrush="{DynamicResource PrimaryBlueColor}" Text="Máy Kiểm tra Assembly" VerticalAlignment="Center" Command="{Binding AsyncbtnMayCoOng2_960BCommand}"/>
+                            </Button>
+                            <Ellipse Canvas.Left="4.75" Canvas.Top="4.75" Width="13" Height="13" StrokeThickness="0.5" Stroke="Black">
+                                <Ellipse.Fill>
+                                    <RadialGradientBrush Center="0.6,0.35" GradientOrigin="0.6,0.35" RadiusX="0.67" RadiusY="0.67">
+                                        <RadialGradientBrush.RelativeTransform>
+                                            <TransformGroup>
+                                                <ScaleTransform CenterX="0.6" CenterY="0.35" ScaleX="1" ScaleY="1"></ScaleTransform>
+                                                <SkewTransform AngleX="0" AngleY="0" CenterX="0.6" CenterY="0.35" ></SkewTransform>
+                                                <RotateTransform Angle="4.447" CenterX="0.6" CenterY="0.35" ></RotateTransform>
+                                                <TranslateTransform X="0" Y="0"></TranslateTransform>
+                                            </TransformGroup>
+                                        </RadialGradientBrush.RelativeTransform>
+                                        <GradientStop Color="White" Offset="0"></GradientStop>
+                                        <GradientStop Color="{Binding Light_960BMayKTAssy}" Offset="1"></GradientStop>
+                                    </RadialGradientBrush>
+                                </Ellipse.Fill>
+                            </Ellipse>
+                        </StackPanel>
+                        
+                        <StackPanel Orientation="Horizontal">
+                            <Button Style="{DynamicResource SuvNavButtonsStyle}">
+                                <ctls:SubMenuItem GroupName="MenuItem" IndicatorBrush="{DynamicResource PrimaryBlueColor}" Text="Máy Khắc Lazer" VerticalAlignment="Center" Command="{Binding AsyncbtnMayBoiKeo2_960BCommand}"/>
+                            </Button>
+                            <Ellipse Canvas.Left="4.75" Canvas.Top="4.75" Width="13" Height="13" StrokeThickness="0.5" Stroke="Black">
+                                <Ellipse.Fill>
+                                    <RadialGradientBrush Center="0.6,0.35" GradientOrigin="0.6,0.35" RadiusX="0.67" RadiusY="0.67">
+                                        <RadialGradientBrush.RelativeTransform>
+                                            <TransformGroup>
+                                                <ScaleTransform CenterX="0.6" CenterY="0.35" ScaleX="1" ScaleY="1"></ScaleTransform>
+                                                <SkewTransform AngleX="0" AngleY="0" CenterX="0.6" CenterY="0.35" ></SkewTransform>
+                                                <RotateTransform Angle="4.447" CenterX="0.6" CenterY="0.35" ></RotateTransform>
+                                                <TranslateTransform X="0" Y="0"></TranslateTransform>
+                                            </TransformGroup>
+                                        </RadialGradientBrush.RelativeTransform>
+                                        <GradientStop Color="White" Offset="0"></GradientStop>
+                                        <GradientStop Color="{Binding Light_960BMayKhacLazer}" Offset="1"></GradientStop>
+                                    </RadialGradientBrush>
+                                </Ellipse.Fill>
+                            </Ellipse>
+                        </StackPanel>
+                        
+                        <!--<Button Style="{DynamicResource SuvNavButtonsStyle}">
+                            <ctls:SubMenuItem GroupName="MenuItem" IndicatorBrush="{DynamicResource PrimaryBlueColor}" Text="Máy Cắt Lưới" VerticalAlignment="Center" Command="{Binding btnMayCatLuoi_960BCommand}"/>
+                        </Button>
+                        <Button Style="{DynamicResource SuvNavButtonsStyle}">
+                            <ctls:SubMenuItem GroupName="MenuItem" IndicatorBrush="{DynamicResource PrimaryBlueColor}" Text="Máy Dập Bracket" VerticalAlignment="Center" Command="{Binding btnDapBRK_960BCommand}"/>
+                        </Button>
+                        <Button Style="{DynamicResource SuvNavButtonsStyle}">
+                            <ctls:SubMenuItem GroupName="MenuItem" IndicatorBrush="{DynamicResource PrimaryBlueColor}" Text="Máy Siết Ốc" VerticalAlignment="Center" Command="{Binding btnMaySietOc_960BCommand}"/>
+                        </Button>-->
+                       
+                        <!--<Button Style="{DynamicResource SuvNavButtonsStyle}">
+                            <ctls:SubMenuItem GroupName="MenuItem" IndicatorBrush="{DynamicResource PrimaryBlueColor}" Text="Máy Kiểm Tra Tự Động" VerticalAlignment="Center" Command="{Binding btnMayKTAuto_960BCommand}"/>
+                        </Button>-->
+                        
+                        
+                    </StackPanel>
+                </Border>
+                <!--SubNav400B-->
+                <Border Grid.Row="2" x:Name="SubLine400BNavBar" 
+                        Background="{DynamicResource SecundaryBackgroundColor}" 
+                        Width="{Binding SubLine400BNavBarWidth}" Height="420" 
+                        HorizontalAlignment="Left" 
+                        VerticalAlignment="Top"
+                        Margin="0 240 0 0"
+                        BorderBrush="White"
+                        BorderThickness="1"
+                        Panel.ZIndex="99">
+                    <!--<Border Grid.Row="2" x:Name="SubLine400BNavBar" 
+        Background="{DynamicResource SecundaryBackgroundColor}" 
+        Width="200" Height="620" 
+        HorizontalAlignment="Left" 
+        VerticalAlignment="Top"
+        Margin="0 240 0 0"
+        BorderBrush="White"
+        BorderThickness="1"
+        Panel.ZIndex="99">-->
+                    <i:Interaction.Triggers>
+                        <!-- MouseEnter Event -->
+                        <i:EventTrigger EventName="MouseEnter">
+                            <i:InvokeCommandAction Command="{Binding  ShowSubLine400BNavBarCommand}"
+               CommandParameter="{Binding ElementName=SubLine400BNavBar}"/>
+                        </i:EventTrigger>
+
+                        <!-- MouseLeave Event -->
+                        <i:EventTrigger EventName="MouseLeave">
+                            <i:InvokeCommandAction Command="{Binding  HideSubLine400BNavBarCommand}"/>
+                        </i:EventTrigger>
+                    </i:Interaction.Triggers>
+                    <StackPanel>
+                        <TextBlock FontWeight="Bold" FontSize="14" Foreground="White" Text="LINE 400B" Margin="4,5,0,5"/>
+                        <StackPanel Orientation="Horizontal">
+                            <Button Style="{DynamicResource SuvNavButtonsStyle}">
+                                <ctls:SubMenuItem GroupName="MenuItem" IndicatorBrush="{DynamicResource PrimaryBlueColor}" Text="Máy Cắt Dây" VerticalAlignment="Center" Command="{Binding AsyncbtnMayCatDay_400BCommand}"/>
+                            </Button>
+                            <Ellipse Canvas.Left="4.75" Canvas.Top="4.75" Width="13" Height="13" StrokeThickness="0.5" Stroke="Black">
+                                <Ellipse.Fill>
+                                    <RadialGradientBrush Center="0.6,0.35" GradientOrigin="0.6,0.35" RadiusX="0.67" RadiusY="0.67">
+                                        <RadialGradientBrush.RelativeTransform>
+                                            <TransformGroup>
+                                                <ScaleTransform CenterX="0.6" CenterY="0.35" ScaleX="1" ScaleY="1"></ScaleTransform>
+                                                <SkewTransform AngleX="0" AngleY="0" CenterX="0.6" CenterY="0.35" ></SkewTransform>
+                                                <RotateTransform Angle="4.447" CenterX="0.6" CenterY="0.35" ></RotateTransform>
+                                                <TranslateTransform X="0" Y="0"></TranslateTransform>
+                                            </TransformGroup>
+                                        </RadialGradientBrush.RelativeTransform>
+                                        <GradientStop Color="White" Offset="0"></GradientStop>
+                                        <GradientStop Color="{Binding Light_400BMayCatDay}" Offset="1"></GradientStop>
+                                    </RadialGradientBrush>
+                                </Ellipse.Fill>
+                            </Ellipse>
+                        </StackPanel>
+                        
+                        <!--<StackPanel Orientation="Horizontal">
+                            <Button Style="{DynamicResource SuvNavButtonsStyle}">
+                                <ctls:SubMenuItem GroupName="MenuItem" IndicatorBrush="{DynamicResource PrimaryBlueColor}" Text="Máy Luồn Ống 1" VerticalAlignment="Center" Command="{Binding AsyncbtnMayLuonOng1_400BCommand}"/>
+                            </Button>
+                            <Ellipse Canvas.Left="4.75" Canvas.Top="4.75" Width="13" Height="13" StrokeThickness="0.5" Stroke="Black">
+                                <Ellipse.Fill>
+                                    <RadialGradientBrush Center="0.6,0.35" GradientOrigin="0.6,0.35" RadiusX="0.67" RadiusY="0.67">
+                                        <RadialGradientBrush.RelativeTransform>
+                                            <TransformGroup>
+                                                <ScaleTransform CenterX="0.6" CenterY="0.35" ScaleX="1" ScaleY="1"></ScaleTransform>
+                                                <SkewTransform AngleX="0" AngleY="0" CenterX="0.6" CenterY="0.35" ></SkewTransform>
+                                                <RotateTransform Angle="4.447" CenterX="0.6" CenterY="0.35" ></RotateTransform>
+                                                <TranslateTransform X="0" Y="0"></TranslateTransform>
+                                            </TransformGroup>
+                                        </RadialGradientBrush.RelativeTransform>
+                                        <GradientStop Color="White" Offset="0"></GradientStop>
+                                        <GradientStop Color="{Binding Light_400BMayLuonOng1}" Offset="1"></GradientStop>
+                                    </RadialGradientBrush>
+                                </Ellipse.Fill>
+                            </Ellipse>
+                        </StackPanel>
+                        
+                        <StackPanel Orientation="Horizontal">
+                            <Button Style="{DynamicResource SuvNavButtonsStyle}">
+                                <ctls:SubMenuItem GroupName="MenuItem" IndicatorBrush="{DynamicResource PrimaryBlueColor}" Text="Máy Luồn Ống 2" VerticalAlignment="Center" Command="{Binding AsyncbtnMayLuonOng2_400BCommand}"/>
+                            </Button>
+                            <Ellipse Canvas.Left="4.75" Canvas.Top="4.75" Width="13" Height="13" StrokeThickness="0.5" Stroke="Black">
+                                <Ellipse.Fill>
+                                    <RadialGradientBrush Center="0.6,0.35" GradientOrigin="0.6,0.35" RadiusX="0.67" RadiusY="0.67">
+                                        <RadialGradientBrush.RelativeTransform>
+                                            <TransformGroup>
+                                                <ScaleTransform CenterX="0.6" CenterY="0.35" ScaleX="1" ScaleY="1"></ScaleTransform>
+                                                <SkewTransform AngleX="0" AngleY="0" CenterX="0.6" CenterY="0.35" ></SkewTransform>
+                                                <RotateTransform Angle="4.447" CenterX="0.6" CenterY="0.35" ></RotateTransform>
+                                                <TranslateTransform X="0" Y="0"></TranslateTransform>
+                                            </TransformGroup>
+                                        </RadialGradientBrush.RelativeTransform>
+                                        <GradientStop Color="White" Offset="0"></GradientStop>
+                                        <GradientStop Color="{Binding Light_400BMayLuonOng2}" Offset="1"></GradientStop>
+                                    </RadialGradientBrush>
+                                </Ellipse.Fill>
+                            </Ellipse>
+                        </StackPanel>-->
+                        
+                        <StackPanel Orientation="Horizontal">
+                            <Button Style="{DynamicResource SuvNavButtonsStyle}">
+                                <ctls:SubMenuItem GroupName="MenuItem" IndicatorBrush="{DynamicResource PrimaryBlueColor}" Text="Máy Chọn Tuyp 1" VerticalAlignment="Center" Command="{Binding AsyncbtnMayChonTuyp1_400BCommand}"/>
+                            </Button>
+                            <Ellipse Canvas.Left="4.75" Canvas.Top="4.75" Width="13" Height="13" StrokeThickness="0.5" Stroke="Black">
+                                <Ellipse.Fill>
+                                    <RadialGradientBrush Center="0.6,0.35" GradientOrigin="0.6,0.35" RadiusX="0.67" RadiusY="0.67">
+                                        <RadialGradientBrush.RelativeTransform>
+                                            <TransformGroup>
+                                                <ScaleTransform CenterX="0.6" CenterY="0.35" ScaleX="1" ScaleY="1"></ScaleTransform>
+                                                <SkewTransform AngleX="0" AngleY="0" CenterX="0.6" CenterY="0.35" ></SkewTransform>
+                                                <RotateTransform Angle="4.447" CenterX="0.6" CenterY="0.35" ></RotateTransform>
+                                                <TranslateTransform X="0" Y="0"></TranslateTransform>
+                                            </TransformGroup>
+                                        </RadialGradientBrush.RelativeTransform>
+                                        <GradientStop Color="White" Offset="0"></GradientStop>
+                                        <GradientStop Color="{Binding Light_400BMayChonTuyp1}" Offset="1"></GradientStop>
+                                    </RadialGradientBrush>
+                                </Ellipse.Fill>
+                            </Ellipse>
+                        </StackPanel>
+                        
+                        <!--<StackPanel Orientation="Horizontal">
+                            <Button Style="{DynamicResource SuvNavButtonsStyle}">
+                                <ctls:SubMenuItem GroupName="MenuItem" IndicatorBrush="{DynamicResource PrimaryBlueColor}" Text="Máy Bao Ép INV 1" VerticalAlignment="Center" Command="{Binding AsyncbtnMayBaoEpINV1_400BCommand}"/>
+                            </Button>
+                            <Ellipse Canvas.Left="4.75" Canvas.Top="4.75" Width="13" Height="13" StrokeThickness="0.5" Stroke="Black">
+                                <Ellipse.Fill>
+                                    <RadialGradientBrush Center="0.6,0.35" GradientOrigin="0.6,0.35" RadiusX="0.67" RadiusY="0.67">
+                                        <RadialGradientBrush.RelativeTransform>
+                                            <TransformGroup>
+                                                <ScaleTransform CenterX="0.6" CenterY="0.35" ScaleX="1" ScaleY="1"></ScaleTransform>
+                                                <SkewTransform AngleX="0" AngleY="0" CenterX="0.6" CenterY="0.35" ></SkewTransform>
+                                                <RotateTransform Angle="4.447" CenterX="0.6" CenterY="0.35" ></RotateTransform>
+                                                <TranslateTransform X="0" Y="0"></TranslateTransform>
+                                            </TransformGroup>
+                                        </RadialGradientBrush.RelativeTransform>
+                                        <GradientStop Color="White" Offset="0"></GradientStop>
+                                        <GradientStop Color="{Binding Light_400BMayBaoEpINV1}" Offset="1"></GradientStop>
+                                    </RadialGradientBrush>
+                                </Ellipse.Fill>
+                            </Ellipse>
+                        </StackPanel>
+                        
+                        <StackPanel Orientation="Horizontal">
+                            <Button Style="{DynamicResource SuvNavButtonsStyle}">
+                                <ctls:SubMenuItem GroupName="MenuItem" IndicatorBrush="{DynamicResource PrimaryBlueColor}" Text="Máy Bao Ép MG 1" VerticalAlignment="Center" Command="{Binding AsyncbtnMayBaoEpMG1_400BCommand}"/>
+                            </Button>
+                            <Ellipse Canvas.Left="4.75" Canvas.Top="4.75" Width="13" Height="13" StrokeThickness="0.5" Stroke="Black">
+                                <Ellipse.Fill>
+                                    <RadialGradientBrush Center="0.6,0.35" GradientOrigin="0.6,0.35" RadiusX="0.67" RadiusY="0.67">
+                                        <RadialGradientBrush.RelativeTransform>
+                                            <TransformGroup>
+                                                <ScaleTransform CenterX="0.6" CenterY="0.35" ScaleX="1" ScaleY="1"></ScaleTransform>
+                                                <SkewTransform AngleX="0" AngleY="0" CenterX="0.6" CenterY="0.35" ></SkewTransform>
+                                                <RotateTransform Angle="4.447" CenterX="0.6" CenterY="0.35" ></RotateTransform>
+                                                <TranslateTransform X="0" Y="0"></TranslateTransform>
+                                            </TransformGroup>
+                                        </RadialGradientBrush.RelativeTransform>
+                                        <GradientStop Color="White" Offset="0"></GradientStop>
+                                        <GradientStop Color="{Binding Light_400BMayBaoEpMG1}" Offset="1"></GradientStop>
+                                    </RadialGradientBrush>
+                                </Ellipse.Fill>
+                            </Ellipse>
+                        </StackPanel>-->
+                        
+                        <StackPanel Orientation="Horizontal">
+                            <Button Style="{DynamicResource SuvNavButtonsStyle}">
+                                <ctls:SubMenuItem GroupName="MenuItem" IndicatorBrush="{DynamicResource PrimaryBlueColor}" Text="Máy Chọn Tuyp 2" VerticalAlignment="Center" Command="{Binding AsyncbtnMayChonTuyp2_400BCommand}"/>
+                            </Button>
+                            <Ellipse Canvas.Left="4.75" Canvas.Top="4.75" Width="13" Height="13" StrokeThickness="0.5" Stroke="Black">
+                                <Ellipse.Fill>
+                                    <RadialGradientBrush Center="0.6,0.35" GradientOrigin="0.6,0.35" RadiusX="0.67" RadiusY="0.67">
+                                        <RadialGradientBrush.RelativeTransform>
+                                            <TransformGroup>
+                                                <ScaleTransform CenterX="0.6" CenterY="0.35" ScaleX="1" ScaleY="1"></ScaleTransform>
+                                                <SkewTransform AngleX="0" AngleY="0" CenterX="0.6" CenterY="0.35" ></SkewTransform>
+                                                <RotateTransform Angle="4.447" CenterX="0.6" CenterY="0.35" ></RotateTransform>
+                                                <TranslateTransform X="0" Y="0"></TranslateTransform>
+                                            </TransformGroup>
+                                        </RadialGradientBrush.RelativeTransform>
+                                        <GradientStop Color="White" Offset="0"></GradientStop>
+                                        <GradientStop Color="{Binding Light_400BMayChonTuyp2}" Offset="1"></GradientStop>
+                                    </RadialGradientBrush>
+                                </Ellipse.Fill>
+                            </Ellipse>
+                        </StackPanel>
+                        
+                        <!--<StackPanel Orientation="Horizontal">
+                            <Button Style="{DynamicResource SuvNavButtonsStyle}">
+                                <ctls:SubMenuItem GroupName="MenuItem" IndicatorBrush="{DynamicResource PrimaryBlueColor}" Text="Máy Bao Ép INV 2" VerticalAlignment="Center" Command="{Binding AsyncbtnMayBaoEpINV2_400BCommand}"/>
+                            </Button>
+                            <Ellipse Canvas.Left="4.75" Canvas.Top="4.75" Width="13" Height="13" StrokeThickness="0.5" Stroke="Black">
+                                <Ellipse.Fill>
+                                    <RadialGradientBrush Center="0.6,0.35" GradientOrigin="0.6,0.35" RadiusX="0.67" RadiusY="0.67">
+                                        <RadialGradientBrush.RelativeTransform>
+                                            <TransformGroup>
+                                                <ScaleTransform CenterX="0.6" CenterY="0.35" ScaleX="1" ScaleY="1"></ScaleTransform>
+                                                <SkewTransform AngleX="0" AngleY="0" CenterX="0.6" CenterY="0.35" ></SkewTransform>
+                                                <RotateTransform Angle="4.447" CenterX="0.6" CenterY="0.35" ></RotateTransform>
+                                                <TranslateTransform X="0" Y="0"></TranslateTransform>
+                                            </TransformGroup>
+                                        </RadialGradientBrush.RelativeTransform>
+                                        <GradientStop Color="White" Offset="0"></GradientStop>
+                                        <GradientStop Color="{Binding Light_400BMayBaoEpINV2}" Offset="1"></GradientStop>
+                                    </RadialGradientBrush>
+                                </Ellipse.Fill>
+                            </Ellipse>
+                        </StackPanel>
+                        
+                        <StackPanel Orientation="Horizontal">
+                            <Button Style="{DynamicResource SuvNavButtonsStyle}">
+                                <ctls:SubMenuItem GroupName="MenuItem" IndicatorBrush="{DynamicResource PrimaryBlueColor}" Text="Máy Bao Ép MG 2" VerticalAlignment="Center" Command="{Binding AsyncbtnMayBaoEpMG2_400BCommand}"/>
+                            </Button>
+                            <Ellipse Canvas.Left="4.75" Canvas.Top="4.75" Width="13" Height="13" StrokeThickness="0.5" Stroke="Black">
+                                <Ellipse.Fill>
+                                    <RadialGradientBrush Center="0.6,0.35" GradientOrigin="0.6,0.35" RadiusX="0.67" RadiusY="0.67">
+                                        <RadialGradientBrush.RelativeTransform>
+                                            <TransformGroup>
+                                                <ScaleTransform CenterX="0.6" CenterY="0.35" ScaleX="1" ScaleY="1"></ScaleTransform>
+                                                <SkewTransform AngleX="0" AngleY="0" CenterX="0.6" CenterY="0.35" ></SkewTransform>
+                                                <RotateTransform Angle="4.447" CenterX="0.6" CenterY="0.35" ></RotateTransform>
+                                                <TranslateTransform X="0" Y="0"></TranslateTransform>
+                                            </TransformGroup>
+                                        </RadialGradientBrush.RelativeTransform>
+                                        <GradientStop Color="White" Offset="0"></GradientStop>
+                                        <GradientStop Color="{Binding Light_400BMayBaoEpMG2}" Offset="1"></GradientStop>
+                                    </RadialGradientBrush>
+                                </Ellipse.Fill>
+                            </Ellipse>
+                        </StackPanel>-->
+                        
+                        <StackPanel Orientation="Horizontal">
+                            <Button Style="{DynamicResource SuvNavButtonsStyle}">
+                                <ctls:SubMenuItem GroupName="MenuItem" IndicatorBrush="{DynamicResource PrimaryBlueColor}" Text="Máy Co Ống 1" VerticalAlignment="Center" Command="{Binding AsyncbtnMayCoOng1_400BCommand}"/>
+                            </Button>
+                            <Ellipse Canvas.Left="4.75" Canvas.Top="4.75" Width="13" Height="13" StrokeThickness="0.5" Stroke="Black">
+                                <Ellipse.Fill>
+                                    <RadialGradientBrush Center="0.6,0.35" GradientOrigin="0.6,0.35" RadiusX="0.67" RadiusY="0.67">
+                                        <RadialGradientBrush.RelativeTransform>
+                                            <TransformGroup>
+                                                <ScaleTransform CenterX="0.6" CenterY="0.35" ScaleX="1" ScaleY="1"></ScaleTransform>
+                                                <SkewTransform AngleX="0" AngleY="0" CenterX="0.6" CenterY="0.35" ></SkewTransform>
+                                                <RotateTransform Angle="4.447" CenterX="0.6" CenterY="0.35" ></RotateTransform>
+                                                <TranslateTransform X="0" Y="0"></TranslateTransform>
+                                            </TransformGroup>
+                                        </RadialGradientBrush.RelativeTransform>
+                                        <GradientStop Color="White" Offset="0"></GradientStop>
+                                        <GradientStop Color="{Binding Light_400BMayCoOng1}" Offset="1"></GradientStop>
+                                    </RadialGradientBrush>
+                                </Ellipse.Fill>
+                            </Ellipse>
+                        </StackPanel>
+                        
+                        <StackPanel Orientation="Horizontal">
+                            <Button Style="{DynamicResource SuvNavButtonsStyle}">
+                                <ctls:SubMenuItem GroupName="MenuItem" IndicatorBrush="{DynamicResource PrimaryBlueColor}" Text="Máy Co Ống 2" VerticalAlignment="Center" Command="{Binding AsyncbtnMayCoOng2_400BCommand}"/>
+                            </Button>
+                            <Ellipse Canvas.Left="4.75" Canvas.Top="4.75" Width="13" Height="13" StrokeThickness="0.5" Stroke="Black">
+                                <Ellipse.Fill>
+                                    <RadialGradientBrush Center="0.6,0.35" GradientOrigin="0.6,0.35" RadiusX="0.67" RadiusY="0.67">
+                                        <RadialGradientBrush.RelativeTransform>
+                                            <TransformGroup>
+                                                <ScaleTransform CenterX="0.6" CenterY="0.35" ScaleX="1" ScaleY="1"></ScaleTransform>
+                                                <SkewTransform AngleX="0" AngleY="0" CenterX="0.6" CenterY="0.35" ></SkewTransform>
+                                                <RotateTransform Angle="4.447" CenterX="0.6" CenterY="0.35" ></RotateTransform>
+                                                <TranslateTransform X="0" Y="0"></TranslateTransform>
+                                            </TransformGroup>
+                                        </RadialGradientBrush.RelativeTransform>
+                                        <GradientStop Color="White" Offset="0"></GradientStop>
+                                        <GradientStop Color="{Binding Light_400BMayCoOng2}" Offset="1"></GradientStop>
+                                    </RadialGradientBrush>
+                                </Ellipse.Fill>
+                            </Ellipse>
+                        </StackPanel>
+                        
+                        <StackPanel Orientation="Horizontal">
+                            <Button Style="{DynamicResource SuvNavButtonsStyle}">
+                                <ctls:SubMenuItem GroupName="MenuItem" IndicatorBrush="{DynamicResource PrimaryBlueColor}" Text="Máy Bôi Keo 1" VerticalAlignment="Center" Command="{Binding AsyncbtnMayBoiKeo1_400BCommand}"/>
+                            </Button>
+                            <Ellipse Canvas.Left="4.75" Canvas.Top="4.75" Width="13" Height="13" StrokeThickness="0.5" Stroke="Black">
+                                <Ellipse.Fill>
+                                    <RadialGradientBrush Center="0.6,0.35" GradientOrigin="0.6,0.35" RadiusX="0.67" RadiusY="0.67">
+                                        <RadialGradientBrush.RelativeTransform>
+                                            <TransformGroup>
+                                                <ScaleTransform CenterX="0.6" CenterY="0.35" ScaleX="1" ScaleY="1"></ScaleTransform>
+                                                <SkewTransform AngleX="0" AngleY="0" CenterX="0.6" CenterY="0.35" ></SkewTransform>
+                                                <RotateTransform Angle="4.447" CenterX="0.6" CenterY="0.35" ></RotateTransform>
+                                                <TranslateTransform X="0" Y="0"></TranslateTransform>
+                                            </TransformGroup>
+                                        </RadialGradientBrush.RelativeTransform>
+                                        <GradientStop Color="White" Offset="0"></GradientStop>
+                                        <GradientStop Color="{Binding Light_400BMayBoiKeo1}" Offset="1"></GradientStop>
+                                    </RadialGradientBrush>
+                                </Ellipse.Fill>
+                            </Ellipse>
+                        </StackPanel>
+                        
+                        <StackPanel Orientation="Horizontal">
+                            <Button Style="{DynamicResource SuvNavButtonsStyle}">
+                                <ctls:SubMenuItem GroupName="MenuItem" IndicatorBrush="{DynamicResource PrimaryBlueColor}" Text="Máy Bôi Keo 2" VerticalAlignment="Center" Command="{Binding AsyncbtnMayBoiKeo2_400BCommand}"/>
+                            </Button>
+                            <Ellipse Canvas.Left="4.75" Canvas.Top="4.75" Width="13" Height="13" StrokeThickness="0.5" Stroke="Black">
+                                <Ellipse.Fill>
+                                    <RadialGradientBrush Center="0.6,0.35" GradientOrigin="0.6,0.35" RadiusX="0.67" RadiusY="0.67">
+                                        <RadialGradientBrush.RelativeTransform>
+                                            <TransformGroup>
+                                                <ScaleTransform CenterX="0.6" CenterY="0.35" ScaleX="1" ScaleY="1"></ScaleTransform>
+                                                <SkewTransform AngleX="0" AngleY="0" CenterX="0.6" CenterY="0.35" ></SkewTransform>
+                                                <RotateTransform Angle="4.447" CenterX="0.6" CenterY="0.35" ></RotateTransform>
+                                                <TranslateTransform X="0" Y="0"></TranslateTransform>
+                                            </TransformGroup>
+                                        </RadialGradientBrush.RelativeTransform>
+                                        <GradientStop Color="White" Offset="0"></GradientStop>
+                                        <GradientStop Color="{Binding Light_400BMayBoiKeo2}" Offset="1"></GradientStop>
+                                    </RadialGradientBrush>
+                                </Ellipse.Fill>
+                            </Ellipse>
+                        </StackPanel>
+                        
+                        <StackPanel Orientation="Horizontal">
+                            <Button Style="{DynamicResource SuvNavButtonsStyle}">
+                                <ctls:SubMenuItem GroupName="MenuItem" IndicatorBrush="{DynamicResource PrimaryBlueColor}" Text="Máy Cắt Lưới" VerticalAlignment="Center" Command="{Binding AsyncbtnMayCatLuoi_400BCommand}"/>
+                            </Button>
+                            <Ellipse Canvas.Left="4.75" Canvas.Top="4.75" Width="13" Height="13" StrokeThickness="0.5" Stroke="Black">
+                                <Ellipse.Fill>
+                                    <RadialGradientBrush Center="0.6,0.35" GradientOrigin="0.6,0.35" RadiusX="0.67" RadiusY="0.67">
+                                        <RadialGradientBrush.RelativeTransform>
+                                            <TransformGroup>
+                                                <ScaleTransform CenterX="0.6" CenterY="0.35" ScaleX="1" ScaleY="1"></ScaleTransform>
+                                                <SkewTransform AngleX="0" AngleY="0" CenterX="0.6" CenterY="0.35" ></SkewTransform>
+                                                <RotateTransform Angle="4.447" CenterX="0.6" CenterY="0.35" ></RotateTransform>
+                                                <TranslateTransform X="0" Y="0"></TranslateTransform>
+                                            </TransformGroup>
+                                        </RadialGradientBrush.RelativeTransform>
+                                        <GradientStop Color="White" Offset="0"></GradientStop>
+                                        <GradientStop Color="{Binding Light_400BMayCatLuoi}" Offset="1"></GradientStop>
+                                    </RadialGradientBrush>
+                                </Ellipse.Fill>
+                            </Ellipse>
+                        </StackPanel>
+                        
+                        <StackPanel Orientation="Horizontal">
+                            <Button Style="{DynamicResource SuvNavButtonsStyle}">
+                                <ctls:SubMenuItem GroupName="MenuItem" IndicatorBrush="{DynamicResource PrimaryBlueColor}" Text="Máy Dập Bracket" VerticalAlignment="Center" Command="{Binding AsyncbtnDapBRK_400BCommand}"/>
+                            </Button>
+                            <Ellipse Canvas.Left="4.75" Canvas.Top="4.75" Width="13" Height="13" StrokeThickness="0.5" Stroke="Black">
+                                <Ellipse.Fill>
+                                    <RadialGradientBrush Center="0.6,0.35" GradientOrigin="0.6,0.35" RadiusX="0.67" RadiusY="0.67">
+                                        <RadialGradientBrush.RelativeTransform>
+                                            <TransformGroup>
+                                                <ScaleTransform CenterX="0.6" CenterY="0.35" ScaleX="1" ScaleY="1"></ScaleTransform>
+                                                <SkewTransform AngleX="0" AngleY="0" CenterX="0.6" CenterY="0.35" ></SkewTransform>
+                                                <RotateTransform Angle="4.447" CenterX="0.6" CenterY="0.35" ></RotateTransform>
+                                                <TranslateTransform X="0" Y="0"></TranslateTransform>
+                                            </TransformGroup>
+                                        </RadialGradientBrush.RelativeTransform>
+                                        <GradientStop Color="White" Offset="0"></GradientStop>
+                                        <GradientStop Color="{Binding Light_400BMayDapBRK}" Offset="1"></GradientStop>
+                                    </RadialGradientBrush>
+                                </Ellipse.Fill>
+                            </Ellipse>
+                        </StackPanel>
+                        
+                        <StackPanel Orientation="Horizontal">
+                            <Button Style="{DynamicResource SuvNavButtonsStyle}">
+                                <ctls:SubMenuItem GroupName="MenuItem" IndicatorBrush="{DynamicResource PrimaryBlueColor}" Text="Máy Siết Ốc" VerticalAlignment="Center" Command="{Binding AsyncbtnMaySietOc_400BCommand}"/>
+                            </Button>
+                            <Ellipse Canvas.Left="4.75" Canvas.Top="4.75" Width="13" Height="13" StrokeThickness="0.5" Stroke="Black">
+                                <Ellipse.Fill>
+                                    <RadialGradientBrush Center="0.6,0.35" GradientOrigin="0.6,0.35" RadiusX="0.67" RadiusY="0.67">
+                                        <RadialGradientBrush.RelativeTransform>
+                                            <TransformGroup>
+                                                <ScaleTransform CenterX="0.6" CenterY="0.35" ScaleX="1" ScaleY="1"></ScaleTransform>
+                                                <SkewTransform AngleX="0" AngleY="0" CenterX="0.6" CenterY="0.35" ></SkewTransform>
+                                                <RotateTransform Angle="4.447" CenterX="0.6" CenterY="0.35" ></RotateTransform>
+                                                <TranslateTransform X="0" Y="0"></TranslateTransform>
+                                            </TransformGroup>
+                                        </RadialGradientBrush.RelativeTransform>
+                                        <GradientStop Color="White" Offset="0"></GradientStop>
+                                        <GradientStop Color="{Binding Light_400BMaySietOc}" Offset="1"></GradientStop>
+                                    </RadialGradientBrush>
+                                </Ellipse.Fill>
+                            </Ellipse>
+                        </StackPanel>
+                        
+                        <StackPanel Orientation="Horizontal">
+                            <Button Style="{DynamicResource SuvNavButtonsStyle}">
+                                <ctls:SubMenuItem GroupName="MenuItem" IndicatorBrush="{DynamicResource PrimaryBlueColor}" Text="Máy Gắn Gioăng" VerticalAlignment="Center" Command="{Binding AsyncbtnMayGanGioang_400BCommand}"/>
+                            </Button>
+                            <Ellipse Canvas.Left="4.75" Canvas.Top="4.75" Width="13" Height="13" StrokeThickness="0.5" Stroke="Black">
+                                <Ellipse.Fill>
+                                    <RadialGradientBrush Center="0.6,0.35" GradientOrigin="0.6,0.35" RadiusX="0.67" RadiusY="0.67">
+                                        <RadialGradientBrush.RelativeTransform>
+                                            <TransformGroup>
+                                                <ScaleTransform CenterX="0.6" CenterY="0.35" ScaleX="1" ScaleY="1"></ScaleTransform>
+                                                <SkewTransform AngleX="0" AngleY="0" CenterX="0.6" CenterY="0.35" ></SkewTransform>
+                                                <RotateTransform Angle="4.447" CenterX="0.6" CenterY="0.35" ></RotateTransform>
+                                                <TranslateTransform X="0" Y="0"></TranslateTransform>
+                                            </TransformGroup>
+                                        </RadialGradientBrush.RelativeTransform>
+                                        <GradientStop Color="White" Offset="0"></GradientStop>
+                                        <GradientStop Color="{Binding Light_400BMayGanGioang}" Offset="1"></GradientStop>
+                                    </RadialGradientBrush>
+                                </Ellipse.Fill>
+                            </Ellipse>
+                        </StackPanel>
+                        
+                        <StackPanel Orientation="Horizontal">
+                            <Button Style="{DynamicResource SuvNavButtonsStyle}">
+                                <ctls:SubMenuItem GroupName="MenuItem" IndicatorBrush="{DynamicResource PrimaryBlueColor}" Text="Máy Kiểm Tra Dò Khí 1" VerticalAlignment="Center" Command="{Binding AsyncbtnMayKTDoKhi1_400BCommand}"/>
+                            </Button>
+                            <Ellipse Canvas.Left="4.75" Canvas.Top="4.75" Width="13" Height="13" StrokeThickness="0.5" Stroke="Black">
+                                <Ellipse.Fill>
+                                    <RadialGradientBrush Center="0.6,0.35" GradientOrigin="0.6,0.35" RadiusX="0.67" RadiusY="0.67">
+                                        <RadialGradientBrush.RelativeTransform>
+                                            <TransformGroup>
+                                                <ScaleTransform CenterX="0.6" CenterY="0.35" ScaleX="1" ScaleY="1"></ScaleTransform>
+                                                <SkewTransform AngleX="0" AngleY="0" CenterX="0.6" CenterY="0.35" ></SkewTransform>
+                                                <RotateTransform Angle="4.447" CenterX="0.6" CenterY="0.35" ></RotateTransform>
+                                                <TranslateTransform X="0" Y="0"></TranslateTransform>
+                                            </TransformGroup>
+                                        </RadialGradientBrush.RelativeTransform>
+                                        <GradientStop Color="White" Offset="0"></GradientStop>
+                                        <GradientStop Color="{Binding Light_400BMayKTDoKhi1}" Offset="1"></GradientStop>
+                                    </RadialGradientBrush>
+                                </Ellipse.Fill>
+                            </Ellipse>
+                        </StackPanel>
+
+                        <StackPanel Orientation="Horizontal">
+                            <Button Style="{DynamicResource SuvNavButtonsStyle}">
+                                <ctls:SubMenuItem GroupName="MenuItem" IndicatorBrush="{DynamicResource PrimaryBlueColor}" Text="Máy Kiểm Tra Tự Động" VerticalAlignment="Center" Command="{Binding AsyncbtnMayKTAuto_400BCommand}"/>
+                            </Button>
+                            <Ellipse Canvas.Left="4.75" Canvas.Top="4.75" Width="13" Height="13" StrokeThickness="0.5" Stroke="Black">
+                                <Ellipse.Fill>
+                                    <RadialGradientBrush Center="0.6,0.35" GradientOrigin="0.6,0.35" RadiusX="0.67" RadiusY="0.67">
+                                        <RadialGradientBrush.RelativeTransform>
+                                            <TransformGroup>
+                                                <ScaleTransform CenterX="0.6" CenterY="0.35" ScaleX="1" ScaleY="1"></ScaleTransform>
+                                                <SkewTransform AngleX="0" AngleY="0" CenterX="0.6" CenterY="0.35" ></SkewTransform>
+                                                <RotateTransform Angle="4.447" CenterX="0.6" CenterY="0.35" ></RotateTransform>
+                                                <TranslateTransform X="0" Y="0"></TranslateTransform>
+                                            </TransformGroup>
+                                        </RadialGradientBrush.RelativeTransform>
+                                        <GradientStop Color="White" Offset="0"></GradientStop>
+                                        <GradientStop Color="{Binding Light_400BMayKTAuto}" Offset="1"></GradientStop>
+                                    </RadialGradientBrush>
+                                </Ellipse.Fill>
+                            </Ellipse>
+                        </StackPanel>
+                    </StackPanel>
+                </Border>
+                
+                <!--SubNavSTL-->
+                <Border Grid.Row="2" x:Name="SubLineSTLNavBar" 
+         Background="{DynamicResource SecundaryBackgroundColor}" 
+         Width="{Binding SubLineSTLNavBarWidth}" Height="580" 
+         HorizontalAlignment="Left" 
+         VerticalAlignment="Top"
+         Margin="0 170 0 0"
+         BorderBrush="White"
+         BorderThickness="1"
+         Panel.ZIndex="99">
+                <!--<Border Grid.Row="2" x:Name="SubLineSTLNavBar" 
+Background="{DynamicResource SecundaryBackgroundColor}" 
+Width="200" Height="660" 
+HorizontalAlignment="Left" 
+VerticalAlignment="Top"
+Margin="0 170 0 0"
+BorderBrush="White"
+BorderThickness="1"
+Panel.ZIndex="99">-->
+                    <i:Interaction.Triggers>
+                        <!-- MouseEnter Event -->
+                        <i:EventTrigger EventName="MouseEnter">
+                            <i:InvokeCommandAction Command="{Binding ShowSubLineSTLNavBarCommand}"
+CommandParameter="{Binding ElementName=SubLineSTLNavBar}"/>
+                        </i:EventTrigger>
+
+                        <!-- MouseLeave Event -->
+                        <i:EventTrigger EventName="MouseLeave">
+                            <i:InvokeCommandAction Command="{Binding HideSubLineSTLNavBarCommand}"/>
+                        </i:EventTrigger>
+                    </i:Interaction.Triggers>
+                    <StackPanel>
+                        <TextBlock FontWeight="Bold" FontSize="14" Foreground="White" Text="LINE STL" Margin="4,5,0,5"/>
+                        <StackPanel Orientation="Horizontal">
+                            <Button Style="{DynamicResource SuvNavButtonsStyle}">
+                                <ctls:SubMenuItem GroupName="MenuItem" IndicatorBrush="{DynamicResource PrimaryBlueColor}" Text="Máy Cắt Dây" VerticalAlignment="Center" Command="{Binding AsyncbtnMayCatDay_STLCommand}"/>
+                            </Button>
+                            <Ellipse Canvas.Left="4.75" Canvas.Top="4.75" Width="13" Height="13" StrokeThickness="0.5" Stroke="Black">
+                                <Ellipse.Fill>
+                                    <RadialGradientBrush Center="0.6,0.35" GradientOrigin="0.6,0.35" RadiusX="0.67" RadiusY="0.67">
+                                        <RadialGradientBrush.RelativeTransform>
+                                            <TransformGroup>
+                                                <ScaleTransform CenterX="0.6" CenterY="0.35" ScaleX="1" ScaleY="1"></ScaleTransform>
+                                                <SkewTransform AngleX="0" AngleY="0" CenterX="0.6" CenterY="0.35" ></SkewTransform>
+                                                <RotateTransform Angle="4.447" CenterX="0.6" CenterY="0.35" ></RotateTransform>
+                                                <TranslateTransform X="0" Y="0"></TranslateTransform>
+                                            </TransformGroup>
+                                        </RadialGradientBrush.RelativeTransform>
+                                        <GradientStop Color="White" Offset="0"></GradientStop>
+                                        <GradientStop Color="{Binding Light_STLMayCatDay}" Offset="1"></GradientStop>
+                                    </RadialGradientBrush>
+                                </Ellipse.Fill>
+                            </Ellipse>
+                        </StackPanel>
+                        
+                        <StackPanel Orientation="Horizontal">
+                            <Button Style="{DynamicResource SuvNavButtonsStyle}">
+                                <ctls:SubMenuItem GroupName="MenuItem" IndicatorBrush="{DynamicResource PrimaryBlueColor}" Text="Máy Luồn Ống 1" VerticalAlignment="Center" Command="{Binding AsyncbtnMayLuonOng1_STLCommand}"/>
+                            </Button>
+                            <Ellipse Canvas.Left="4.75" Canvas.Top="4.75" Width="13" Height="13" StrokeThickness="0.5" Stroke="Black">
+                                <Ellipse.Fill>
+                                    <RadialGradientBrush Center="0.6,0.35" GradientOrigin="0.6,0.35" RadiusX="0.67" RadiusY="0.67">
+                                        <RadialGradientBrush.RelativeTransform>
+                                            <TransformGroup>
+                                                <ScaleTransform CenterX="0.6" CenterY="0.35" ScaleX="1" ScaleY="1"></ScaleTransform>
+                                                <SkewTransform AngleX="0" AngleY="0" CenterX="0.6" CenterY="0.35" ></SkewTransform>
+                                                <RotateTransform Angle="4.447" CenterX="0.6" CenterY="0.35" ></RotateTransform>
+                                                <TranslateTransform X="0" Y="0"></TranslateTransform>
+                                            </TransformGroup>
+                                        </RadialGradientBrush.RelativeTransform>
+                                        <GradientStop Color="White" Offset="0"></GradientStop>
+                                        <GradientStop Color="{Binding Light_STLMayLuonOng1}" Offset="1"></GradientStop>
+                                    </RadialGradientBrush>
+                                </Ellipse.Fill>
+                            </Ellipse>
+                        </StackPanel>
+                        
+                        <StackPanel Orientation="Horizontal">
+                            <Button Style="{DynamicResource SuvNavButtonsStyle}">
+                                <ctls:SubMenuItem GroupName="MenuItem" IndicatorBrush="{DynamicResource PrimaryBlueColor}" Text="Máy Luồn Ống 2" VerticalAlignment="Center" Command="{Binding AsyncbtnMayLuonOng2_STLCommand}"/>
+                            </Button>
+                            <Ellipse Canvas.Left="4.75" Canvas.Top="4.75" Width="13" Height="13" StrokeThickness="0.5" Stroke="Black">
+                                <Ellipse.Fill>
+                                    <RadialGradientBrush Center="0.6,0.35" GradientOrigin="0.6,0.35" RadiusX="0.67" RadiusY="0.67">
+                                        <RadialGradientBrush.RelativeTransform>
+                                            <TransformGroup>
+                                                <ScaleTransform CenterX="0.6" CenterY="0.35" ScaleX="1" ScaleY="1"></ScaleTransform>
+                                                <SkewTransform AngleX="0" AngleY="0" CenterX="0.6" CenterY="0.35" ></SkewTransform>
+                                                <RotateTransform Angle="4.447" CenterX="0.6" CenterY="0.35" ></RotateTransform>
+                                                <TranslateTransform X="0" Y="0"></TranslateTransform>
+                                            </TransformGroup>
+                                        </RadialGradientBrush.RelativeTransform>
+                                        <GradientStop Color="White" Offset="0"></GradientStop>
+                                        <GradientStop Color="{Binding Light_STLMayLuonOng2}" Offset="1"></GradientStop>
+                                    </RadialGradientBrush>
+                                </Ellipse.Fill>
+                            </Ellipse>
+                        </StackPanel>
+                        <StackPanel Orientation="Horizontal">
+                            <Button Style="{DynamicResource SuvNavButtonsStyle}">
+                                <ctls:SubMenuItem GroupName="MenuItem" IndicatorBrush="{DynamicResource PrimaryBlueColor}" Text="Máy Chọn Tuýp 1" VerticalAlignment="Center" Command="{Binding AsyncbtnMayChonTuyp1_STLCommand}"/>
+                            </Button>
+                            <Ellipse Canvas.Left="4.75" Canvas.Top="4.75" Width="13" Height="13" StrokeThickness="0.5" Stroke="Black">
+                                <Ellipse.Fill>
+                                    <RadialGradientBrush Center="0.6,0.35" GradientOrigin="0.6,0.35" RadiusX="0.67" RadiusY="0.67">
+                                        <RadialGradientBrush.RelativeTransform>
+                                            <TransformGroup>
+                                                <ScaleTransform CenterX="0.6" CenterY="0.35" ScaleX="1" ScaleY="1"></ScaleTransform>
+                                                <SkewTransform AngleX="0" AngleY="0" CenterX="0.6" CenterY="0.35" ></SkewTransform>
+                                                <RotateTransform Angle="4.447" CenterX="0.6" CenterY="0.35" ></RotateTransform>
+                                                <TranslateTransform X="0" Y="0"></TranslateTransform>
+                                            </TransformGroup>
+                                        </RadialGradientBrush.RelativeTransform>
+                                        <GradientStop Color="White" Offset="0"></GradientStop>
+                                        <GradientStop Color="{Binding Light_STLMayChonTuyp1}" Offset="1"></GradientStop>
+                                    </RadialGradientBrush>
+                                </Ellipse.Fill>
+                            </Ellipse>
+                        </StackPanel>
+                        <!--
+                        <StackPanel Orientation="Horizontal">
+                            <Button Style="{DynamicResource SuvNavButtonsStyle}">
+                                <ctls:SubMenuItem GroupName="MenuItem" IndicatorBrush="{DynamicResource PrimaryBlueColor}" Text="Máy Bao Ép MG 1" VerticalAlignment="Center" Command="{Binding AsyncbtnMayBaoEpMG1_STLCommand}"/>
+                            </Button>
+                            <Ellipse Canvas.Left="4.75" Canvas.Top="4.75" Width="13" Height="13" StrokeThickness="0.5" Stroke="Black">
+                                <Ellipse.Fill>
+                                    <RadialGradientBrush Center="0.6,0.35" GradientOrigin="0.6,0.35" RadiusX="0.67" RadiusY="0.67">
+                                        <RadialGradientBrush.RelativeTransform>
+                                            <TransformGroup>
+                                                <ScaleTransform CenterX="0.6" CenterY="0.35" ScaleX="1" ScaleY="1"></ScaleTransform>
+                                                <SkewTransform AngleX="0" AngleY="0" CenterX="0.6" CenterY="0.35" ></SkewTransform>
+                                                <RotateTransform Angle="4.447" CenterX="0.6" CenterY="0.35" ></RotateTransform>
+                                                <TranslateTransform X="0" Y="0"></TranslateTransform>
+                                            </TransformGroup>
+                                        </RadialGradientBrush.RelativeTransform>
+                                        <GradientStop Color="White" Offset="0"></GradientStop>
+                                        <GradientStop Color="{Binding Light_STLMayBaoEpMG1}" Offset="1"></GradientStop>
+                                    </RadialGradientBrush>
+                                </Ellipse.Fill>
+                            </Ellipse>
+                        </StackPanel>
+                        <StackPanel Orientation="Horizontal">
+                            <Button Style="{DynamicResource SuvNavButtonsStyle}">
+                                <ctls:SubMenuItem GroupName="MenuItem" IndicatorBrush="{DynamicResource PrimaryBlueColor}" Text="Máy Bao Ép INV 2" VerticalAlignment="Center" Command="{Binding AsyncbtnMayBaoEpINV2_STLCommand}"/>
+                            </Button>
+                            <Ellipse Canvas.Left="4.75" Canvas.Top="4.75" Width="13" Height="13" StrokeThickness="0.5" Stroke="Black">
+                                <Ellipse.Fill>
+                                    <RadialGradientBrush Center="0.6,0.35" GradientOrigin="0.6,0.35" RadiusX="0.67" RadiusY="0.67">
+                                        <RadialGradientBrush.RelativeTransform>
+                                            <TransformGroup>
+                                                <ScaleTransform CenterX="0.6" CenterY="0.35" ScaleX="1" ScaleY="1"></ScaleTransform>
+                                                <SkewTransform AngleX="0" AngleY="0" CenterX="0.6" CenterY="0.35" ></SkewTransform>
+                                                <RotateTransform Angle="4.447" CenterX="0.6" CenterY="0.35" ></RotateTransform>
+                                                <TranslateTransform X="0" Y="0"></TranslateTransform>
+                                            </TransformGroup>
+                                        </RadialGradientBrush.RelativeTransform>
+                                        <GradientStop Color="White" Offset="0"></GradientStop>
+                                        <GradientStop Color="{Binding Light_STLMayBaoEpINV2}" Offset="1"></GradientStop>
+                                    </RadialGradientBrush>
+                                </Ellipse.Fill>
+                            </Ellipse>
+                        </StackPanel>
+                        
+                        
+                        
+                        <StackPanel Orientation="Horizontal">
+                            <Button Style="{DynamicResource SuvNavButtonsStyle}">
+                                <ctls:SubMenuItem GroupName="MenuItem" IndicatorBrush="{DynamicResource PrimaryBlueColor}" Text="Máy Bao Ép MG 2" VerticalAlignment="Center" Command="{Binding AsyncbtnMayBaoEpMG2_STLCommand}"/>
+                            </Button>
+                            <Ellipse Canvas.Left="4.75" Canvas.Top="4.75" Width="13" Height="13" StrokeThickness="0.5" Stroke="Black">
+                                <Ellipse.Fill>
+                                    <RadialGradientBrush Center="0.6,0.35" GradientOrigin="0.6,0.35" RadiusX="0.67" RadiusY="0.67">
+                                        <RadialGradientBrush.RelativeTransform>
+                                            <TransformGroup>
+                                                <ScaleTransform CenterX="0.6" CenterY="0.35" ScaleX="1" ScaleY="1"></ScaleTransform>
+                                                <SkewTransform AngleX="0" AngleY="0" CenterX="0.6" CenterY="0.35" ></SkewTransform>
+                                                <RotateTransform Angle="4.447" CenterX="0.6" CenterY="0.35" ></RotateTransform>
+                                                <TranslateTransform X="0" Y="0"></TranslateTransform>
+                                            </TransformGroup>
+                                        </RadialGradientBrush.RelativeTransform>
+                                        <GradientStop Color="White" Offset="0"></GradientStop>
+                                        <GradientStop Color="{Binding Light_STLMayBaoEpMG2}" Offset="1"></GradientStop>
+                                    </RadialGradientBrush>
+                                </Ellipse.Fill>
+                            </Ellipse>
+                        </StackPanel>-->
+                        
+                        
+                        
+                        <StackPanel Orientation="Horizontal">
+                            <Button Style="{DynamicResource SuvNavButtonsStyle}">
+                                <ctls:SubMenuItem GroupName="MenuItem" IndicatorBrush="{DynamicResource PrimaryBlueColor}" Text="Máy Chọn Tuýp 2" VerticalAlignment="Center" Command="{Binding AsyncbtnMayChonTuyp2_STLCommand}"/>
+                            </Button>
+                            <Ellipse Canvas.Left="4.75" Canvas.Top="4.75" Width="13" Height="13" StrokeThickness="0.5" Stroke="Black">
+                                <Ellipse.Fill>
+                                    <RadialGradientBrush Center="0.6,0.35" GradientOrigin="0.6,0.35" RadiusX="0.67" RadiusY="0.67">
+                                        <RadialGradientBrush.RelativeTransform>
+                                            <TransformGroup>
+                                                <ScaleTransform CenterX="0.6" CenterY="0.35" ScaleX="1" ScaleY="1"></ScaleTransform>
+                                                <SkewTransform AngleX="0" AngleY="0" CenterX="0.6" CenterY="0.35" ></SkewTransform>
+                                                <RotateTransform Angle="4.447" CenterX="0.6" CenterY="0.35" ></RotateTransform>
+                                                <TranslateTransform X="0" Y="0"></TranslateTransform>
+                                            </TransformGroup>
+                                        </RadialGradientBrush.RelativeTransform>
+                                        <GradientStop Color="White" Offset="0"></GradientStop>
+                                        <GradientStop Color="{Binding Light_STLMayChonTuyp2}" Offset="1"></GradientStop>
+                                    </RadialGradientBrush>
+                                </Ellipse.Fill>
+                            </Ellipse>
+                        </StackPanel>
+                        
+                        <StackPanel Orientation="Horizontal">
+                            <Button Style="{DynamicResource SuvNavButtonsStyle}">
+                                <ctls:SubMenuItem GroupName="MenuItem" IndicatorBrush="{DynamicResource PrimaryBlueColor}" Text="Máy Co Ống 1" VerticalAlignment="Center" Command="{Binding AsyncbtnMayCoOng1_STLCommand}"/>
+                            </Button>
+                            <Ellipse Canvas.Left="4.75" Canvas.Top="4.75" Width="13" Height="13" StrokeThickness="0.5" Stroke="Black">
+                                <Ellipse.Fill>
+                                    <RadialGradientBrush Center="0.6,0.35" GradientOrigin="0.6,0.35" RadiusX="0.67" RadiusY="0.67">
+                                        <RadialGradientBrush.RelativeTransform>
+                                            <TransformGroup>
+                                                <ScaleTransform CenterX="0.6" CenterY="0.35" ScaleX="1" ScaleY="1"></ScaleTransform>
+                                                <SkewTransform AngleX="0" AngleY="0" CenterX="0.6" CenterY="0.35" ></SkewTransform>
+                                                <RotateTransform Angle="4.447" CenterX="0.6" CenterY="0.35" ></RotateTransform>
+                                                <TranslateTransform X="0" Y="0"></TranslateTransform>
+                                            </TransformGroup>
+                                        </RadialGradientBrush.RelativeTransform>
+                                        <GradientStop Color="White" Offset="0"></GradientStop>
+                                        <GradientStop Color="{Binding Light_STLMayCoOng1}" Offset="1"></GradientStop>
+                                    </RadialGradientBrush>
+                                </Ellipse.Fill>
+                            </Ellipse>
+                        </StackPanel>
+                        
+                        <StackPanel Orientation="Horizontal">
+                            <Button Style="{DynamicResource SuvNavButtonsStyle}">
+                                <ctls:SubMenuItem GroupName="MenuItem" IndicatorBrush="{DynamicResource PrimaryBlueColor}" Text="Máy Co Ống 2" VerticalAlignment="Center" Command="{Binding AsyncbtnMayCoOng2_STLCommand}"/>
+                            </Button>
+                            <Ellipse Canvas.Left="4.75" Canvas.Top="4.75" Width="13" Height="13" StrokeThickness="0.5" Stroke="Black">
+                                <Ellipse.Fill>
+                                    <RadialGradientBrush Center="0.6,0.35" GradientOrigin="0.6,0.35" RadiusX="0.67" RadiusY="0.67">
+                                        <RadialGradientBrush.RelativeTransform>
+                                            <TransformGroup>
+                                                <ScaleTransform CenterX="0.6" CenterY="0.35" ScaleX="1" ScaleY="1"></ScaleTransform>
+                                                <SkewTransform AngleX="0" AngleY="0" CenterX="0.6" CenterY="0.35" ></SkewTransform>
+                                                <RotateTransform Angle="4.447" CenterX="0.6" CenterY="0.35" ></RotateTransform>
+                                                <TranslateTransform X="0" Y="0"></TranslateTransform>
+                                            </TransformGroup>
+                                        </RadialGradientBrush.RelativeTransform>
+                                        <GradientStop Color="White" Offset="0"></GradientStop>
+                                        <GradientStop Color="{Binding Light_STLMayCoOng2}" Offset="1"></GradientStop>
+                                    </RadialGradientBrush>
+                                </Ellipse.Fill>
+                            </Ellipse>
+                        </StackPanel>
+                        
+                        <StackPanel Orientation="Horizontal">
+                            <Button Style="{DynamicResource SuvNavButtonsStyle}">
+                                <ctls:SubMenuItem GroupName="MenuItem" IndicatorBrush="{DynamicResource PrimaryBlueColor}" Text="Máy Bôi Keo 1" VerticalAlignment="Center" Command="{Binding AsyncbtnMayBoiKeo1_STLCommand}"/>
+                            </Button>
+                            <Ellipse Canvas.Left="4.75" Canvas.Top="4.75" Width="13" Height="13" StrokeThickness="0.5" Stroke="Black">
+                                <Ellipse.Fill>
+                                    <RadialGradientBrush Center="0.6,0.35" GradientOrigin="0.6,0.35" RadiusX="0.67" RadiusY="0.67">
+                                        <RadialGradientBrush.RelativeTransform>
+                                            <TransformGroup>
+                                                <ScaleTransform CenterX="0.6" CenterY="0.35" ScaleX="1" ScaleY="1"></ScaleTransform>
+                                                <SkewTransform AngleX="0" AngleY="0" CenterX="0.6" CenterY="0.35" ></SkewTransform>
+                                                <RotateTransform Angle="4.447" CenterX="0.6" CenterY="0.35" ></RotateTransform>
+                                                <TranslateTransform X="0" Y="0"></TranslateTransform>
+                                            </TransformGroup>
+                                        </RadialGradientBrush.RelativeTransform>
+                                        <GradientStop Color="White" Offset="0"></GradientStop>
+                                        <GradientStop Color="{Binding Light_STLMayBoiKeo1}" Offset="1"></GradientStop>
+                                    </RadialGradientBrush>
+                                </Ellipse.Fill>
+                            </Ellipse>
+                        </StackPanel>
+                        
+                        <StackPanel Orientation="Horizontal">
+                            <Button Style="{DynamicResource SuvNavButtonsStyle}">
+                                <ctls:SubMenuItem GroupName="MenuItem" IndicatorBrush="{DynamicResource PrimaryBlueColor}" Text="Máy Bôi Keo 2" VerticalAlignment="Center" Command="{Binding AsyncbtnMayBoiKeo2_STLCommand}"/>
+                            </Button>
+                            <Ellipse Canvas.Left="4.75" Canvas.Top="4.75" Width="13" Height="13" StrokeThickness="0.5" Stroke="Black">
+                                <Ellipse.Fill>
+                                    <RadialGradientBrush Center="0.6,0.35" GradientOrigin="0.6,0.35" RadiusX="0.67" RadiusY="0.67">
+                                        <RadialGradientBrush.RelativeTransform>
+                                            <TransformGroup>
+                                                <ScaleTransform CenterX="0.6" CenterY="0.35" ScaleX="1" ScaleY="1"></ScaleTransform>
+                                                <SkewTransform AngleX="0" AngleY="0" CenterX="0.6" CenterY="0.35" ></SkewTransform>
+                                                <RotateTransform Angle="4.447" CenterX="0.6" CenterY="0.35" ></RotateTransform>
+                                                <TranslateTransform X="0" Y="0"></TranslateTransform>
+                                            </TransformGroup>
+                                        </RadialGradientBrush.RelativeTransform>
+                                        <GradientStop Color="White" Offset="0"></GradientStop>
+                                        <GradientStop Color="{Binding Light_STLMayBoiKeo2}" Offset="1"></GradientStop>
+                                    </RadialGradientBrush>
+                                </Ellipse.Fill>
+                            </Ellipse>
+                        </StackPanel>
+                        
+                        <StackPanel Orientation="Horizontal">
+                            <Button Style="{DynamicResource SuvNavButtonsStyle}">
+                                <ctls:SubMenuItem GroupName="MenuItem" IndicatorBrush="{DynamicResource PrimaryBlueColor}" Text="Máy Cắt Lưới" VerticalAlignment="Center" Command="{Binding AsyncbtnMayCatLuoi_STLCommand}"/>
+                            </Button>
+                            <Ellipse Canvas.Left="4.75" Canvas.Top="4.75" Width="13" Height="13" StrokeThickness="0.5" Stroke="Black">
+                                <Ellipse.Fill>
+                                    <RadialGradientBrush Center="0.6,0.35" GradientOrigin="0.6,0.35" RadiusX="0.67" RadiusY="0.67">
+                                        <RadialGradientBrush.RelativeTransform>
+                                            <TransformGroup>
+                                                <ScaleTransform CenterX="0.6" CenterY="0.35" ScaleX="1" ScaleY="1"></ScaleTransform>
+                                                <SkewTransform AngleX="0" AngleY="0" CenterX="0.6" CenterY="0.35" ></SkewTransform>
+                                                <RotateTransform Angle="4.447" CenterX="0.6" CenterY="0.35" ></RotateTransform>
+                                                <TranslateTransform X="0" Y="0"></TranslateTransform>
+                                            </TransformGroup>
+                                        </RadialGradientBrush.RelativeTransform>
+                                        <GradientStop Color="White" Offset="0"></GradientStop>
+                                        <GradientStop Color="{Binding Light_STLMayCatLuoi}" Offset="1"></GradientStop>
+                                    </RadialGradientBrush>
+                                </Ellipse.Fill>
+                            </Ellipse>
+                        </StackPanel>
+                        
+                        <StackPanel Orientation="Horizontal">
+                            <Button Style="{DynamicResource SuvNavButtonsStyle}">
+                                <ctls:SubMenuItem GroupName="MenuItem" IndicatorBrush="{DynamicResource PrimaryBlueColor}" Text="Máy Dập Bracket" VerticalAlignment="Center" Command="{Binding AsyncbtnDapBRK_STLCommand}"/>
+                            </Button>
+                            <Ellipse Canvas.Left="4.75" Canvas.Top="4.75" Width="13" Height="13" StrokeThickness="0.5" Stroke="Black">
+                                <Ellipse.Fill>
+                                    <RadialGradientBrush Center="0.6,0.35" GradientOrigin="0.6,0.35" RadiusX="0.67" RadiusY="0.67">
+                                        <RadialGradientBrush.RelativeTransform>
+                                            <TransformGroup>
+                                                <ScaleTransform CenterX="0.6" CenterY="0.35" ScaleX="1" ScaleY="1"></ScaleTransform>
+                                                <SkewTransform AngleX="0" AngleY="0" CenterX="0.6" CenterY="0.35" ></SkewTransform>
+                                                <RotateTransform Angle="4.447" CenterX="0.6" CenterY="0.35" ></RotateTransform>
+                                                <TranslateTransform X="0" Y="0"></TranslateTransform>
+                                            </TransformGroup>
+                                        </RadialGradientBrush.RelativeTransform>
+                                        <GradientStop Color="White" Offset="0"></GradientStop>
+                                        <GradientStop Color="{Binding Light_STLMayDapBRK}" Offset="1"></GradientStop>
+                                    </RadialGradientBrush>
+                                </Ellipse.Fill>
+                            </Ellipse>
+                        </StackPanel>
+                        
+                        <StackPanel Orientation="Horizontal">
+                            <Button Style="{DynamicResource SuvNavButtonsStyle}">
+                                <ctls:SubMenuItem GroupName="MenuItem" IndicatorBrush="{DynamicResource PrimaryBlueColor}" Text="Máy Siết Ốc" VerticalAlignment="Center" Command="{Binding AsyncbtnMaySietOc_STLCommand}"/>
+                            </Button>
+                            <Ellipse Canvas.Left="4.75" Canvas.Top="4.75" Width="13" Height="13" StrokeThickness="0.5" Stroke="Black">
+                                <Ellipse.Fill>
+                                    <RadialGradientBrush Center="0.6,0.35" GradientOrigin="0.6,0.35" RadiusX="0.67" RadiusY="0.67">
+                                        <RadialGradientBrush.RelativeTransform>
+                                            <TransformGroup>
+                                                <ScaleTransform CenterX="0.6" CenterY="0.35" ScaleX="1" ScaleY="1"></ScaleTransform>
+                                                <SkewTransform AngleX="0" AngleY="0" CenterX="0.6" CenterY="0.35" ></SkewTransform>
+                                                <RotateTransform Angle="4.447" CenterX="0.6" CenterY="0.35" ></RotateTransform>
+                                                <TranslateTransform X="0" Y="0"></TranslateTransform>
+                                            </TransformGroup>
+                                        </RadialGradientBrush.RelativeTransform>
+                                        <GradientStop Color="White" Offset="0"></GradientStop>
+                                        <GradientStop Color="{Binding Light_STLMaySietOc}" Offset="1"></GradientStop>
+                                    </RadialGradientBrush>
+                                </Ellipse.Fill>
+                            </Ellipse>
+                        </StackPanel>
+                        
+                        <StackPanel Orientation="Horizontal">
+                            <Button Style="{DynamicResource SuvNavButtonsStyle}">
+                                <ctls:SubMenuItem GroupName="MenuItem" IndicatorBrush="{DynamicResource PrimaryBlueColor}" Text="Máy Gắn Gioăng" VerticalAlignment="Center" Command="{Binding AsyncbtnMayGanGioang_STLCommand}"/>
+                            </Button>
+                            <Ellipse Canvas.Left="4.75" Canvas.Top="4.75" Width="13" Height="13" StrokeThickness="0.5" Stroke="Black">
+                                <Ellipse.Fill>
+                                    <RadialGradientBrush Center="0.6,0.35" GradientOrigin="0.6,0.35" RadiusX="0.67" RadiusY="0.67">
+                                        <RadialGradientBrush.RelativeTransform>
+                                            <TransformGroup>
+                                                <ScaleTransform CenterX="0.6" CenterY="0.35" ScaleX="1" ScaleY="1"></ScaleTransform>
+                                                <SkewTransform AngleX="0" AngleY="0" CenterX="0.6" CenterY="0.35" ></SkewTransform>
+                                                <RotateTransform Angle="4.447" CenterX="0.6" CenterY="0.35" ></RotateTransform>
+                                                <TranslateTransform X="0" Y="0"></TranslateTransform>
+                                            </TransformGroup>
+                                        </RadialGradientBrush.RelativeTransform>
+                                        <GradientStop Color="White" Offset="0"></GradientStop>
+                                        <GradientStop Color="{Binding Light_STLMayGanGioang}" Offset="1"></GradientStop>
+                                    </RadialGradientBrush>
+                                </Ellipse.Fill>
+                            </Ellipse>
+                        </StackPanel>
+                        
+                        <StackPanel Orientation="Horizontal">
+                            <Button Style="{DynamicResource SuvNavButtonsStyle}">
+                                <ctls:SubMenuItem GroupName="MenuItem" IndicatorBrush="{DynamicResource PrimaryBlueColor}" Text="Máy Kiểm Tra Dò Khí 1" VerticalAlignment="Center" Command="{Binding AsyncbtnMayKTDoKhi1_STLCommand}"/>
+                            </Button>
+                            <Ellipse Canvas.Left="4.75" Canvas.Top="4.75" Width="13" Height="13" StrokeThickness="0.5" Stroke="Black">
+                                <Ellipse.Fill>
+                                    <RadialGradientBrush Center="0.6,0.35" GradientOrigin="0.6,0.35" RadiusX="0.67" RadiusY="0.67">
+                                        <RadialGradientBrush.RelativeTransform>
+                                            <TransformGroup>
+                                                <ScaleTransform CenterX="0.6" CenterY="0.35" ScaleX="1" ScaleY="1"></ScaleTransform>
+                                                <SkewTransform AngleX="0" AngleY="0" CenterX="0.6" CenterY="0.35" ></SkewTransform>
+                                                <RotateTransform Angle="4.447" CenterX="0.6" CenterY="0.35" ></RotateTransform>
+                                                <TranslateTransform X="0" Y="0"></TranslateTransform>
+                                            </TransformGroup>
+                                        </RadialGradientBrush.RelativeTransform>
+                                        <GradientStop Color="White" Offset="0"></GradientStop>
+                                        <GradientStop Color="{Binding Light_STLMayKTDoKhi1}" Offset="1"></GradientStop>
+                                    </RadialGradientBrush>
+                                </Ellipse.Fill>
+                            </Ellipse>
+                        </StackPanel>
+                        
+                        <StackPanel Orientation="Horizontal">
+                            <Button Style="{DynamicResource SuvNavButtonsStyle}">
+                                <ctls:SubMenuItem GroupName="MenuItem" IndicatorBrush="{DynamicResource PrimaryBlueColor}" Text="Máy Kiểm Tra Dò Khí 2" VerticalAlignment="Center" Command="{Binding AsyncbtnMayKTDoKhi2_STLCommand}"/>
+                            </Button>
+                            <Ellipse Canvas.Left="4.75" Canvas.Top="4.75" Width="13" Height="13" StrokeThickness="0.5" Stroke="Black">
+                                <Ellipse.Fill>
+                                    <RadialGradientBrush Center="0.6,0.35" GradientOrigin="0.6,0.35" RadiusX="0.67" RadiusY="0.67">
+                                        <RadialGradientBrush.RelativeTransform>
+                                            <TransformGroup>
+                                                <ScaleTransform CenterX="0.6" CenterY="0.35" ScaleX="1" ScaleY="1"></ScaleTransform>
+                                                <SkewTransform AngleX="0" AngleY="0" CenterX="0.6" CenterY="0.35" ></SkewTransform>
+                                                <RotateTransform Angle="4.447" CenterX="0.6" CenterY="0.35" ></RotateTransform>
+                                                <TranslateTransform X="0" Y="0"></TranslateTransform>
+                                            </TransformGroup>
+                                        </RadialGradientBrush.RelativeTransform>
+                                        <GradientStop Color="White" Offset="0"></GradientStop>
+                                        <GradientStop Color="{Binding Light_STLMayKTDoKhi2}" Offset="1"></GradientStop>
+                                    </RadialGradientBrush>
+                                </Ellipse.Fill>
+                            </Ellipse>
+                        </StackPanel>
+                        
+                        <StackPanel Orientation="Horizontal">
+                            <Button Style="{DynamicResource SuvNavButtonsStyle}">
+                                <ctls:SubMenuItem GroupName="MenuItem" IndicatorBrush="{DynamicResource PrimaryBlueColor}" Text="Máy Kiểm Tra Điện" VerticalAlignment="Center" Command="{Binding AsyncbtnMayKTDien_STLCommand}"/>
+                            </Button>
+                            <Ellipse Canvas.Left="4.75" Canvas.Top="4.75" Width="13" Height="13" StrokeThickness="0.5" Stroke="Black">
+                                <Ellipse.Fill>
+                                    <RadialGradientBrush Center="0.6,0.35" GradientOrigin="0.6,0.35" RadiusX="0.67" RadiusY="0.67">
+                                        <RadialGradientBrush.RelativeTransform>
+                                            <TransformGroup>
+                                                <ScaleTransform CenterX="0.6" CenterY="0.35" ScaleX="1" ScaleY="1"></ScaleTransform>
+                                                <SkewTransform AngleX="0" AngleY="0" CenterX="0.6" CenterY="0.35" ></SkewTransform>
+                                                <RotateTransform Angle="4.447" CenterX="0.6" CenterY="0.35" ></RotateTransform>
+                                                <TranslateTransform X="0" Y="0"></TranslateTransform>
+                                            </TransformGroup>
+                                        </RadialGradientBrush.RelativeTransform>
+                                        <GradientStop Color="White" Offset="0"></GradientStop>
+                                        <GradientStop Color="{Binding Light_STLMayKTDien}" Offset="1"></GradientStop>
+                                    </RadialGradientBrush>
+                                </Ellipse.Fill>
+                            </Ellipse>
+                        </StackPanel>
+                        
+                        <StackPanel Orientation="Horizontal">
+                            <Button Style="{DynamicResource SuvNavButtonsStyle}">
+                                <ctls:SubMenuItem GroupName="MenuItem" IndicatorBrush="{DynamicResource PrimaryBlueColor}" Text="Máy Kiểm Tra Assembly" VerticalAlignment="Center" Command="{Binding AsyncbtnMayKTAuto_STLCommand}"/>
+                            </Button>
+                            <Ellipse Canvas.Left="4.75" Canvas.Top="4.75" Width="13" Height="13" StrokeThickness="0.5" Stroke="Black">
+                                <Ellipse.Fill>
+                                    <RadialGradientBrush Center="0.6,0.35" GradientOrigin="0.6,0.35" RadiusX="0.67" RadiusY="0.67">
+                                        <RadialGradientBrush.RelativeTransform>
+                                            <TransformGroup>
+                                                <ScaleTransform CenterX="0.6" CenterY="0.35" ScaleX="1" ScaleY="1"></ScaleTransform>
+                                                <SkewTransform AngleX="0" AngleY="0" CenterX="0.6" CenterY="0.35" ></SkewTransform>
+                                                <RotateTransform Angle="4.447" CenterX="0.6" CenterY="0.35" ></RotateTransform>
+                                                <TranslateTransform X="0" Y="0"></TranslateTransform>
+                                            </TransformGroup>
+                                        </RadialGradientBrush.RelativeTransform>
+                                        <GradientStop Color="White" Offset="0"></GradientStop>
+                                        <GradientStop Color="{Binding Light_STLMayKTAssy}" Offset="1"></GradientStop>
+                                    </RadialGradientBrush>
+                                </Ellipse.Fill>
+                            </Ellipse>
+                        </StackPanel>
+                        <StackPanel Orientation="Horizontal">
+                            <Button Style="{DynamicResource SuvNavButtonsStyle}">
+                                <ctls:SubMenuItem GroupName="MenuItem" IndicatorBrush="{DynamicResource PrimaryBlueColor}" Text="Máy In Lazer" VerticalAlignment="Center" Command="{Binding AsyncbtnMayInLazer_STLCommand}"/>
+                            </Button>
+                            <Ellipse Canvas.Left="4.75" Canvas.Top="4.75" Width="13" Height="13" StrokeThickness="0.5" Stroke="Black">
+                                <Ellipse.Fill>
+                                    <RadialGradientBrush Center="0.6,0.35" GradientOrigin="0.6,0.35" RadiusX="0.67" RadiusY="0.67">
+                                        <RadialGradientBrush.RelativeTransform>
+                                            <TransformGroup>
+                                                <ScaleTransform CenterX="0.6" CenterY="0.35" ScaleX="1" ScaleY="1"></ScaleTransform>
+                                                <SkewTransform AngleX="0" AngleY="0" CenterX="0.6" CenterY="0.35" ></SkewTransform>
+                                                <RotateTransform Angle="4.447" CenterX="0.6" CenterY="0.35" ></RotateTransform>
+                                                <TranslateTransform X="0" Y="0"></TranslateTransform>
+                                            </TransformGroup>
+                                        </RadialGradientBrush.RelativeTransform>
+                                        <GradientStop Color="White" Offset="0"></GradientStop>
+                                        <GradientStop Color="{Binding Light_STLMayInLazer}" Offset="1"></GradientStop>
+                                    </RadialGradientBrush>
+                                </Ellipse.Fill>
+                            </Ellipse>
+                        </StackPanel>
+                    </StackPanel>
+                </Border>
+                <Border Grid.Row="2" x:Name="SubTroubleNavBar" 
+         Background="{DynamicResource SecundaryBackgroundColor}" 
+         Width="{Binding SubTroubleNavBarWidth}" Height="90" 
+         HorizontalAlignment="Left" 
+         VerticalAlignment="Top"
+         Margin="0 340 0 0"
+         BorderBrush="White"
+         BorderThickness="1"
+         Panel.ZIndex="99">
+                    <i:Interaction.Triggers>
+                        <!-- MouseEnter Event -->
+                        <i:EventTrigger EventName="MouseEnter">
+                            <i:InvokeCommandAction Command="{Binding  ShowSubTroubleNavBarCommand}"
+                                CommandParameter="{Binding ElementName=SubTroubleNavBar}"/>
+                        </i:EventTrigger>
+
+                        <!-- MouseLeave Event -->
+                        <i:EventTrigger EventName="MouseLeave">
+                            <i:InvokeCommandAction Command="{Binding  HideSubTroubleNavBarCommand}"/>
+                        </i:EventTrigger>
+                    </i:Interaction.Triggers>
+                    <StackPanel>
+                        <TextBlock FontWeight="Bold" FontSize="14" Foreground="White" Text="TROUBLE" Margin="4,5,0,5"/>
+                        <Button x:Name="btnTrouble_List" Style="{DynamicResource SuvNavButtonsStyle}">
+                            <ctls:SubMenuItem GroupName="MenuItem" IndicatorBrush="{DynamicResource PrimaryBlueColor}" Text="Trouble List" VerticalAlignment="Center"  Command="{Binding TroubleListWindowCommand}"/>
+                        </Button>
+                        <Button x:Name="btn_TroubleAnalysis" Style="{DynamicResource SuvNavButtonsStyle}">
+                            <ctls:SubMenuItem GroupName="MenuItem" IndicatorBrush="{DynamicResource PrimaryBlueColor}" Text="Trouble Analysis" VerticalAlignment="Center"  Command="{Binding TroubleWindowCommand}"/>
+                        </Button>
+                    </StackPanel>
+                </Border>
+                
+                <Border BorderBrush="White" BorderThickness="0 0 0 1">
+                    <Grid>
+                    <StackPanel Grid.Column="1" Orientation="Horizontal" HorizontalAlignment="Left" Margin="0 0 20 0">
+
+                            <ToggleButton x:Name="Tg_Btn" Grid.Column="1" VerticalAlignment="Center" Style="{DynamicResource iToggleButtonStyle}" HorizontalAlignment="Left" BorderThickness="0" Background="Transparent" Margin="5,10,5,10" Height="30" Width="30">
+                                <ToggleButton.Triggers>
+                                    <EventTrigger RoutedEvent="ToggleButton.Unchecked">
+                                        <BeginStoryboard>
+                                            <Storyboard x:Name="HideStackPanel">
+                                                <DoubleAnimation Storyboard.TargetName="GridNav" Storyboard.TargetProperty="Width" BeginTime="0:0:0" From="210" To="60" Duration="0:0:0.2">
+                                                </DoubleAnimation>
+                                            </Storyboard>
+                                        </BeginStoryboard>
+                                    </EventTrigger>
+                                    <EventTrigger RoutedEvent="ToggleButton.Checked">
+                                        <BeginStoryboard>
+                                            <Storyboard x:Name="ShowStackPanel">
+                                                <DoubleAnimation Storyboard.TargetName="GridNav" Storyboard.TargetProperty="Width" BeginTime="0:0:0" From="60" To="210" Duration="0:0:0.2">
+                                                </DoubleAnimation>
+                                            </Storyboard>
+                                        </BeginStoryboard>
+                                    </EventTrigger>
+                                </ToggleButton.Triggers>
+                            </ToggleButton>
+                        </StackPanel>
+                    
+                    <!-- Start: Button Close | Restore | Minimize -->
+                    <uc:ControlBarDesign Grid.Row="0"></uc:ControlBarDesign>
+                    </Grid>
+                </Border>
+                <!--<StackPanel Grid.Row="0" HorizontalAlignment="Right" VerticalAlignment="Top" Margin="0,5,10,0" Height="30" Orientation="Horizontal" FlowDirection="RightToLeft" Grid.RowSpan="2">
+                    <Button x:Name="btnClose" Style="{StaticResource IconButtonsStyle}" Content="{DynamicResource close}" Click="btnClose_Click" Tag="IsCloseButton"/>
+                    <Button x:Name="btnRestore" Margin="5,0" Click="btnRestore_Click">
+                        <Button.Style>
+                            <Style TargetType="{x:Type Button}" BasedOn="{StaticResource IconButtonsStyle}">
+                                <Setter Property="Content" Value="{DynamicResource maximize}"/>
+                                <Style.Triggers>
+                                    <DataTrigger Binding="{Binding ElementName=home, Path=WindowState}" Value="Maximized">
+                                        <Setter Property="Content" Value="{DynamicResource restore}"/>
+                                    </DataTrigger>
+                                </Style.Triggers>
+                            </Style>
+                        </Button.Style>
+                    </Button>
+                    <Button x:Name="btnMinimize" Style="{DynamicResource IconButtonsStyle}" Content="{DynamicResource minimize}" Click="btnMinimize_Click"/>
+                </StackPanel>-->
+                <!-- End: Button Close | Restore | Minimize -->
+
+                <ContentControl Grid.Row="2"
+                       Name="fContainer"
+                       Margin="20 10 20 20"
+                       Content="{Binding CurrentView}">
+                </ContentControl>
+            </Grid>
+        </Grid>
+    </Border>
+</Window>
